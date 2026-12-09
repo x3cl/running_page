@@ -1,0 +1,15 @@
+[Unit]
+Description=Transfer missing Garmin China activities to Garmin Global
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/volume2/homes/x3cl
+ConditionPathExists=/var/services/homes/x3cl/.local/state/running-page-relay/weekly.gpg
+
+[Service]
+Type=oneshot
+User=x3cl
+Environment=HOME=/var/services/homes/x3cl
+UMask=0077
+NoNewPrivileges=true
+TimeoutStartSec=3h
+ExecStart=/var/services/homes/x3cl/.local/share/running-page-relay/bin/relay --weekly

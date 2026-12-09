@@ -47,7 +47,7 @@ Mac 在上海时间每日 06:15 汇总最近两个已结束的自然日，离线
 
 在 Mac 项目根目录用 `python3 scripts/configure-garmin-mac.py cn` 的隐藏提示保存中国区个人密钥。选定仓库后，将其 `owner/repo` 写入 `~/Library/Application Support/running_page/summary-repository`。如需立即刷新，运行 `scripts/publish-garmin-daily.sh`。若选公开仓库，所有人均可读取历史记录。
 
-跨区转存只在群晖运行，使用下方「Garmin-CN to Garmin」中的 SSH 命令。支持 `--since YYYY-MM-DD`；上传回执保存在群晖用户私有目录。Mac 的定时摘要独立运行。
+跨区转存由群晖的 running-page-relay.timer 在每周日 06:30（上海时间）触发。首次需通过下方 SSH 命令完成一次授权。支持 `--since YYYY-MM-DD`；上传回执保存在群晖用户私有目录。Mac 的定时摘要独立运行。
 
 ## [大家的跑步主页展示](https://github.com/yihong0618/running_page/issues/12)
 
@@ -632,11 +632,13 @@ python run_page/garmin_sync.py xxxxxxxxxx --is-cn --only-run
 
 ### Garmin-CN to Garmin
 
-中国区个人密钥用于读取原始活动，国际区账号用于上传。命令在群晖执行，按提示输入凭据；默认检查最近七天。
+在群晖上一次性授权周任务（中国区个人 API 密钥、国际区账号和 MFA 均在 SSH 终端输入）：
 
 ```sh
-ssh -t x3cl@192.168.0.120 '~/.local/share/running-page-relay/bin/relay'
+ssh -t x3cl@192.168.0.120 '~/.local/share/running-page-relay/bin/relay --setup-weekly'
 ```
+
+凭据以 GPG 密文保存在 NAS 用户私有目录，勿共享该目录及其本地解密密钥。每周日 06:30 运行；漏跑时从上次成功日期按段补查，通过本地上传记录和国际区现有活动防止重复上传。可在群晖运行 `systemctl list-timers --all running-page-relay.timer` 查看下次触发时间；用 `sudo systemctl disable --now running-page-relay.timer` 暂停，`sudo systemctl enable --now running-page-relay.timer` 恢复。
 
 ### Nike Run Club New
 

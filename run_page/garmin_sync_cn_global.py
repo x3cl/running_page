@@ -107,11 +107,16 @@ def relay(source, destination, ledger, start, end):
             )
 
 
-def run_on_nas(ledger, start, end):
+def run_on_nas(ledger, start, end, weekly_state=None):
     import garth
 
     key = os.environ.pop("GARMIN_PERSONAL_API_KEY", "")
     session = os.environ.pop("GARMIN_GLOBAL_SESSION", "")
+    if weekly_state is not None:
+        import garmin_weekly
+
+        stored = garmin_weekly.load(weekly_state)
+        key, session = stored["cn"], stored["global"]
     if not sys.stdin.isatty() and not (key and session):
         raise SystemExit(
             "Both China and Global credentials are required. Open the relay in an SSH terminal."
@@ -139,13 +144,25 @@ def run_on_nas(ledger, start, end):
         )
     with httpx.Client(base_url=HOSTS["cn"], timeout=60, trust_env=False) as source:
         authorize(source, key)
-        relay(source, destination, ledger, start, end)
+        if weekly_state is None:
+            relay(source, destination, ledger, start, end)
+        else:
+            try:
+                for first, last in garmin_weekly.windows(ledger, end):
+                    relay(source, destination, ledger, first, last)
+            finally:
+                refreshed = destination.dumps()
+                if refreshed != session:
+                    garmin_weekly.save(weekly_state, key, refreshed)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     today = datetime.now(ZONE).date()
-    parser.add_argument(
+    options = parser.add_mutually_exclusive_group()
+    options.add_argument("--weekly", action="store_true")
+    options.add_argument("--setup-weekly", action="store_true")
+    options.add_argument(
         "--since", type=date.fromisoformat, default=today - timedelta(days=6)
     )
     args = parser.parse_args()
@@ -161,8 +178,13 @@ def main():
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             raise SystemExit("A cross-region transfer is already running")
+        if args.setup_weekly:
+            from garmin_weekly import setup
+
+            setup(state)
+            return
         with sqlite3.connect(state / "cross-region.sqlite3") as ledger:
-            run_on_nas(ledger, args.since, today)
+            run_on_nas(ledger, args.since, today, state if args.weekly else None)
     print("Cross-region check complete.")
 
 
