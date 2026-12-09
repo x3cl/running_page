@@ -1,0 +1,37 @@
+<gpx xmlns:ns3="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="http://www.garmin.com/xmlschemas/GpxExtensions/v3" creator="Garmin Connect" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/11.xsd">
+  <extensions>
+<distance>0.48</distance>
+<average_hr></average_hr>
+<average_speed>0.7395993836671803</average_speed>
+<start_time>2015-09-29T11:19:22+00:00</start_time>
+<end_time>2015-09-29T11:19:22.649000+00:00</end_time>
+<moving_time>0.0</moving_time>
+<elapsed_time>0.649</elapsed_time>
+</extensions>
+<metadata>
+    <link href="connect.garmin.com">
+      <text>Garmin Connect</text>
+    </link>
+    <time>2015-09-29T11:19:22.000Z</time>
+  </metadata>
+  <trk>
+    <name>Picton 其他</name>
+    <type>other</type>
+    <trkseg>
+      <trkpt lat="-41.29252069629728794097900390625" lon="174.006121493875980377197265625">
+        <ele>3.599999904632568359375</ele>
+        <time>2015-09-29T11:19:22.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="-41.2925177626311779022216796875" lon="174.00612593628466129302978515625">
+        <ele>3.599999904632568359375</ele>
+        <time>2015-09-29T11:19:23.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

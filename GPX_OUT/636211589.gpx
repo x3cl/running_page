@@ -1,0 +1,53 @@
+<gpx xmlns:ns3="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="http://www.garmin.com/xmlschemas/GpxExtensions/v3" creator="Garmin Connect" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/11.xsd">
+  <extensions>
+<distance>1.27</distance>
+<average_hr>97.0</average_hr>
+<average_speed>0.2680000066757202</average_speed>
+<start_time>2026-09-06T02:27:19+00:00</start_time>
+<end_time>2026-09-06T02:27:23.732000+00:00</end_time>
+<moving_time>0.0</moving_time>
+<elapsed_time>4.732</elapsed_time>
+</extensions>
+<metadata>
+    <link href="connect.garmin.com">
+      <text>Garmin Connect</text>
+    </link>
+    <time>2026-09-06T02:27:19.000Z</time>
+  </metadata>
+  <trk>
+    <name>密云区 Climbing</name>
+    <type>other</type>
+    <trkseg>
+      <trkpt lat="40.6081045232713222503662109375" lon="116.77006543613970279693603515625">
+        <ele>334</ele>
+        <time>2026-09-06T02:27:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>31.0</ns3:atemp>
+            <ns3:hr>96</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.60810024850070476531982421875" lon="116.77006937563419342041015625">
+        <ele>334.20001220703125</ele>
+        <time>2026-09-06T02:27:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>31.0</ns3:atemp>
+            <ns3:hr>94</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.60809136368334293365478515625" lon="116.7700732313096523284912109375">
+        <ele>334.399993896484375</ele>
+        <time>2026-09-06T02:27:21.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>31.0</ns3:atemp>
+            <ns3:hr>98</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

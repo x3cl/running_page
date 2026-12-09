@@ -1,0 +1,45 @@
+<gpx xmlns:ns3="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="http://www.garmin.com/xmlschemas/GpxExtensions/v3" creator="Garmin Connect" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/11.xsd">
+  <extensions>
+<distance>9.88</distance>
+<average_hr>98.0</average_hr>
+<average_speed>0.6389999985694885</average_speed>
+<start_time>2023-03-12T12:07:22+00:00</start_time>
+<end_time>2023-03-12T12:07:37.476000+00:00</end_time>
+<moving_time>15.476</moving_time>
+<elapsed_time>15.476</elapsed_time>
+</extensions>
+<metadata>
+    <link href="connect.garmin.com">
+      <text>Garmin Connect</text>
+    </link>
+    <time>2023-03-12T12:07:22.000Z</time>
+  </metadata>
+  <trk>
+    <name>Haidian Trail Running</name>
+    <type>trail_running</type>
+    <trkseg>
+      <trkpt lat="39.9719016440212726593017578125" lon="116.19739017449319362640380859375">
+        <ele>87.8000030517578125</ele>
+        <time>2023-03-12T12:07:37.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>25.0</ns3:atemp>
+            <ns3:hr>97</ns3:hr>
+            <ns3:cad>52</ns3:cad>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="39.9719137139618396759033203125" lon="116.19743828661739826202392578125">
+        <ele>87.8000030517578125</ele>
+        <time>2023-03-12T12:07:39.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>25.0</ns3:atemp>
+            <ns3:hr>96</ns3:hr>
+            <ns3:cad>53</ns3:cad>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,85 @@
+<gpx xmlns:ns3="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="http://www.garmin.com/xmlschemas/GpxExtensions/v3" creator="Garmin Connect" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/11.xsd">
+  <extensions>
+<distance>7.05</distance>
+<average_hr></average_hr>
+<average_speed>0.32867132867132864</average_speed>
+<start_time>2015-07-27T22:03:24+00:00</start_time>
+<end_time>2015-07-27T22:03:45.450000+00:00</end_time>
+<moving_time>3.0</moving_time>
+<elapsed_time>37.048</elapsed_time>
+</extensions>
+<metadata>
+    <link href="connect.garmin.com">
+      <text>Garmin Connect</text>
+    </link>
+    <time>2015-07-27T22:03:24.000Z</time>
+  </metadata>
+  <trk>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="39.89783487282693386077880859375" lon="116.2437275983393192291259765625">
+        <ele>121</ele>
+        <time>2015-07-27T22:03:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="39.89782464690506458282470703125" lon="116.24372986145317554473876953125">
+        <ele>121.40000152587890625</ele>
+        <time>2015-07-27T22:03:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="39.8978354595601558685302734375" lon="116.24373011291027069091796875">
+        <ele>107</ele>
+        <time>2015-07-27T22:03:28.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="39.8978327773511409759521484375" lon="116.243729107081890106201171875">
+        <ele>107</ele>
+        <time>2015-07-27T22:03:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="39.89776463247835636138916015625" lon="116.2437093257904052734375">
+        <ele>107</ele>
+        <time>2015-07-27T22:03:37.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="39.89776563830673694610595703125" lon="116.2437106668949127197265625">
+        <ele>107</ele>
+        <time>2015-07-27T22:03:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="39.8977316915988922119140625" lon="116.24368979595601558685302734375">
+        <ele>107</ele>
+        <time>2015-07-27T22:03:43.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="39.89772272296249866485595703125" lon="116.24367973767220973968505859375">
+        <ele>107</ele>
+        <time>2015-07-27T22:03:49.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="39.89769657142460346221923828125" lon="116.24370186589658260345458984375">
+        <ele>107</ele>
+        <time>2015-07-27T22:04:01.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

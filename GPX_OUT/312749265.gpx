@@ -1,0 +1,53 @@
+<gpx xmlns:ns3="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="http://www.garmin.com/xmlschemas/GpxExtensions/v3" creator="Garmin Connect" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/11.xsd">
+  <extensions>
+<distance>157.44</distance>
+<average_hr>84.0</average_hr>
+<average_speed>48.83499908447266</average_speed>
+<start_time>2024-01-20T04:51:06+00:00</start_time>
+<end_time>2024-01-20T04:51:09.224000+00:00</end_time>
+<moving_time>2.0</moving_time>
+<elapsed_time>13.223</elapsed_time>
+</extensions>
+<metadata>
+    <link href="connect.garmin.com">
+      <text>Garmin Connect</text>
+    </link>
+    <time>2024-01-20T04:51:06.000Z</time>
+  </metadata>
+  <trk>
+    <name>张家口市 度假村滑雪</name>
+    <type>resort_skiing</type>
+    <trkseg>
+      <trkpt lat="40.950033366680145263671875" lon="115.41127997450530529022216796875">
+        <ele>2048.60009765625</ele>
+        <time>2024-01-20T04:51:05.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>30.0</ns3:atemp>
+            <ns3:hr>84</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.95005054958164691925048828125" lon="115.41124284267425537109375">
+        <ele>2050.39990234375</ele>
+        <time>2024-01-20T04:51:06.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>30.0</ns3:atemp>
+            <ns3:hr>84</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.95006144605576992034912109375" lon="115.41115776635706424713134765625">
+        <ele>2052.199951171875</ele>
+        <time>2024-01-20T04:51:07.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:atemp>30.0</ns3:atemp>
+            <ns3:hr>84</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

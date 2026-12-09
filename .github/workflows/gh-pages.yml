@@ -96,6 +96,8 @@ jobs:
 
       - name: Install dependencies
         run: pnpm install
+      - name: Export Garmin summary for LLM
+        run: python3 run_page/export_summary.py --input src/static/activities.json --output public/garmin_summary.txt
       - name: Build
         env:
           REPO_NAME: ${{ github.event.repository.name || 'running_page' }}

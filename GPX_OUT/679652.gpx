@@ -1,0 +1,4749 @@
+<gpx xmlns:ns3="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="http://www.garmin.com/xmlschemas/GpxExtensions/v3" creator="Garmin Connect" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/11.xsd">
+  <extensions>
+<distance>5494.6</distance>
+<average_hr>159.0</average_hr>
+<average_speed>3.0584822144243953</average_speed>
+<start_time>2014-03-16T09:22:40+00:00</start_time>
+<end_time>2014-03-16T09:52:36.512000+00:00</end_time>
+<moving_time>1795.0</moving_time>
+<elapsed_time>3377.249</elapsed_time>
+</extensions>
+<metadata>
+    <link href="connect.garmin.com">
+      <text>Garmin Connect</text>
+    </link>
+    <time>2014-03-16T09:22:40.000Z</time>
+  </metadata>
+  <trk>
+    <type>running</type>
+    <trkseg>
+      <trkpt lat="40.01202757470309734344482421875" lon="116.3726020418107509613037109375">
+        <ele>49.40000152587890625</ele>
+        <time>2014-03-16T09:22:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01196504570543766021728515625" lon="116.37274813838303089141845703125">
+        <ele>49</ele>
+        <time>2014-03-16T09:22:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.011917017400264739990234375" lon="116.37290387414395809173583984375">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:22:52.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01186370849609375" lon="116.3731066323816776275634765625">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:22:58.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0118283368647098541259765625" lon="116.37324870564043521881103515625">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:23:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01181341707706451416015625" lon="116.3734295032918453216552734375">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:23:07.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.011802017688751220703125" lon="116.37349513359367847442626953125">
+        <ele>47.59999847412109375</ele>
+        <time>2014-03-16T09:23:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>106</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01179908402264118194580078125" lon="116.37352765537798404693603515625">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:23:10.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>106</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01179321669042110443115234375" lon="116.373559422791004180908203125">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>120</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0117877684533596038818359375" lon="116.3735890947282314300537109375">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:12.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>133</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0117850862443447113037109375" lon="116.3736165873706340789794921875">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:13.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>133</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0117767043411731719970703125" lon="116.37368959374725818634033203125">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:17.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>133</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0117847509682178497314453125" lon="116.373784728348255157470703125">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:22.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>133</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01179221086204051971435546875" lon="116.3738090358674526214599609375">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:23.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>135</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01180260442197322845458984375" lon="116.373906098306179046630859375">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>142</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01181601546704769134521484375" lon="116.3740045018494129180908203125">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>147</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01182020641863346099853515625" lon="116.3740376941859722137451171875">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:30.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>147</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01183160580694675445556640625" lon="116.3741416297852993011474609375">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:33.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>150</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.011849291622638702392578125" lon="116.37420273385941982269287109375">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:35.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>150</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01187418587505817413330078125" lon="116.37430432252585887908935546875">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01189849339425563812255859375" lon="116.37436785735189914703369140625">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01192498020827770233154296875" lon="116.37447162531316280364990234375">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:43.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01197543926537036895751953125" lon="116.37456064112484455108642578125">
+        <ele>48</ele>
+        <time>2014-03-16T09:23:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01203813590109348297119140625" lon="116.3747156225144863128662109375">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:23:51.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01210200600326061248779296875" lon="116.3748778961598873138427734375">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:23:57.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.012182891368865966796875" lon="116.37502751313149929046630859375">
+        <ele>47.59999847412109375</ele>
+        <time>2014-03-16T09:24:03.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0122571550309658050537109375" lon="116.3751464523375034332275390625">
+        <ele>47.59999847412109375</ele>
+        <time>2014-03-16T09:24:08.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.012290515005588531494140625" lon="116.37519054114818572998046875">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:24:10.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01235966570675373077392578125" lon="116.37527637183666229248046875">
+        <ele>48</ele>
+        <time>2014-03-16T09:24:14.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0124432332813739776611328125" lon="116.37538910843431949615478515625">
+        <ele>48</ele>
+        <time>2014-03-16T09:24:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0124556384980678558349609375" lon="116.37541090138256549835205078125">
+        <ele>48</ele>
+        <time>2014-03-16T09:24:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0124834664165973663330078125" lon="116.37545012868940830230712890625">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:24:22.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01249813474714756011962890625" lon="116.3754669763147830963134765625">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:24:23.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01252629794180393218994140625" lon="116.37550058774650096893310546875">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:24:25.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01256602816283702850341796875" lon="116.37553931213915348052978515625">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:24:27.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01264498569071292877197265625" lon="116.3755987398326396942138671875">
+        <ele>49</ele>
+        <time>2014-03-16T09:24:31.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01270164735615253448486328125" lon="116.37565246783196926116943359375">
+        <ele>49</ele>
+        <time>2014-03-16T09:24:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01277859322726726531982421875" lon="116.37572706677019596099853515625">
+        <ele>49</ele>
+        <time>2014-03-16T09:24:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.012798123061656951904296875" lon="116.37575003318488597869873046875">
+        <ele>49</ele>
+        <time>2014-03-16T09:24:39.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.012885294854640960693359375" lon="116.375826559960842132568359375">
+        <ele>49</ele>
+        <time>2014-03-16T09:24:43.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01292787492275238037109375" lon="116.37585950084030628204345703125">
+        <ele>49</ele>
+        <time>2014-03-16T09:24:45.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01305519603192806243896484375" lon="116.37597399763762950897216796875">
+        <ele>49</ele>
+        <time>2014-03-16T09:24:51.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01310129649937152862548828125" lon="116.37600920163094997406005859375">
+        <ele>49</ele>
+        <time>2014-03-16T09:24:53.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.013202466070652008056640625" lon="116.3761053420603275299072265625">
+        <ele>49</ele>
+        <time>2014-03-16T09:24:58.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01326524652540683746337890625" lon="116.3761670328676700592041015625">
+        <ele>48.799999237060546875</ele>
+        <time>2014-03-16T09:25:01.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01328536309301853179931640625" lon="116.37618656270205974578857421875">
+        <ele>48.799999237060546875</ele>
+        <time>2014-03-16T09:25:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0133062340319156646728515625" lon="116.376208104193210601806640625">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:25:03.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01332475803792476654052734375" lon="116.3762280531227588653564453125">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:25:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01336147077381610870361328125" lon="116.37626149691641330718994140625">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:25:06.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0134188868105411529541015625" lon="116.37629988603293895721435546875">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:25:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01352575607597827911376953125" lon="116.37640516273677349090576171875">
+        <ele>48</ele>
+        <time>2014-03-16T09:25:14.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01356565393507480621337890625" lon="116.37645847164094448089599609375">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:25:16.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01360152848064899444580078125" lon="116.376511193811893463134765625">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:25:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0136218965053558349609375" lon="116.37653575278818607330322265625">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:25:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0136406719684600830078125" lon="116.37655821628868579864501953125">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:25:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0137291848659515380859375" lon="116.37667103670537471771240234375">
+        <ele>49</ele>
+        <time>2014-03-16T09:25:25.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.013744272291660308837890625" lon="116.37669391930103302001953125">
+        <ele>49.200000762939453125</ele>
+        <time>2014-03-16T09:25:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0137759558856487274169921875" lon="116.37674177996814250946044921875">
+        <ele>49.40000152587890625</ele>
+        <time>2014-03-16T09:25:28.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01380755566060543060302734375" lon="116.376790814101696014404296875">
+        <ele>49.59999847412109375</ele>
+        <time>2014-03-16T09:25:30.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0138376466929912567138671875" lon="116.3768369145691394805908203125">
+        <ele>50</ele>
+        <time>2014-03-16T09:25:32.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01387695781886577606201171875" lon="116.3769177161157131195068359375">
+        <ele>50.40000152587890625</ele>
+        <time>2014-03-16T09:25:35.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0138466991484165191650390625" lon="116.3770421035587787628173828125">
+        <ele>50</ele>
+        <time>2014-03-16T09:25:39.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0138322822749614715576171875" lon="116.37706867419183254241943359375">
+        <ele>49.799999237060546875</ele>
+        <time>2014-03-16T09:25:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01380252651870250701904296875" lon="116.3771235756576061248779296875">
+        <ele>49.40000152587890625</ele>
+        <time>2014-03-16T09:25:42.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.013772435486316680908203125" lon="116.37716473080217838287353515625">
+        <ele>49.200000762939453125</ele>
+        <time>2014-03-16T09:25:44.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01369230449199676513671875" lon="116.3772429339587688446044921875">
+        <ele>48.799999237060546875</ele>
+        <time>2014-03-16T09:25:49.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01364259980618953704833984375" lon="116.37728090398013591766357421875">
+        <ele>48.799999237060546875</ele>
+        <time>2014-03-16T09:25:52.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0136006064713001251220703125" lon="116.3773297704756259918212890625">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:25:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0135177932679653167724609375" lon="116.37750118039548397064208984375">
+        <ele>49</ele>
+        <time>2014-03-16T09:26:00.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0134359858930110931396484375" lon="116.3776492886245250701904296875">
+        <ele>49</ele>
+        <time>2014-03-16T09:26:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01340530812740325927734375" lon="116.377768479287624359130859375">
+        <ele>49</ele>
+        <time>2014-03-16T09:26:07.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.013395249843597412109375" lon="116.3778343610465526580810546875">
+        <ele>49</ele>
+        <time>2014-03-16T09:26:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.013381503522396087646484375" lon="116.37791222892701625823974609375">
+        <ele>49</ele>
+        <time>2014-03-16T09:26:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0133585371077060699462890625" lon="116.3780663721263408660888671875">
+        <ele>49</ele>
+        <time>2014-03-16T09:26:15.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01333230175077915191650390625" lon="116.37819972820580005645751953125">
+        <ele>49</ele>
+        <time>2014-03-16T09:26:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0133270211517810821533203125" lon="116.37823509983718395233154296875">
+        <ele>48.799999237060546875</ele>
+        <time>2014-03-16T09:26:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0132948346436023712158203125" lon="116.37841480784118175506591796875">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:26:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01328838057816028594970703125" lon="116.3784837909042835235595703125">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:26:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0132807530462741851806640625" lon="116.3785153068602085113525390625">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:26:27.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0132737122476100921630859375" lon="116.3785471580922603607177734375">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:26:28.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01323641277849674224853515625" lon="116.3787104375660419464111328125">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:26:33.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.013219229876995086669921875" lon="116.37876751832664012908935546875">
+        <ele>48</ele>
+        <time>2014-03-16T09:26:35.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0132009573280811309814453125" lon="116.37884027324616909027099609375">
+        <ele>48</ele>
+        <time>2014-03-16T09:26:37.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0131352432072162628173828125" lon="116.37901696376502513885498046875">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:26:43.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01311965286731719970703125" lon="116.37913263402879238128662109375">
+        <ele>48</ele>
+        <time>2014-03-16T09:26:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.013097859919071197509765625" lon="116.3791932351887226104736328125">
+        <ele>48</ele>
+        <time>2014-03-16T09:26:48.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01300272531807422637939453125" lon="116.37935106642544269561767578125">
+        <ele>48</ele>
+        <time>2014-03-16T09:26:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0129659287631511688232421875" lon="116.379444189369678497314453125">
+        <ele>48</ele>
+        <time>2014-03-16T09:26:57.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.012957043945789337158203125" lon="116.37947537004947662353515625">
+        <ele>48</ele>
+        <time>2014-03-16T09:26:58.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01288185827434062957763671875" lon="116.37959782965481281280517578125">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:27:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01285822130739688873291015625" lon="116.37962213717401027679443359375">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:27:03.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01271656714379787445068359375" lon="116.3797672279179096221923828125">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:27:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0126618333160877227783203125" lon="116.3798346184194087982177734375">
+        <ele>47.59999847412109375</ele>
+        <time>2014-03-16T09:27:12.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01264490187168121337890625" lon="116.37986755929887294769287109375">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:27:13.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01255102455615997314453125" lon="116.379941739141941070556640625">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:27:16.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0125230289995670318603515625" lon="116.37995976023375988006591796875">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:27:17.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01242093741893768310546875" lon="116.3800344429910182952880859375">
+        <ele>47</ele>
+        <time>2014-03-16T09:27:21.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01229428686201572418212890625" lon="116.3801112212240695953369140625">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:27:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0122675485908985137939453125" lon="116.38012454845011234283447265625">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:27:27.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01219186000525951385498046875" lon="116.38016712851822376251220703125">
+        <ele>47.59999847412109375</ele>
+        <time>2014-03-16T09:27:30.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01206831075251102447509765625" lon="116.38023979961872100830078125">
+        <ele>48</ele>
+        <time>2014-03-16T09:27:35.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01198465935885906219482421875" lon="116.38030811212956905364990234375">
+        <ele>48</ele>
+        <time>2014-03-16T09:27:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01186907291412353515625" lon="116.380373574793338775634765625">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:27:42.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01175843179225921630859375" lon="116.38041808269917964935302734375">
+        <ele>48.799999237060546875</ele>
+        <time>2014-03-16T09:27:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01166011206805706024169921875" lon="116.38048790395259857177734375">
+        <ele>49</ele>
+        <time>2014-03-16T09:27:51.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01153647899627685546875" lon="116.3805668614804744720458984375">
+        <ele>49</ele>
+        <time>2014-03-16T09:27:56.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01140035688877105712890625" lon="116.3806454837322235107421875">
+        <ele>49.799999237060546875</ele>
+        <time>2014-03-16T09:28:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01134210266172885894775390625" lon="116.38069937936961650848388671875">
+        <ele>50.200000762939453125</ele>
+        <time>2014-03-16T09:28:05.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01131461001932621002197265625" lon="116.38073022477328777313232421875">
+        <ele>50.40000152587890625</ele>
+        <time>2014-03-16T09:28:07.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01125794835388660430908203125" lon="116.380839608609676361083984375">
+        <ele>51</ele>
+        <time>2014-03-16T09:28:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01114462502300739288330078125" lon="116.38097447343170642852783203125">
+        <ele>50.59999847412109375</ele>
+        <time>2014-03-16T09:28:16.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01105376519262790679931640625" lon="116.38111193664371967315673828125">
+        <ele>50.200000762939453125</ele>
+        <time>2014-03-16T09:28:21.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01092837192118167877197265625" lon="116.3812478072941303253173828125">
+        <ele>50</ele>
+        <time>2014-03-16T09:28:27.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01087673939764499664306640625" lon="116.3812940753996372222900390625">
+        <ele>50</ele>
+        <time>2014-03-16T09:28:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01078805886209011077880859375" lon="116.38138166628777980804443359375">
+        <ele>50</ele>
+        <time>2014-03-16T09:28:33.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01074254512786865234375" lon="116.381452493369579315185546875">
+        <ele>49.799999237060546875</ele>
+        <time>2014-03-16T09:28:36.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01073676161468029022216796875" lon="116.381488703191280364990234375">
+        <ele>49.59999847412109375</ele>
+        <time>2014-03-16T09:28:37.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01071371138095855712890625" lon="116.38169649057090282440185546875">
+        <ele>48.799999237060546875</ele>
+        <time>2014-03-16T09:28:43.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01070641912519931793212890625" lon="116.3818298466503620147705078125">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:28:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01069468446075916290283203125" lon="116.3818660564720630645751953125">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:28:48.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01068546436727046966552734375" lon="116.38200662098824977874755859375">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:28:52.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0106776691973209381103515625" lon="116.38211793266236782073974609375">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:28:55.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01066945493221282958984375" lon="116.38215489685535430908203125">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:28:56.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0106682814657688140869140625" lon="116.382182054221630096435546875">
+        <ele>47</ele>
+        <time>2014-03-16T09:28:57.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01066903583705425262451171875" lon="116.3822080381214618682861328125">
+        <ele>47</ele>
+        <time>2014-03-16T09:28:58.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01067020930349826812744140625" lon="116.3822412304580211639404296875">
+        <ele>46.799999237060546875</ele>
+        <time>2014-03-16T09:28:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.010668449103832244873046875" lon="116.38238288462162017822265625">
+        <ele>46.200000762939453125</ele>
+        <time>2014-03-16T09:29:03.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0106759928166866302490234375" lon="116.38241800479590892791748046875">
+        <ele>46.200000762939453125</ele>
+        <time>2014-03-16T09:29:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01069761812686920166015625" lon="116.3825691305100917816162109375">
+        <ele>46</ele>
+        <time>2014-03-16T09:29:08.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01070298254489898681640625" lon="116.3826438970863819122314453125">
+        <ele>46</ele>
+        <time>2014-03-16T09:29:10.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0107088498771190643310546875" lon="116.3826831243932247161865234375">
+        <ele>46</ele>
+        <time>2014-03-16T09:29:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.010716058313846588134765625" lon="116.38287750072777271270751953125">
+        <ele>46</ele>
+        <time>2014-03-16T09:29:16.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01075956039130687713623046875" lon="116.38309878297150135040283203125">
+        <ele>46</ele>
+        <time>2014-03-16T09:29:22.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.010779760777950286865234375" lon="116.383174471557140350341796875">
+        <ele>46</ele>
+        <time>2014-03-16T09:29:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>150</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01078822650015354156494140625" lon="116.38320925645530223846435546875">
+        <ele>46</ele>
+        <time>2014-03-16T09:29:25.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>150</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01081387512385845184326171875" lon="116.383320651948451995849609375">
+        <ele>46</ele>
+        <time>2014-03-16T09:29:28.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01080599613487720489501953125" lon="116.38350346125662326812744140625">
+        <ele>47</ele>
+        <time>2014-03-16T09:29:33.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01081739552319049835205078125" lon="116.383704207837581634521484375">
+        <ele>48</ele>
+        <time>2014-03-16T09:29:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01080968417227268218994140625" lon="116.3839095644652843475341796875">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:29:43.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01077012158930301666259765625" lon="116.3841469399631023406982421875">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:29:50.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01075620763003826141357421875" lon="116.384282894432544708251953125">
+        <ele>47.59999847412109375</ele>
+        <time>2014-03-16T09:29:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>145</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0107521004974842071533203125" lon="116.38431265018880367279052734375">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:29:55.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>145</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01072041690349578857421875" lon="116.38443217612802982330322265625">
+        <ele>47</ele>
+        <time>2014-03-16T09:29:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>149</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01071496866643428802490234375" lon="116.3844527117908000946044921875">
+        <ele>47</ele>
+        <time>2014-03-16T09:30:00.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>149</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0106863863766193389892578125" lon="116.38453560881316661834716796875">
+        <ele>47</ele>
+        <time>2014-03-16T09:30:03.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01067842356860637664794921875" lon="116.38456326909363269805908203125">
+        <ele>47</ele>
+        <time>2014-03-16T09:30:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01063969917595386505126953125" lon="116.38473409228026866912841796875">
+        <ele>47</ele>
+        <time>2014-03-16T09:30:10.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01060583628714084625244140625" lon="116.3848184980452060699462890625">
+        <ele>47</ele>
+        <time>2014-03-16T09:30:13.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.010600388050079345703125" lon="116.3848463259637355804443359375">
+        <ele>47</ele>
+        <time>2014-03-16T09:30:14.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01058789901435375213623046875" lon="116.38490105979144573211669921875">
+        <ele>47</ele>
+        <time>2014-03-16T09:30:16.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>147</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01058018766343593597412109375" lon="116.38493006117641925811767578125">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:30:17.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>147</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01056945882737636566162109375" lon="116.3849613256752490997314453125">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:30:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>147</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01053526066243648529052734375" lon="116.38504137285053730010986328125">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:30:21.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>147</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0105143897235393524169921875" lon="116.38508663512766361236572265625">
+        <ele>48</ele>
+        <time>2014-03-16T09:30:23.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01050223596394062042236328125" lon="116.3851165585219860076904296875">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:30:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.010476671159267425537109375" lon="116.38518000952899456024169921875">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:30:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.010448507964611053466796875" lon="116.38527723960578441619873046875">
+        <ele>48.799999237060546875</ele>
+        <time>2014-03-16T09:30:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0104124657809734344482421875" lon="116.3854206539690494537353515625">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:30:33.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01040919683873653411865234375" lon="116.38545828871428966522216796875">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:30:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0103615038096904754638671875" lon="116.38563514687120914459228515625">
+        <ele>47.59999847412109375</ele>
+        <time>2014-03-16T09:30:39.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0103417225182056427001953125" lon="116.38583212159574031829833984375">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:30:44.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>149</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01034180633723735809326171875" lon="116.38586916960775852203369140625">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:30:45.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>141</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01034012995660305023193359375" lon="116.38591267168521881103515625">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:30:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>141</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01033686101436614990234375" lon="116.38602624647319316864013671875">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:30:49.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>141</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01035102643072605133056640625" lon="116.386146359145641326904296875">
+        <ele>46.799999237060546875</ele>
+        <time>2014-03-16T09:30:52.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>145</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0103541277348995208740234375" lon="116.38618181459605693817138671875">
+        <ele>46.59999847412109375</ele>
+        <time>2014-03-16T09:30:53.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0103544630110263824462890625" lon="116.3862244784832000732421875">
+        <ele>46.59999847412109375</ele>
+        <time>2014-03-16T09:30:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01034616492688655853271484375" lon="116.3863041065633296966552734375">
+        <ele>46.200000762939453125</ele>
+        <time>2014-03-16T09:30:56.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01032034866511821746826171875" lon="116.386409886181354522705078125">
+        <ele>46.40000152587890625</ele>
+        <time>2014-03-16T09:30:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01033208332955837249755859375" lon="116.38658917509019374847412109375">
+        <ele>46.40000152587890625</ele>
+        <time>2014-03-16T09:31:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01036678440868854522705078125" lon="116.3867510296404361724853515625">
+        <ele>46.200000762939453125</ele>
+        <time>2014-03-16T09:31:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0103739090263843536376953125" lon="116.3868227787315845489501953125">
+        <ele>46.200000762939453125</ele>
+        <time>2014-03-16T09:31:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0103729031980037689208984375" lon="116.38700022362172603607177734375">
+        <ele>46.200000762939453125</ele>
+        <time>2014-03-16T09:31:16.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0104138068854808807373046875" lon="116.387195773422718048095703125">
+        <ele>47</ele>
+        <time>2014-03-16T09:31:22.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01045563258230686187744140625" lon="116.38732024468481540679931640625">
+        <ele>47</ele>
+        <time>2014-03-16T09:31:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01047139056026935577392578125" lon="116.38734606094658374786376953125">
+        <ele>47</ele>
+        <time>2014-03-16T09:31:27.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01055822707712650299072265625" lon="116.387494504451751708984375">
+        <ele>47</ele>
+        <time>2014-03-16T09:31:32.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0106258690357208251953125" lon="116.38766205869615077972412109375">
+        <ele>47</ele>
+        <time>2014-03-16T09:31:37.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01070524565875530242919921875" lon="116.3878141902387142181396484375">
+        <ele>46.799999237060546875</ele>
+        <time>2014-03-16T09:31:42.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01073542051017284393310546875" lon="116.38801728375256061553955078125">
+        <ele>45.40000152587890625</ele>
+        <time>2014-03-16T09:31:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01074749045073986053466796875" lon="116.38809607364237308502197265625">
+        <ele>45.200000762939453125</ele>
+        <time>2014-03-16T09:31:49.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01074053347110748291015625" lon="116.3881833292543888092041015625">
+        <ele>45.200000762939453125</ele>
+        <time>2014-03-16T09:31:51.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01073122955858707427978515625" lon="116.3883922062814235687255859375">
+        <ele>45.40000152587890625</ele>
+        <time>2014-03-16T09:31:56.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01072335056960582733154296875" lon="116.388437636196613311767578125">
+        <ele>45.59999847412109375</ele>
+        <time>2014-03-16T09:31:57.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01072636805474758148193359375" lon="116.388599574565887451171875">
+        <ele>46.200000762939453125</ele>
+        <time>2014-03-16T09:32:01.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01069116406142711639404296875" lon="116.38878263533115386962890625">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:32:06.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01069367863237857818603515625" lon="116.38886704109609127044677734375">
+        <ele>48</ele>
+        <time>2014-03-16T09:32:08.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0106848776340484619140625" lon="116.3889387063682079315185546875">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:32:10.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01068890094757080078125" lon="116.38905714266002178192138671875">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:32:13.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>167</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01071446575224399566650390625" lon="116.3892173208296298980712890625">
+        <ele>49</ele>
+        <time>2014-03-16T09:32:17.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>168</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01070834696292877197265625" lon="116.38930273242294788360595703125">
+        <ele>49</ele>
+        <time>2014-03-16T09:32:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>168</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01070977188646793365478515625" lon="116.38933860696852207183837890625">
+        <ele>49</ele>
+        <time>2014-03-16T09:32:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>168</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0107041560113430023193359375" lon="116.38953499495983123779296875">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:32:25.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>169</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01070432364940643310546875" lon="116.3895700313150882720947265625">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:32:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>169</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01068948768079280853271484375" lon="116.38973725028336048126220703125">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:32:30.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>168</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01066015101969242095947265625" lon="116.38988376595079898834228515625">
+        <ele>47.200000762939453125</ele>
+        <time>2014-03-16T09:32:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>168</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.010627545416355133056640625" lon="116.390030868351459503173828125">
+        <ele>46.40000152587890625</ele>
+        <time>2014-03-16T09:32:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>168</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01061153598129749298095703125" lon="116.39017528854310512542724609375">
+        <ele>45.799999237060546875</ele>
+        <time>2014-03-16T09:32:42.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.010556466877460479736328125" lon="116.390332281589508056640625">
+        <ele>43.59999847412109375</ele>
+        <time>2014-03-16T09:32:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0104810297489166259765625" lon="116.390506960451602935791015625">
+        <ele>41.59999847412109375</ele>
+        <time>2014-03-16T09:32:53.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01040400005877017974853515625" lon="116.3906077109277248382568359375">
+        <ele>40</ele>
+        <time>2014-03-16T09:32:57.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0103373639285564422607421875" lon="116.39066680334508419036865234375">
+        <ele>39.40000152587890625</ele>
+        <time>2014-03-16T09:33:00.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01028078608214855194091796875" lon="116.39068658463656902313232421875">
+        <ele>39</ele>
+        <time>2014-03-16T09:33:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01013510860502719879150390625" lon="116.39070955105125904083251953125">
+        <ele>39.200000762939453125</ele>
+        <time>2014-03-16T09:33:07.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01010711304843425750732421875" lon="116.39070670120418071746826171875">
+        <ele>39.40000152587890625</ele>
+        <time>2014-03-16T09:33:08.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00996545888483524322509765625" lon="116.39066755771636962890625">
+        <ele>40</ele>
+        <time>2014-03-16T09:33:13.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00984735786914825439453125" lon="116.3905088044703006744384765625">
+        <ele>40.40000152587890625</ele>
+        <time>2014-03-16T09:33:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00976957380771636962890625" lon="116.39036773703992366790771484375">
+        <ele>41.799999237060546875</ele>
+        <time>2014-03-16T09:33:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0096527300775051116943359375" lon="116.3902905397117137908935546875">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:33:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00951183028519153594970703125" lon="116.3902798108756542205810546875">
+        <ele>44.200000762939453125</ele>
+        <time>2014-03-16T09:33:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0093744508922100067138671875" lon="116.390354745090007781982421875">
+        <ele>44.40000152587890625</ele>
+        <time>2014-03-16T09:33:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00926489941775798797607421875" lon="116.39043043367564678192138671875">
+        <ele>45</ele>
+        <time>2014-03-16T09:33:45.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00915576703846454620361328125" lon="116.3904786296188831329345703125">
+        <ele>45</ele>
+        <time>2014-03-16T09:33:50.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.009113438427448272705078125" lon="116.3905185274779796600341796875">
+        <ele>45</ele>
+        <time>2014-03-16T09:33:53.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0090991891920566558837890625" lon="116.3905460201203823089599609375">
+        <ele>45</ele>
+        <time>2014-03-16T09:33:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00907865352928638458251953125" lon="116.39059890992939472198486328125">
+        <ele>45</ele>
+        <time>2014-03-16T09:33:56.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.009069181978702545166015625" lon="116.39063277281820774078369140625">
+        <ele>45.200000762939453125</ele>
+        <time>2014-03-16T09:33:57.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0090634822845458984375" lon="116.39069815166294574737548828125">
+        <ele>45.40000152587890625</ele>
+        <time>2014-03-16T09:33:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00908032990992069244384765625" lon="116.3908807933330535888671875">
+        <ele>46</ele>
+        <time>2014-03-16T09:34:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00915258191525936126708984375" lon="116.3910955376923084259033203125">
+        <ele>46</ele>
+        <time>2014-03-16T09:34:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>153</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00920723192393779754638671875" lon="116.391240544617176055908203125">
+        <ele>45.40000152587890625</ele>
+        <time>2014-03-16T09:34:16.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0092668272554874420166015625" lon="116.39138949103653430938720703125">
+        <ele>45.200000762939453125</ele>
+        <time>2014-03-16T09:34:21.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0093221478164196014404296875" lon="116.39154371805489063262939453125">
+        <ele>44.799999237060546875</ele>
+        <time>2014-03-16T09:34:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00938660465180873870849609375" lon="116.391713619232177734375">
+        <ele>44.200000762939453125</ele>
+        <time>2014-03-16T09:34:31.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0094244070351123809814453125" lon="116.39185116626322269439697265625">
+        <ele>43.40000152587890625</ele>
+        <time>2014-03-16T09:34:35.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.009444020688533782958984375" lon="116.391923837363719940185546875">
+        <ele>43</ele>
+        <time>2014-03-16T09:34:37.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00946472398936748504638671875" lon="116.3920259289443492889404296875">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:34:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00948819331824779510498046875" lon="116.39222064055502414703369140625">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:34:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00946807675063610076904296875" lon="116.39234888367354869842529296875">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:34:50.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00948115251958370208740234375" lon="116.39249070547521114349365234375">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:34:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00958257354795932769775390625" lon="116.3926227204501628875732421875">
+        <ele>43.40000152587890625</ele>
+        <time>2014-03-16T09:34:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00970360822975635528564453125" lon="116.3927165977656841278076171875">
+        <ele>43.59999847412109375</ele>
+        <time>2014-03-16T09:35:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.00981659628450870513916015625" lon="116.39280452392995357513427734375">
+        <ele>43.799999237060546875</ele>
+        <time>2014-03-16T09:35:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0099286623299121856689453125" lon="116.392893455922603607177734375">
+        <ele>44.200000762939453125</ele>
+        <time>2014-03-16T09:35:14.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0100490264594554901123046875" lon="116.39297400601208209991455078125">
+        <ele>44.59999847412109375</ele>
+        <time>2014-03-16T09:35:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0101646967232227325439453125" lon="116.39307609759271144866943359375">
+        <ele>45</ele>
+        <time>2014-03-16T09:35:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01022152602672576904296875" lon="116.393106020987033843994140625">
+        <ele>44.59999847412109375</ele>
+        <time>2014-03-16T09:35:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01027424819767475128173828125" lon="116.393133513629436492919921875">
+        <ele>44.59999847412109375</ele>
+        <time>2014-03-16T09:35:28.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0104087777435779571533203125" lon="116.3932074420154094696044921875">
+        <ele>44</ele>
+        <time>2014-03-16T09:35:33.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01043300144374370574951171875" lon="116.3932262174785137176513671875">
+        <ele>44</ele>
+        <time>2014-03-16T09:35:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0104868970811367034912109375" lon="116.393256895244121551513671875">
+        <ele>43.799999237060546875</ele>
+        <time>2014-03-16T09:35:36.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0105807743966579437255859375" lon="116.3933100365102291107177734375">
+        <ele>43.40000152587890625</ele>
+        <time>2014-03-16T09:35:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0107319839298725128173828125" lon="116.393401063978672027587890625">
+        <ele>43</ele>
+        <time>2014-03-16T09:35:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.010756291449069976806640625" lon="116.39341187663376331329345703125">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:35:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01085628755390644073486328125" lon="116.3934558816254138946533203125">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:35:51.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0110283680260181427001953125" lon="116.39350072480738162994384765625">
+        <ele>41.200000762939453125</ele>
+        <time>2014-03-16T09:35:57.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>153</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01117899082601070404052734375" lon="116.39352134428918361663818359375">
+        <ele>40.200000762939453125</ele>
+        <time>2014-03-16T09:36:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>153</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01132047735154628753662109375" lon="116.39351941645145416259765625">
+        <ele>40.200000762939453125</ele>
+        <time>2014-03-16T09:36:07.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.011442266404628753662109375" lon="116.393516063690185546875">
+        <ele>40.59999847412109375</ele>
+        <time>2014-03-16T09:36:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.011474452912807464599609375" lon="116.39351111836731433868408203125">
+        <ele>41</ele>
+        <time>2014-03-16T09:36:12.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01164720393717288970947265625" lon="116.39348463155329227447509765625">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:36:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0116965733468532562255859375" lon="116.39347021467983722686767578125">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:36:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01172331161797046661376953125" lon="116.39346979558467864990234375">
+        <ele>43.40000152587890625</ele>
+        <time>2014-03-16T09:36:21.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01177192665636539459228515625" lon="116.3934743218123912811279296875">
+        <ele>43.799999237060546875</ele>
+        <time>2014-03-16T09:36:23.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01180243678390979766845703125" lon="116.39347608201205730438232421875">
+        <ele>44</ele>
+        <time>2014-03-16T09:36:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.011857338249683380126953125" lon="116.39347851276397705078125">
+        <ele>44</ele>
+        <time>2014-03-16T09:36:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01194073818624019622802734375" lon="116.393469460308551788330078125">
+        <ele>44</ele>
+        <time>2014-03-16T09:36:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.012117512524127960205078125" lon="116.39349133707582950592041015625">
+        <ele>44.200000762939453125</ele>
+        <time>2014-03-16T09:36:35.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>149</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01214659772813320159912109375" lon="116.3934977911412715911865234375">
+        <ele>44.200000762939453125</ele>
+        <time>2014-03-16T09:36:36.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>149</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0122511200606822967529296875" lon="116.3935095258057117462158203125">
+        <ele>44.59999847412109375</ele>
+        <time>2014-03-16T09:36:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>150</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01230434514582157135009765625" lon="116.393512375652790069580078125">
+        <ele>44.799999237060546875</ele>
+        <time>2014-03-16T09:36:42.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0123315863311290740966796875" lon="116.3935132138431072235107421875">
+        <ele>44.799999237060546875</ele>
+        <time>2014-03-16T09:36:43.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01235497184097766876220703125" lon="116.39351514168083667755126953125">
+        <ele>45</ele>
+        <time>2014-03-16T09:36:44.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01237978227436542510986328125" lon="116.393515728414058685302734375">
+        <ele>45</ele>
+        <time>2014-03-16T09:36:45.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01249075867235660552978515625" lon="116.393524110317230224609375">
+        <ele>45</ele>
+        <time>2014-03-16T09:36:49.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01266644336283206939697265625" lon="116.3935135491192340850830078125">
+        <ele>44.59999847412109375</ele>
+        <time>2014-03-16T09:36:55.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.012783706188201904296875" lon="116.3935293070971965789794921875">
+        <ele>44.200000762939453125</ele>
+        <time>2014-03-16T09:36:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01296634785830974578857421875" lon="116.39352452941238880157470703125">
+        <ele>43.40000152587890625</ele>
+        <time>2014-03-16T09:37:05.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.013111270964145660400390625" lon="116.393504329025745391845703125">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:37:10.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.013252086937427520751953125" lon="116.3934894092381000518798828125">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:37:15.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01343171112239360809326171875" lon="116.39350089244544506072998046875">
+        <ele>41.799999237060546875</ele>
+        <time>2014-03-16T09:37:21.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01359281130135059356689453125" lon="116.39349552802741527557373046875">
+        <ele>42</ele>
+        <time>2014-03-16T09:37:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01374402083456516265869140625" lon="116.3935071788728237152099609375">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:37:31.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01390377990901470184326171875" lon="116.393521763384342193603515625">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:37:36.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01401844434440135955810546875" lon="116.39355135150253772735595703125">
+        <ele>43.59999847412109375</ele>
+        <time>2014-03-16T09:37:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01410444267094135284423828125" lon="116.3935762457549571990966796875">
+        <ele>43.59999847412109375</ele>
+        <time>2014-03-16T09:37:43.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.014223717153072357177734375" lon="116.39359091408550739288330078125">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:37:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01425263471901416778564453125" lon="116.39359242282807826995849609375">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:37:48.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01441675238311290740966796875" lon="116.39359644614160060882568359375">
+        <ele>43</ele>
+        <time>2014-03-16T09:37:53.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0146201811730861663818359375" lon="116.39354950748383998870849609375">
+        <ele>43.40000152587890625</ele>
+        <time>2014-03-16T09:37:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.014762841165065765380859375" lon="116.3934521935880184173583984375">
+        <ele>44.200000762939453125</ele>
+        <time>2014-03-16T09:38:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01489150337874889373779296875" lon="116.3933348469436168670654296875">
+        <ele>44.799999237060546875</ele>
+        <time>2014-03-16T09:38:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01499225385487079620361328125" lon="116.3932104595005512237548828125">
+        <ele>45.200000762939453125</ele>
+        <time>2014-03-16T09:38:14.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01501337625086307525634765625" lon="116.39319621026515960693359375">
+        <ele>45.40000152587890625</ele>
+        <time>2014-03-16T09:38:15.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01511714421212673187255859375" lon="116.39307442121207714080810546875">
+        <ele>44.200000762939453125</ele>
+        <time>2014-03-16T09:38:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01526013948023319244384765625" lon="116.3928842358291149139404296875">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:38:27.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0153779052197933197021484375" lon="116.39274962246417999267578125">
+        <ele>41.40000152587890625</ele>
+        <time>2014-03-16T09:38:32.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.015525929629802703857421875" lon="116.39264225028455257415771484375">
+        <ele>40.59999847412109375</ele>
+        <time>2014-03-16T09:38:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.015623159706592559814453125" lon="116.39258726499974727630615234375">
+        <ele>41</ele>
+        <time>2014-03-16T09:38:42.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0157788954675197601318359375" lon="116.3925330340862274169921875">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:38:48.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01592147164046764373779296875" lon="116.3925345428287982940673828125">
+        <ele>44.200000762939453125</ele>
+        <time>2014-03-16T09:38:53.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.016111992299556732177734375" lon="116.392569579184055328369140625">
+        <ele>45.59999847412109375</ele>
+        <time>2014-03-16T09:38:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01625222153961658477783203125" lon="116.39267410151660442352294921875">
+        <ele>46</ele>
+        <time>2014-03-16T09:39:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>167</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01627837307751178741455078125" lon="116.39269522391259670257568359375">
+        <ele>46</ele>
+        <time>2014-03-16T09:39:05.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>167</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01635146327316761016845703125" lon="116.392756998538970947265625">
+        <ele>46</ele>
+        <time>2014-03-16T09:39:08.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01638079993426799774169921875" lon="116.39278004877269268035888671875">
+        <ele>45.799999237060546875</ele>
+        <time>2014-03-16T09:39:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01650753431022167205810546875" lon="116.39291935600340366363525390625">
+        <ele>44.799999237060546875</ele>
+        <time>2014-03-16T09:39:14.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01659370027482509613037109375" lon="116.39304441399872303009033203125">
+        <ele>43.799999237060546875</ele>
+        <time>2014-03-16T09:39:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0167062692344188690185546875" lon="116.39323082752525806427001953125">
+        <ele>43.40000152587890625</ele>
+        <time>2014-03-16T09:39:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01672185957431793212890625" lon="116.393260918557643890380859375">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:39:25.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01673535443842411041259765625" lon="116.393293775618076324462890625">
+        <ele>43</ele>
+        <time>2014-03-16T09:39:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0167833827435970306396484375" lon="116.3933827914297580718994140625">
+        <ele>43</ele>
+        <time>2014-03-16T09:39:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01689678989350795745849609375" lon="116.393530480563640594482421875">
+        <ele>43</ele>
+        <time>2014-03-16T09:39:35.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01693903468549251556396484375" lon="116.39359560795128345489501953125">
+        <ele>43</ele>
+        <time>2014-03-16T09:39:37.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0169644318521022796630859375" lon="116.39366433955729007720947265625">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:39:39.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01701849512755870819091796875" lon="116.39374212361872196197509765625">
+        <ele>43.59999847412109375</ele>
+        <time>2014-03-16T09:39:42.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0170603208243846893310546875" lon="116.39378755353391170501708984375">
+        <ele>43.59999847412109375</ele>
+        <time>2014-03-16T09:39:44.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01720943488180637359619140625" lon="116.3939036428928375244140625">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:39:50.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01731705851852893829345703125" lon="116.3939591310918331146240234375">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:39:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01748385839164257049560546875" lon="116.39399391598999500274658203125">
+        <ele>42</ele>
+        <time>2014-03-16T09:39:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01762551255524158477783203125" lon="116.39398301951587200164794921875">
+        <ele>41.40000152587890625</ele>
+        <time>2014-03-16T09:40:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.017776973545551300048828125" lon="116.393956951797008514404296875">
+        <ele>41.200000762939453125</ele>
+        <time>2014-03-16T09:40:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0178881175816059112548828125" lon="116.39393859542906284332275390625">
+        <ele>41.59999847412109375</ele>
+        <time>2014-03-16T09:40:13.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01804058440029621124267578125" lon="116.3938565365970134735107421875">
+        <ele>41.59999847412109375</ele>
+        <time>2014-03-16T09:40:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0181435979902744293212890625" lon="116.39377078972756862640380859375">
+        <ele>41.799999237060546875</ele>
+        <time>2014-03-16T09:40:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>167</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.018249712884426116943359375" lon="116.3936912454664707183837890625">
+        <ele>42.200000762939453125</ele>
+        <time>2014-03-16T09:40:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01835708506405353546142578125" lon="116.39359594322741031646728515625">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:40:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>167</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0184845738112926483154296875" lon="116.39346233569085597991943359375">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:40:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01861239783465862274169921875" lon="116.39332705177366733551025390625">
+        <ele>43</ele>
+        <time>2014-03-16T09:40:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01874835230410099029541015625" lon="116.3932674564421176910400390625">
+        <ele>43</ele>
+        <time>2014-03-16T09:40:51.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01890894956886768341064453125" lon="116.39323082752525806427001953125">
+        <ele>43</ele>
+        <time>2014-03-16T09:40:56.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01908362843096256256103515625" lon="116.39324910007417201995849609375">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:41:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01919812522828578948974609375" lon="116.3931605033576488494873046875">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:41:07.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01925746910274028778076171875" lon="116.39300636015832424163818359375">
+        <ele>42.200000762939453125</ele>
+        <time>2014-03-16T09:41:12.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01933726482093334197998046875" lon="116.3928248919546604156494140625">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:41:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01937883906066417694091796875" lon="116.3926760293543338775634765625">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:41:22.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01942259259521961212158203125" lon="116.3925358839333057403564453125">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:41:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0194766558706760406494140625" lon="116.3924131728708744049072265625">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:41:30.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0194887258112430572509765625" lon="116.39238492585718631744384765625">
+        <ele>42.200000762939453125</ele>
+        <time>2014-03-16T09:41:31.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01950054429471492767333984375" lon="116.39234754256904125213623046875">
+        <ele>42</ele>
+        <time>2014-03-16T09:41:32.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01956089399755001068115234375" lon="116.3921415992081165313720703125">
+        <ele>40.799999237060546875</ele>
+        <time>2014-03-16T09:41:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0196402706205844879150390625" lon="116.39196549542248249053955078125">
+        <ele>40.59999847412109375</ele>
+        <time>2014-03-16T09:41:44.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01966918818652629852294921875" lon="116.39189827255904674530029296875">
+        <ele>40.59999847412109375</ele>
+        <time>2014-03-16T09:41:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0197123549878597259521484375" lon="116.39175829477608203887939453125">
+        <ele>41</ele>
+        <time>2014-03-16T09:41:50.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0197722017765045166015625" lon="116.39153868891298770904541015625">
+        <ele>41.59999847412109375</ele>
+        <time>2014-03-16T09:41:56.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0197998620569705963134765625" lon="116.3914573006331920623779296875">
+        <ele>41.799999237060546875</ele>
+        <time>2014-03-16T09:41:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0198139436542987823486328125" lon="116.3914378546178340911865234375">
+        <ele>41.799999237060546875</ele>
+        <time>2014-03-16T09:42:00.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01985392533242702484130859375" lon="116.39130919240415096282958984375">
+        <ele>42.200000762939453125</ele>
+        <time>2014-03-16T09:42:05.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01989197917282581329345703125" lon="116.3912095315754413604736328125">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:42:08.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0199222378432750701904296875" lon="116.39110316522419452667236328125">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:42:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01996733248233795166015625" lon="116.3909845612943172454833984375">
+        <ele>43</ele>
+        <time>2014-03-16T09:42:15.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020008571445941925048828125" lon="116.3909054361283779144287109375">
+        <ele>43</ele>
+        <time>2014-03-16T09:42:17.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02002642489969730377197265625" lon="116.390868388116359710693359375">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:42:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0200519897043704986572265625" lon="116.3908021710813045501708984375">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:42:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020097084343433380126953125" lon="116.3906707428395748138427734375">
+        <ele>42.200000762939453125</ele>
+        <time>2014-03-16T09:42:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02011326141655445098876953125" lon="116.3906358741223812103271484375">
+        <ele>42</ele>
+        <time>2014-03-16T09:42:25.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02012667246162891387939453125" lon="116.39059924520552158355712890625">
+        <ele>42</ele>
+        <time>2014-03-16T09:42:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0201720185577869415283203125" lon="116.39047854579985141754150390625">
+        <ele>41.59999847412109375</ele>
+        <time>2014-03-16T09:42:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02019909210503101348876953125" lon="116.39040109701454639434814453125">
+        <ele>41.200000762939453125</ele>
+        <time>2014-03-16T09:42:31.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0202293507754802703857421875" lon="116.39029271900653839111328125">
+        <ele>41</ele>
+        <time>2014-03-16T09:42:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02024804241955280303955078125" lon="116.39010286889970302581787109375">
+        <ele>41</ele>
+        <time>2014-03-16T09:42:39.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02025038935244083404541015625" lon="116.39006263576447963714599609375">
+        <ele>41</ele>
+        <time>2014-03-16T09:42:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02025759778916835784912109375" lon="116.39002223499119281768798828125">
+        <ele>41</ele>
+        <time>2014-03-16T09:42:41.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0202853418886661529541015625" lon="116.3898801617324352264404296875">
+        <ele>40.200000762939453125</ele>
+        <time>2014-03-16T09:42:45.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02031191252171993255615234375" lon="116.38966684229671955108642578125">
+        <ele>39.40000152587890625</ele>
+        <time>2014-03-16T09:42:50.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>165</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02028894610702991485595703125" lon="116.3894530199468135833740234375">
+        <ele>38.200000762939453125</ele>
+        <time>2014-03-16T09:42:55.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020249970257282257080078125" lon="116.389182619750499725341796875">
+        <ele>39.40000152587890625</ele>
+        <time>2014-03-16T09:43:01.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0202518142759799957275390625" lon="116.38892957009375095367431640625">
+        <ele>41.200000762939453125</ele>
+        <time>2014-03-16T09:43:07.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020276121795177459716796875" lon="116.38873343355953693389892578125">
+        <ele>42</ele>
+        <time>2014-03-16T09:43:12.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020299591124057769775390625" lon="116.38851081021130084991455078125">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:43:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02030235715210437774658203125" lon="116.38832121156156063079833984375">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:43:23.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02028726972639560699462890625" lon="116.38811954297125339508056640625">
+        <ele>42.200000762939453125</ele>
+        <time>2014-03-16T09:43:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020267404615879058837890625" lon="116.3879322074353694915771484375">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:43:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0202474556863307952880859375" lon="116.3877873681485652923583984375">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:43:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02022205851972103118896484375" lon="116.38758427463471889495849609375">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:43:44.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020186938345432281494140625" lon="116.387423090636730194091796875">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:43:49.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02015969716012477874755859375" lon="116.38728789053857326507568359375">
+        <ele>43</ele>
+        <time>2014-03-16T09:43:53.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0201482139527797698974609375" lon="116.38725251890718936920166015625">
+        <ele>43</ele>
+        <time>2014-03-16T09:43:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02012197859585285186767578125" lon="116.38708521611988544464111328125">
+        <ele>43.799999237060546875</ele>
+        <time>2014-03-16T09:43:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02009616233408451080322265625" lon="116.3868708908557891845703125">
+        <ele>45</ele>
+        <time>2014-03-16T09:44:05.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02009163610637187957763671875" lon="116.38682973571121692657470703125">
+        <ele>45</ele>
+        <time>2014-03-16T09:44:06.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02007059752941131591796875" lon="116.38658649288117885589599609375">
+        <ele>44.799999237060546875</ele>
+        <time>2014-03-16T09:44:13.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02005240879952907562255859375" lon="116.38640913181006908416748046875">
+        <ele>43.59999847412109375</ele>
+        <time>2014-03-16T09:44:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02004017122089862823486328125" lon="116.386268399655818939208984375">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:44:22.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020035393536090850830078125" lon="116.38619891367852687835693359375">
+        <ele>41.799999237060546875</ele>
+        <time>2014-03-16T09:44:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02001225948333740234375" lon="116.38595617376267910003662109375">
+        <ele>40</ele>
+        <time>2014-03-16T09:44:31.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02000412903726100921630859375" lon="116.3857032917439937591552734375">
+        <ele>39</ele>
+        <time>2014-03-16T09:44:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01999859698116779327392578125" lon="116.38562969863414764404296875">
+        <ele>38.799999237060546875</ele>
+        <time>2014-03-16T09:44:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0199866108596324920654296875" lon="116.38539978303015232086181640625">
+        <ele>38.59999847412109375</ele>
+        <time>2014-03-16T09:44:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01998216845095157623291015625" lon="116.3852540217339992523193359375">
+        <ele>38.200000762939453125</ele>
+        <time>2014-03-16T09:44:50.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01998015679419040679931640625" lon="116.38511245138943195343017578125">
+        <ele>37.59999847412109375</ele>
+        <time>2014-03-16T09:44:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01997512765228748321533203125" lon="116.38492754660546779632568359375">
+        <ele>37.59999847412109375</ele>
+        <time>2014-03-16T09:44:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.019970349967479705810546875" lon="116.38477533124387264251708984375">
+        <ele>37.40000152587890625</ele>
+        <time>2014-03-16T09:45:03.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01996691338717937469482421875" lon="116.3847393728792667388916015625">
+        <ele>37.40000152587890625</ele>
+        <time>2014-03-16T09:45:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01997512765228748321533203125" lon="116.38455270789563655853271484375">
+        <ele>37.799999237060546875</ele>
+        <time>2014-03-16T09:45:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01999272964894771575927734375" lon="116.38434399850666522979736328125">
+        <ele>38.40000152587890625</ele>
+        <time>2014-03-16T09:45:15.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02000027336180210113525390625" lon="116.3843015022575855255126953125">
+        <ele>38.59999847412109375</ele>
+        <time>2014-03-16T09:45:16.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0200244970619678497314453125" lon="116.3841767795383930206298828125">
+        <ele>39.200000762939453125</ele>
+        <time>2014-03-16T09:45:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02003631554543972015380859375" lon="116.3839933834969997406005859375">
+        <ele>39.40000152587890625</ele>
+        <time>2014-03-16T09:45:25.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02004737965762615203857421875" lon="116.38384510762989521026611328125">
+        <ele>39.40000152587890625</ele>
+        <time>2014-03-16T09:45:30.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0200565159320831298828125" lon="116.3838160224258899688720703125">
+        <ele>39.59999847412109375</ele>
+        <time>2014-03-16T09:45:31.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02008476294577121734619140625" lon="116.3836564309895038604736328125">
+        <ele>39.40000152587890625</ele>
+        <time>2014-03-16T09:45:36.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020148046314716339111328125" lon="116.383410505950450897216796875">
+        <ele>39</ele>
+        <time>2014-03-16T09:45:43.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02015919424593448638916015625" lon="116.38337505050003528594970703125">
+        <ele>38.799999237060546875</ele>
+        <time>2014-03-16T09:45:44.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02018316648900508880615234375" lon="116.38328368775546550750732421875">
+        <ele>38.799999237060546875</ele>
+        <time>2014-03-16T09:45:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>148</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020197331905364990234375" lon="116.38323809020221233367919921875">
+        <ele>39</ele>
+        <time>2014-03-16T09:45:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>149</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02021870575845241546630859375" lon="116.38315737247467041015625">
+        <ele>39.40000152587890625</ele>
+        <time>2014-03-16T09:45:49.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>149</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02025927416980266571044921875" lon="116.382937766611576080322265625">
+        <ele>40.200000762939453125</ele>
+        <time>2014-03-16T09:45:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02026229165494441986083984375" lon="116.38289309106767177581787109375">
+        <ele>40.200000762939453125</ele>
+        <time>2014-03-16T09:45:55.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02026773989200592041015625" lon="116.38284799642860889434814453125">
+        <ele>40.59999847412109375</ele>
+        <time>2014-03-16T09:45:56.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02028291113674640655517578125" lon="116.3826371915638446807861328125">
+        <ele>41</ele>
+        <time>2014-03-16T09:46:01.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02025726251304149627685546875" lon="116.38240627013146877288818359375">
+        <ele>41.200000762939453125</ele>
+        <time>2014-03-16T09:46:06.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02023295499384403228759765625" lon="116.3822080381214618682861328125">
+        <ele>41.40000152587890625</ele>
+        <time>2014-03-16T09:46:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0202125869691371917724609375" lon="116.38209588825702667236328125">
+        <ele>41.200000762939453125</ele>
+        <time>2014-03-16T09:46:14.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0202055461704730987548828125" lon="116.38206076808273792266845703125">
+        <ele>41</ele>
+        <time>2014-03-16T09:46:15.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02016715705394744873046875" lon="116.38183076865971088409423828125">
+        <ele>41</ele>
+        <time>2014-03-16T09:46:22.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.020129270851612091064453125" lon="116.38159171678125858306884765625">
+        <ele>41.40000152587890625</ele>
+        <time>2014-03-16T09:46:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0200865231454372406005859375" lon="116.3814191333949565887451171875">
+        <ele>42.200000762939453125</ele>
+        <time>2014-03-16T09:46:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02001024782657623291015625" lon="116.38124269433319568634033203125">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:46:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01992098055779933929443359375" lon="116.38109064660966396331787109375">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:46:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01990706659853458404541015625" lon="116.3810667581856250762939453125">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:46:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01983364112675189971923828125" lon="116.38095502741634845733642578125">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:46:52.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01974311657249927520751953125" lon="116.38084924779832363128662109375">
+        <ele>41.59999847412109375</ele>
+        <time>2014-03-16T09:46:57.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01963951624929904937744140625" lon="116.38070943765342235565185546875">
+        <ele>41.59999847412109375</ele>
+        <time>2014-03-16T09:47:03.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01952569000422954559326171875" lon="116.3805712200701236724853515625">
+        <ele>42</ele>
+        <time>2014-03-16T09:47:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0194193236529827117919921875" lon="116.38047390617430210113525390625">
+        <ele>42.200000762939453125</ele>
+        <time>2014-03-16T09:47:14.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01940113492310047149658203125" lon="116.38045731000602245330810546875">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:47:15.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>147</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0193834491074085235595703125" lon="116.380434595048427581787109375">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:47:16.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>147</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01936609856784343719482421875" lon="116.3804156519472599029541015625">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:47:17.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>139</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01934447325766086578369140625" lon="116.3803935237228870391845703125">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:47:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>139</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01932360231876373291015625" lon="116.38036862947046756744384765625">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:47:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>139</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0193046592175960540771484375" lon="116.3803496025502681732177734375">
+        <ele>42.59999847412109375</ele>
+        <time>2014-03-16T09:47:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>136</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0192094407975673675537109375" lon="116.38023451901972293853759765625">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:47:25.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>136</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01911732368171215057373046875" lon="116.3801216147840023040771484375">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:47:30.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>136</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01900215633213520050048828125" lon="116.3799687288701534271240234375">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:47:36.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>136</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0188976339995861053466796875" lon="116.37979052960872650146484375">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:47:42.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>136</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.018814317882061004638671875" lon="116.37964040972292423248291015625">
+        <ele>42.40000152587890625</ele>
+        <time>2014-03-16T09:47:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>134</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01877333037555217742919921875" lon="116.379546113312244415283203125">
+        <ele>42.200000762939453125</ele>
+        <time>2014-03-16T09:47:50.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>142</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01875757239758968353271484375" lon="116.3795100711286067962646484375">
+        <ele>42</ele>
+        <time>2014-03-16T09:47:51.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>146</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.018742568790912628173828125" lon="116.3794760406017303466796875">
+        <ele>42</ele>
+        <time>2014-03-16T09:47:52.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>146</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01871331594884395599365234375" lon="116.3794131763279438018798828125">
+        <ele>42</ele>
+        <time>2014-03-16T09:47:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01870007254183292388916015625" lon="116.37938459403812885284423828125">
+        <ele>42</ele>
+        <time>2014-03-16T09:47:55.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.018686242401599884033203125" lon="116.3793528266251087188720703125">
+        <ele>42</ele>
+        <time>2014-03-16T09:47:56.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.018670819699764251708984375" lon="116.37932189740240573883056640625">
+        <ele>42</ele>
+        <time>2014-03-16T09:47:57.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01862497068941593170166015625" lon="116.37922952882945537567138671875">
+        <ele>42.200000762939453125</ele>
+        <time>2014-03-16T09:48:00.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0185519643127918243408203125" lon="116.379032470285892486572265625">
+        <ele>42.799999237060546875</ele>
+        <time>2014-03-16T09:48:06.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0185196101665496826171875" lon="116.37888788245618343353271484375">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:48:10.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01851399429142475128173828125" lon="116.37884865514934062957763671875">
+        <ele>43.200000762939453125</ele>
+        <time>2014-03-16T09:48:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0184875912964344024658203125" lon="116.3787104375660419464111328125">
+        <ele>43.59999847412109375</ele>
+        <time>2014-03-16T09:48:15.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.018473006784915924072265625" lon="116.3786356709897518157958984375">
+        <ele>44</ele>
+        <time>2014-03-16T09:48:17.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0184497050940990447998046875" lon="116.37856299988925457000732421875">
+        <ele>44.40000152587890625</ele>
+        <time>2014-03-16T09:48:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01843855716288089752197265625" lon="116.37852444313466548919677734375">
+        <ele>44.59999847412109375</ele>
+        <time>2014-03-16T09:48:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0184312649071216583251953125" lon="116.3784787617623805999755859375">
+        <ele>44.799999237060546875</ele>
+        <time>2014-03-16T09:48:21.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01841743476688861846923828125" lon="116.37835529632866382598876953125">
+        <ele>45.40000152587890625</ele>
+        <time>2014-03-16T09:48:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01839865930378437042236328125" lon="116.37823476456105709075927734375">
+        <ele>46</ele>
+        <time>2014-03-16T09:48:27.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0183860026299953460693359375" lon="116.3781617581844329833984375">
+        <ele>46.200000762939453125</ele>
+        <time>2014-03-16T09:48:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01835524104535579681396484375" lon="116.37796637602150440216064453125">
+        <ele>47</ele>
+        <time>2014-03-16T09:48:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.018346272408962249755859375" lon="116.3779292441904544830322265625">
+        <ele>47</ele>
+        <time>2014-03-16T09:48:35.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.018341578543186187744140625" lon="116.37789110653102397918701171875">
+        <ele>47</ele>
+        <time>2014-03-16T09:48:36.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>152</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01833847723901271820068359375" lon="116.37781432829797267913818359375">
+        <ele>47</ele>
+        <time>2014-03-16T09:48:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01832439564168453216552734375" lon="116.37770636938512325286865234375">
+        <ele>47</ele>
+        <time>2014-03-16T09:48:41.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01828919164836406707763671875" lon="116.37747787870466709136962890625">
+        <ele>46.59999847412109375</ele>
+        <time>2014-03-16T09:48:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01823462545871734619140625" lon="116.37725072912871837615966796875">
+        <ele>46.799999237060546875</ele>
+        <time>2014-03-16T09:48:53.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0182243995368480682373046875" lon="116.377215273678302764892578125">
+        <ele>47</ele>
+        <time>2014-03-16T09:48:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>164</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01815239898860454559326171875" lon="116.37699692510068416595458984375">
+        <ele>46.59999847412109375</ele>
+        <time>2014-03-16T09:49:01.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.018140412867069244384765625" lon="116.37696641497313976287841796875">
+        <ele>46.59999847412109375</ele>
+        <time>2014-03-16T09:49:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0180782191455364227294921875" lon="116.37680565007030963897705078125">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:07.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0180627964437007904052734375" lon="116.37677379883825778961181640625">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:08.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01802683807909488677978515625" lon="116.37668176554143428802490234375">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01801200211048126220703125" lon="116.376647651195526123046875">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:12.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0179159455001354217529296875" lon="116.376462914049625396728515625">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0178887881338596343994140625" lon="116.37640868313610553741455078125">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01782852225005626678466796875" lon="116.37630256824195384979248046875">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0177714414894580841064453125" lon="116.37620584107935428619384765625">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:28.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>155</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0177556835114955902099609375" lon="116.3761821202933788299560546875">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01773917116224765777587890625" lon="116.376159824430942535400390625">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:30.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0176282785832881927490234375" lon="116.376014985144138336181640625">
+        <ele>47</ele>
+        <time>2014-03-16T09:49:36.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0175072439014911651611328125" lon="116.37586620636284351348876953125">
+        <ele>47.59999847412109375</ele>
+        <time>2014-03-16T09:49:42.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01744731329381465911865234375" lon="116.3757955469191074371337890625">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:49:45.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01739266328513622283935546875" lon="116.37572857551276683807373046875">
+        <ele>48</ele>
+        <time>2014-03-16T09:49:48.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01730230636894702911376953125" lon="116.3755645416676998138427734375">
+        <ele>47.799999237060546875</ele>
+        <time>2014-03-16T09:49:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01723282039165496826171875" lon="116.37543789111077785491943359375">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:49:58.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01720138825476169586181640625" lon="116.3753821514546871185302734375">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:50:00.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0171511806547641754150390625" lon="116.37529724277555942535400390625">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:50:03.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01707817427814006805419921875" lon="116.3751920498907566070556640625">
+        <ele>47.59999847412109375</ele>
+        <time>2014-03-16T09:50:07.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.016960240900516510009765625" lon="116.37503790669143199920654296875">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:50:13.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01684482209384441375732421875" lon="116.3749151118099689483642578125">
+        <ele>49.59999847412109375</ele>
+        <time>2014-03-16T09:50:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.016708783805370330810546875" lon="116.37481779791414737701416015625">
+        <ele>49.799999237060546875</ele>
+        <time>2014-03-16T09:50:25.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01666016876697540283203125" lon="116.3747863657772541046142578125">
+        <ele>50</ele>
+        <time>2014-03-16T09:50:27.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>162</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01657458953559398651123046875" lon="116.37471822090446949005126953125">
+        <ele>50.200000762939453125</ele>
+        <time>2014-03-16T09:50:31.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01655153930187225341796875" lon="116.37470799498260021209716796875">
+        <ele>50</ele>
+        <time>2014-03-16T09:50:32.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.016530416905879974365234375" lon="116.37469458393752574920654296875">
+        <ele>50</ele>
+        <time>2014-03-16T09:50:33.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01650954596698284149169921875" lon="116.37468184344470500946044921875">
+        <ele>49.799999237060546875</ele>
+        <time>2014-03-16T09:50:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01646302640438079833984375" lon="116.37465887703001499176025390625">
+        <ele>49.40000152587890625</ele>
+        <time>2014-03-16T09:50:36.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01641600392758846282958984375" lon="116.3746364973485469818115234375">
+        <ele>49</ele>
+        <time>2014-03-16T09:50:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>156</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.016376189887523651123046875" lon="116.37462534941732883453369140625">
+        <ele>48.799999237060546875</ele>
+        <time>2014-03-16T09:50:40.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01635330729186534881591796875" lon="116.3746244274079799652099609375">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:50:41.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01620779745280742645263671875" lon="116.37458930723369121551513671875">
+        <ele>48</ele>
+        <time>2014-03-16T09:50:47.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01609246246516704559326171875" lon="116.37457841075956821441650390625">
+        <ele>48</ele>
+        <time>2014-03-16T09:50:51.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01606547273695468902587890625" lon="116.3745751418173313140869140625">
+        <ele>48</ele>
+        <time>2014-03-16T09:50:52.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01591778360307216644287109375" lon="116.3745667599141597747802734375">
+        <ele>47.59999847412109375</ele>
+        <time>2014-03-16T09:50:58.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0158503092825412750244140625" lon="116.37455812655389308929443359375">
+        <ele>47</ele>
+        <time>2014-03-16T09:51:01.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01582222990691661834716796875" lon="116.3745593838393688201904296875">
+        <ele>46.799999237060546875</ele>
+        <time>2014-03-16T09:51:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>148</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01579389907419681549072265625" lon="116.37456214986741542816162109375">
+        <ele>46.799999237060546875</ele>
+        <time>2014-03-16T09:51:03.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>148</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01577378250658512115478515625" lon="116.374561898410320281982421875">
+        <ele>46.59999847412109375</ele>
+        <time>2014-03-16T09:51:04.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01562944613397121429443359375" lon="116.37460984289646148681640625">
+        <ele>46</ele>
+        <time>2014-03-16T09:51:09.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>153</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.015493072569370269775390625" lon="116.374656446278095245361328125">
+        <ele>45.200000762939453125</ele>
+        <time>2014-03-16T09:51:14.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01545962877571582794189453125" lon="116.3746695220470428466796875">
+        <ele>45</ele>
+        <time>2014-03-16T09:51:15.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>157</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.015374384820461273193359375" lon="116.37471134774386882781982421875">
+        <ele>45.200000762939453125</ele>
+        <time>2014-03-16T09:51:18.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01535971648991107940673828125" lon="116.37472492642700672149658203125">
+        <ele>45.200000762939453125</ele>
+        <time>2014-03-16T09:51:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01533138565719127655029296875" lon="116.37474353425204753875732421875">
+        <ele>45.40000152587890625</ele>
+        <time>2014-03-16T09:51:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.015232563018798828125" lon="116.3748178817331790924072265625">
+        <ele>46.200000762939453125</ele>
+        <time>2014-03-16T09:51:24.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01518805511295795440673828125" lon="116.374856270849704742431640625">
+        <ele>46.799999237060546875</ele>
+        <time>2014-03-16T09:51:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01513642258942127227783203125" lon="116.37490077875554561614990234375">
+        <ele>47.40000152587890625</ele>
+        <time>2014-03-16T09:51:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01505796797573566436767578125" lon="116.37499071657657623291015625">
+        <ele>48.40000152587890625</ele>
+        <time>2014-03-16T09:51:34.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01498588360846042633056640625" lon="116.37508568353950977325439453125">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:51:38.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01484842039644718170166015625" lon="116.37527167797088623046875">
+        <ele>48.59999847412109375</ele>
+        <time>2014-03-16T09:51:45.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01482830382883548736572265625" lon="116.37529908679425716400146484375">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:51:46.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01477398909628391265869140625" lon="116.3753761164844036102294921875">
+        <ele>46.799999237060546875</ele>
+        <time>2014-03-16T09:51:49.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01473794691264629364013671875" lon="116.375418864190578460693359375">
+        <ele>46</ele>
+        <time>2014-03-16T09:51:51.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0146567262709140777587890625" lon="116.37554719112813472747802734375">
+        <ele>45.40000152587890625</ele>
+        <time>2014-03-16T09:51:56.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01461808569729328155517578125" lon="116.3756098039448261260986328125">
+        <ele>45.200000762939453125</ele>
+        <time>2014-03-16T09:51:59.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>158</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01457475125789642333984375" lon="116.3756815530359745025634765625">
+        <ele>45.59999847412109375</ele>
+        <time>2014-03-16T09:52:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>159</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01450476236641407012939453125" lon="116.3757911883294582366943359375">
+        <ele>46.40000152587890625</ele>
+        <time>2014-03-16T09:52:06.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>160</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01442178152501583099365234375" lon="116.375949271023273468017578125">
+        <ele>48</ele>
+        <time>2014-03-16T09:52:11.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01440736465156078338623046875" lon="116.37598103843629360198974609375">
+        <ele>48.200000762939453125</ele>
+        <time>2014-03-16T09:52:12.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01435824669897556304931640625" lon="116.3761056773364543914794921875">
+        <ele>48.799999237060546875</ele>
+        <time>2014-03-16T09:52:16.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>163</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01431994140148162841796875" lon="116.37620215304195880889892578125">
+        <ele>49.40000152587890625</ele>
+        <time>2014-03-16T09:52:19.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>166</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.014307536184787750244140625" lon="116.37623182497918605804443359375">
+        <ele>49.40000152587890625</ele>
+        <time>2014-03-16T09:52:20.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>167</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01421106047928333282470703125" lon="116.376406252384185791015625">
+        <ele>50</ele>
+        <time>2014-03-16T09:52:26.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>161</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01419899053871631622314453125" lon="116.3764372654259204864501953125">
+        <ele>50</ele>
+        <time>2014-03-16T09:52:27.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>154</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01418474130332469940185546875" lon="116.376468278467655181884765625">
+        <ele>50</ele>
+        <time>2014-03-16T09:52:28.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>149</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01417216844856739044189453125" lon="116.37649350799620151519775390625">
+        <ele>50</ele>
+        <time>2014-03-16T09:52:29.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>149</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0141176022589206695556640625" lon="116.3766193203628063201904296875">
+        <ele>50.59999847412109375</ele>
+        <time>2014-03-16T09:52:33.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.01409924589097499847412109375" lon="116.37665393762290477752685546875">
+        <ele>50.799999237060546875</ele>
+        <time>2014-03-16T09:52:35.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension>
+            <ns3:hr>151</ns3:hr>
+          </ns3:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.02881065942347049713134765625" lon="116.36689287610352039337158203125">
+        <ele>40</ele>
+        <time>2014-03-16T10:18:53.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.0288083963096141815185546875" lon="116.36688918806612491607666015625">
+        <ele>40</ele>
+        <time>2014-03-16T10:18:54.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

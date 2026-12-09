@@ -1,0 +1,36 @@
+<gpx xmlns:ns3="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ns2="http://www.garmin.com/xmlschemas/GpxExtensions/v3" creator="Garmin Connect" version="1.1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/11.xsd">
+  <extensions>
+<distance>24599.76</distance>
+<average_hr></average_hr>
+<average_speed>1.0331534582086708</average_speed>
+<start_time>2016-01-31T01:37:00+00:00</start_time>
+<end_time>2016-01-31T08:13:50.363000+00:00</end_time>
+<moving_time></moving_time>
+<elapsed_time>23815.192</elapsed_time>
+</extensions>
+<metadata>
+    <link href="connect.garmin.com">
+      <text>Garmin Connect</text>
+    </link>
+    <time>2016-01-31T01:37:00.000Z</time>
+  </metadata>
+  <trk>
+    <type>multi_sport</type>
+    <trkseg>
+      <trkpt lat="40.0380874983966350555419921875" lon="116.20055593550205230712890625">
+        <ele>68</ele>
+        <time>2016-01-31T01:37:00.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+      <trkpt lat="40.03808959387242794036865234375" lon="116.20053824968636035919189453125">
+        <ele>68.1999969482421875</ele>
+        <time>2016-01-31T01:37:02.000Z</time>
+        <extensions>
+          <ns3:TrackPointExtension/>
+        </extensions>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
