@@ -37,6 +37,7 @@ env:
 
 jobs:
   sync:
+    if: vars.GARMIN_IMPORT_ENABLED == 'true'
     name: Sync
     runs-on: ubuntu-latest
     outputs:
