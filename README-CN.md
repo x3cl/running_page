@@ -6,7 +6,7 @@
 4. 本分支通过 Garmin Connect Personal API 手动导入自己的活动。准备好同步时，在项目目录运行
    `python3 run_page/garmin_personal_sync.py --region cn`（国际区选 `global`），再在隐藏提示输入该区的个人 API 密钥。
    需恢复时，在 GitHub 仓库的 Actions variables 中设 `GARMIN_IMPORT_ENABLED=true` 才允许手动运行。手动工作流从 Actions secret `GARMIN_PERSONAL_API_KEY` 读取，运行时选择地区。工作流会将新增运动文件提交到仓库并更新网页。
-   暂停期间无需运行。网页构建使用仓库已有数据。下文旧教程中的账户密码和跨区上传步骤不适用于这个导入入口。
+   暂停期间无需运行。网页构建使用仓库已有数据。中国区到国际区的转存由下述 Mac 专用入口处理。
 
 5. 2024.09.29: Added `Elevation Gain` field, If you forked the project before this update, please run the following command:
    - To resolve errors: `sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: activities.elevation_gain`
@@ -39,6 +39,15 @@ R.I.P. 希望大家都能健康顺利的跑过终点，逝者安息。
 ![running_page](https://user-images.githubusercontent.com/15976103/98808834-c02f1d80-2457-11eb-9a7c-70e91faa5e30.gif)
 
 </details>
+
+
+### 每日摘要与跨区转存
+
+Mac 在上海时间每日 06:15 汇总最近两个已结束的自然日，离线期间遗漏的日期会在下次补齐。日常刷新只读活动列表与每日热量。记录字段为日期、活动次数、总距离（米）、总时长（秒）与全天消耗（千卡，包含静息消耗，缺失为 null）。Skill 读取选定仓库的 `garmin-daily` 分支根目录 `daily.json`，私有仓库需要对该仓库的只读权限。摘要分支独立于网页发布。
+
+在 Mac 项目根目录用 `python3 scripts/configure-garmin-mac.py cn` 的隐藏提示保存中国区个人密钥。选定仓库后，将其 `owner/repo` 写入 `~/Library/Application Support/running_page/summary-repository`。如需立即刷新，运行 `scripts/publish-garmin-daily.sh`。若选公开仓库，所有人均可读取历史记录。
+
+若要从中国区转存到国际区，请用 `python3 scripts/configure-garmin-mac.py global` 在本机单独授权国际账号，再用 `python3 run_page/garmin_sync_cn_global.py` 手动转存最近七天。可以用 `--since YYYY-MM-DD` 指定起始日。Mac 会先查国际区已有活动，下载缺少的原始文件，并单独保存上传回执状态。上传结果不确定时，下次会先查国际区，避免重复发送。定时摘要与 NAS 静态网站均不执行转存。
 
 ## [大家的跑步主页展示](https://github.com/yihong0618/running_page/issues/12)
 
