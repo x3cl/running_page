@@ -26,11 +26,30 @@ def gpg(directory, args, data=None):
     return result.stdout
 
 
-def save(directory, key, session):
+def ensure_recipient(directory):
+    if not gpg(directory, ["--with-colons", "--list-secret-keys"]).strip():
+        gpg(
+            directory,
+            [
+                "--pinentry-mode",
+                "loopback",
+                "--passphrase",
+                "",
+                "--quick-gen-key",
+                IDENTITY,
+                "rsa3072",
+                "encr",
+                "0",
+            ],
+        )
+
+
+def write_envelope(directory, name, fields):
+    ensure_recipient(directory)
     encrypted = gpg(
         directory,
         ["--trust-model", "always", "--encrypt", "--recipient", IDENTITY],
-        json.dumps({"cn": key, "global": session}).encode(),
+        json.dumps(fields).encode(),
     )
     if not encrypted:
         raise RuntimeError("Empty encrypted envelope")
@@ -39,9 +58,36 @@ def save(directory, key, session):
             temp.write(encrypted)
             temp.flush()
             os.fsync(temp.fileno())
-            os.replace(temp.name, directory / "weekly.gpg")
+            os.replace(temp.name, directory / name)
         finally:
             Path(temp.name).unlink(missing_ok=True)
+
+
+def save(directory, key, session):
+    write_envelope(directory, "weekly.gpg", {"cn": key, "global": session})
+
+
+def staged_key(directory):
+    path = directory / "cn.gpg"
+    if not path.is_file():
+        return None
+    return json.loads(gpg(directory, ["--decrypt", str(path)]))["cn"]
+
+
+def stage_cn(directory):
+    if (directory / "weekly.gpg").exists():
+        raise SystemExit("A complete weekly authorization already exists.")
+    key = (
+        getpass("Garmin China Personal API key: ")
+        if sys.stdin.isatty()
+        else sys.stdin.readline()
+    ).strip()
+    if not key.startswith("GCDC_") or len(key) < 55 or any(c.isspace() for c in key):
+        raise SystemExit("Invalid China Personal API key format")
+    write_envelope(directory, "cn.gpg", {"cn": key})
+    if staged_key(directory) != key:
+        raise RuntimeError("China key verification failed")
+    print("China key encrypted and verified on NAS.")
 
 
 def load(directory):
@@ -58,7 +104,7 @@ def setup(directory):
         raise SystemExit("Run relay --setup-weekly in an SSH terminal.")
     import garth
 
-    key = getpass("Garmin China Personal API key: ").strip()
+    key = staged_key(directory) or getpass("Garmin China Personal API key: ").strip()
     if not key.startswith("GCDC_") or any(c.isspace() for c in key):
         raise SystemExit("Invalid China Personal API key format")
     destination = garth.Client()
@@ -73,25 +119,11 @@ def setup(directory):
     destination.login(
         email, password, prompt_mfa=lambda: getpass("Garmin Global MFA code: ")
     )
-    if not gpg(directory, ["--with-colons", "--list-secret-keys"]).strip():
-        gpg(
-            directory,
-            [
-                "--pinentry-mode",
-                "loopback",
-                "--passphrase",
-                "",
-                "--quick-gen-key",
-                IDENTITY,
-                "rsa3072",
-                "encr",
-                "0",
-            ],
-        )
     session = destination.dumps()
     save(directory, key, session)
     if load(directory) != {"cn": key, "global": session}:
         raise RuntimeError("Credential verification failed")
+    (directory / "cn.gpg").unlink(missing_ok=True)
     print("NAS credentials saved. The next scheduled transfer will use them.")
 
 

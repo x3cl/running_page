@@ -162,6 +162,7 @@ def main():
     options = parser.add_mutually_exclusive_group()
     options.add_argument("--weekly", action="store_true")
     options.add_argument("--setup-weekly", action="store_true")
+    options.add_argument("--store-cn-key", action="store_true")
     options.add_argument(
         "--since", type=date.fromisoformat, default=today - timedelta(days=6)
     )
@@ -178,6 +179,11 @@ def main():
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             raise SystemExit("A cross-region transfer is already running")
+        if args.store_cn_key:
+            from garmin_weekly import stage_cn
+
+            stage_cn(state)
+            return
         if args.setup_weekly:
             from garmin_weekly import setup
 
