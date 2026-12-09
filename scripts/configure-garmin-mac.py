@@ -1,7 +1,6 @@
 """Provision the Mac runner's Keychain items in a local Terminal."""
 
 import argparse
-import base64
 from getpass import getpass
 import re
 import subprocess
@@ -41,28 +40,14 @@ def store(service, value):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("account", choices=["cn", "global"])
-    args = parser.parse_args()
+    parser.add_argument("account", choices=["cn"])
+    parser.parse_args()
     if sys.platform != "darwin" or not sys.stdin.isatty():
         parser.exit(1, "Open this command in a local Mac Terminal.\n")
-    if args.account == "cn":
-        key = getpass("Garmin China Personal API key: ").strip()
-        if not key.startswith("GCDC_"):
-            parser.exit(1, "Invalid Personal API key format.\n")
-        store("running_page.garmin.cn.personal", key)
-    else:
-        import garth
-
-        client = garth.Client()
-        client.configure(domain="garmin.com", ssl_verify=True, telemetry_enabled=False)
-        email = input("Garmin Global account email: ").strip()
-        password = getpass("Garmin Global password: ")
-        client.login(
-            email, password, prompt_mfa=lambda: getpass("Garmin Global MFA code: ")
-        )
-        session = client.dumps()
-        base64.b64decode(session, validate=True)
-        store("running_page.garmin.global.session", session)
+    key = getpass("Garmin China Personal API key: ").strip()
+    if not key.startswith("GCDC_"):
+        parser.exit(1, "Invalid Personal API key format.\n")
+    store("running_page.garmin.cn.personal", key)
     print("Verified Keychain item.")
 
 

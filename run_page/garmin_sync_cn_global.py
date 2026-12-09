@@ -1,14 +1,17 @@
-"""Mirror original activities from China to Global, on the owner's Mac only."""
+"""Mirror original activities from China to Global, on the Synology NAS."""
 
 import argparse
 from datetime import date, datetime, timedelta
+import fcntl
+from getpass import getpass
+import os
 from pathlib import Path
 import sqlite3
 import sys
 from tempfile import TemporaryDirectory
 
 import httpx
-from garmin_daily import SEARCH, ZONE, activity_window, authorize, credential, records
+from garmin_daily import SEARCH, ZONE, activity_window, authorize, records
 from garmin_personal_sync import HOSTS, MAX_FILE_SIZE, save_original
 
 
@@ -104,34 +107,70 @@ def relay(source, destination, ledger, start, end):
             )
 
 
-def main():
-    if sys.platform != "darwin":
-        raise SystemExit("Cross-region transfers run on the Mac only")
+def run_on_nas(ledger, start, end):
     import garth
 
-    today = datetime.now(ZONE).date()
+    key = os.environ.pop("GARMIN_PERSONAL_API_KEY", "")
+    session = os.environ.pop("GARMIN_GLOBAL_SESSION", "")
+    if not sys.stdin.isatty() and not (key and session):
+        raise SystemExit(
+            "Both China and Global credentials are required. Open the relay in an SSH terminal."
+        )
+    if not key:
+        key = getpass("Garmin China Personal API key: ").strip()
+    if not key.startswith("GCDC_") or any(c.isspace() for c in key):
+        raise SystemExit("Invalid China Personal API key format")
+    destination = garth.Client()
+    destination.configure(
+        domain="garmin.com", ssl_verify=True, retries=0, telemetry_enabled=False
+    )
+    destination.sess.trust_env = False
+    if session:
+        destination.loads(session)
+        if destination.domain != "garmin.com":
+            raise SystemExit("A Garmin Global session is required")
+    else:
+        email = input("Garmin Global account email: ").strip()
+        password = getpass("Garmin Global password: ")
+        if not email or not password:
+            raise SystemExit("Global credentials are required")
+        destination.login(
+            email, password, prompt_mfa=lambda: getpass("Garmin Global MFA code: ")
+        )
+    with httpx.Client(base_url=HOSTS["cn"], timeout=60, trust_env=False) as source:
+        authorize(source, key)
+        relay(source, destination, ledger, start, end)
+
+
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    today = datetime.now(ZONE).date()
     parser.add_argument(
         "--since", type=date.fromisoformat, default=today - timedelta(days=6)
     )
     args = parser.parse_args()
+    if sys.platform != "linux" or not Path("/etc.defaults/VERSION").is_file():
+        raise SystemExit("Cross-region transfers run on the Synology NAS only")
     if args.since > today:
         parser.error("start date is in the future")
-    destination = garth.Client()
-    destination.loads(
-        credential("GARMIN_GLOBAL_SESSION", "running_page.garmin.global.session")
-    )
-    if destination.domain != "garmin.com":
-        raise SystemExit("A Garmin Global session is required")
-    destination.configure(ssl_verify=True, retries=0, telemetry_enabled=False)
-    state = Path.home() / "Library/Application Support/running_page"
+    os.umask(0o077)
+    state = Path.home() / ".local/state/running-page-relay"
     state.mkdir(mode=0o700, parents=True, exist_ok=True)
-    with sqlite3.connect(state / "cross-region.sqlite3") as ledger, httpx.Client(
-        base_url=HOSTS["cn"], timeout=60, trust_env=False
-    ) as source:
-        authorize(source)
-        relay(source, destination, ledger, args.since, today)
+    with (state / "relay.lock").open("a") as lock:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            raise SystemExit("A cross-region transfer is already running")
+        with sqlite3.connect(state / "cross-region.sqlite3") as ledger:
+            run_on_nas(ledger, args.since, today)
+    print("Cross-region check complete.")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as error:
+        # Upstream exceptions can include account details or response bodies.
+        raise SystemExit(
+            f"Transfer stopped ({type(error).__name__}); check credentials and the NAS ledger."
+        )

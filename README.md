@@ -497,42 +497,11 @@ python run_page/garmin_sync.py xxxxxxxxxxxxxx(secret_string)  --is-cn --only-run
 
 ### Garmin-CN to Garmin
 
-<details>
-<summary> Sync your <code>Garmin-CN</code> data to <code>Garmin</code></summary>
+The Synology NAS reads original activities with a China Personal API key and uploads missing activities to the Global account. The command prompts for credentials and checks the last seven days by default.
 
-<br>
-
-- If you only want to sync `type running` add args --only-run
-  **The Python version must be >=3.10**
-
-#### Get Garmin CN Secret
-
-Enter the following command in the terminal
-
-```bash
-# to get secret_string
-python run_page/get_garmin_secret.py ${your email} ${your password} --is-cn
+```sh
+ssh -t x3cl@192.168.0.120 '~/.local/share/running-page-relay/bin/relay'
 ```
-
-#### Get Garmin Secret
-
-Enter the following command in the terminal
-
-```bash
-# to get secret_string
-python run_page/get_garmin_secret.py ${your email} ${your password}
-```
-
-#### Sync Garmin CN to Garmin
-
-Enter the following command in the terminal
-
-```bash
-# to sync garmin-cn to garmin-global
-python run_page/garmin_sync_cn_global.py ${garmin_cn_secret_string} ${garmin_secret_string}
-```
-
-</details>
 
 ### Nike Run Club New
 

@@ -6,7 +6,7 @@
 4. 本分支通过 Garmin Connect Personal API 手动导入自己的活动。准备好同步时，在项目目录运行
    `python3 run_page/garmin_personal_sync.py --region cn`（国际区选 `global`），再在隐藏提示输入该区的个人 API 密钥。
    需恢复时，在 GitHub 仓库的 Actions variables 中设 `GARMIN_IMPORT_ENABLED=true` 才允许手动运行。手动工作流从 Actions secret `GARMIN_PERSONAL_API_KEY` 读取，运行时选择地区。工作流会将新增运动文件提交到仓库并更新网页。
-   暂停期间无需运行。网页构建使用仓库已有数据。中国区到国际区的转存由下述 Mac 专用入口处理。
+   暂停期间无需运行。网页构建使用仓库已有数据。中国区到国际区的转存由下述群晖专用入口处理。
 
 5. 2024.09.29: Added `Elevation Gain` field, If you forked the project before this update, please run the following command:
    - To resolve errors: `sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: activities.elevation_gain`
@@ -47,7 +47,7 @@ Mac 在上海时间每日 06:15 汇总最近两个已结束的自然日，离线
 
 在 Mac 项目根目录用 `python3 scripts/configure-garmin-mac.py cn` 的隐藏提示保存中国区个人密钥。选定仓库后，将其 `owner/repo` 写入 `~/Library/Application Support/running_page/summary-repository`。如需立即刷新，运行 `scripts/publish-garmin-daily.sh`。若选公开仓库，所有人均可读取历史记录。
 
-若要从中国区转存到国际区，请用 `python3 scripts/configure-garmin-mac.py global` 在本机单独授权国际账号，再用 `python3 run_page/garmin_sync_cn_global.py` 手动转存最近七天。可以用 `--since YYYY-MM-DD` 指定起始日。Mac 会先查国际区已有活动，下载缺少的原始文件，并单独保存上传回执状态。上传结果不确定时，下次会先查国际区，避免重复发送。定时摘要与 NAS 静态网站均不执行转存。
+跨区转存只在群晖运行，使用下方「Garmin-CN to Garmin」中的 SSH 命令。支持 `--since YYYY-MM-DD`；上传回执保存在群晖用户私有目录。Mac 的定时摘要独立运行。
 
 ## [大家的跑步主页展示](https://github.com/yihong0618/running_page/issues/12)
 
@@ -632,39 +632,11 @@ python run_page/garmin_sync.py xxxxxxxxxx --is-cn --only-run
 
 ### Garmin-CN to Garmin
 
-<details>
-<summary> 同步佳明 CN 数据到 佳明国际区</summary>
+中国区个人密钥用于读取原始活动，国际区账号用于上传。命令在群晖执行，按提示输入凭据；默认检查最近七天。
 
-<br>
-
-- 如果你只想同步 `type running` 使用参数 --only-run
-  **The Python version must be >=3.10**
-
-#### 获取佳明 CN 的密钥
-
-在终端中输入以下命令
-
-```bash
-python run_page/get_garmin_secret.py ${your email} ${your password} --is-cn
+```sh
+ssh -t x3cl@192.168.0.120 '~/.local/share/running-page-relay/bin/relay'
 ```
-
-#### 获取佳明全球的密钥
-
-在终端中输入以下命令
-
-```bash
-python run_page/get_garmin_secret.py ${your email} ${your password}
-```
-
-#### 同步 佳明 CN 到 佳明全球
-
-在终端中输入以下命令
-
-```bash
-python run_page/garmin_sync_cn_global.py ${garmin_cn_secret_string} ${garmin_secret_string}
-```
-
-</details>
 
 ### Nike Run Club New
 

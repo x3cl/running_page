@@ -33,8 +33,9 @@ def credential(variable, service):
     return value
 
 
-def authorize(client):
-    key = credential("GARMIN_PERSONAL_API_KEY", "running_page.garmin.cn.personal")
+def authorize(client, key=None):
+    if key is None:
+        key = credential("GARMIN_PERSONAL_API_KEY", "running_page.garmin.cn.personal")
     if not key.startswith("GCDC_") or any(c.isspace() for c in key):
         raise ValueError("Invalid Personal API key format")
     reply = client.post(TOKEN_PATH, headers={"Authorization": "ApiKey " + key})

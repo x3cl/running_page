@@ -1,4 +1,4 @@
-"""Offline contracts for the daily feed and Mac-only cross-region relay."""
+"""Offline contracts for the daily feed and NAS-only cross-region relay."""
 
 import io
 import json
@@ -61,6 +61,35 @@ class Contracts(unittest.TestCase):
             self.assertIsNone(doc["days"]["2026-12-07"]["total_kcal"])
             self.assertNotIn("private title", output.read_text())
             self.assertEqual(calls, [SUMMARY, SEARCH])
+
+    def test_new_activity_is_uploaded_once(self):
+        blob = io.BytesIO()
+        with ZipFile(blob, "w") as archive:
+            archive.writestr("from-watch.fit", b"original FIT")
+
+        def fake(request):
+            if request.url.path == SEARCH:
+                return httpx.Response(200, json=[ACTIVITY])
+            return httpx.Response(200, content=blob.getvalue())
+
+        class Global:
+            def __init__(self):
+                self.uploads = []
+
+            def connectapi(self, *args, **kwargs):
+                return []
+
+            def upload(self, original):
+                self.uploads.append(original.read())
+                return {"detailedImportResult": {"successes": [{"internalId": 72}]}}
+
+        dest = Global()
+        with sqlite3.connect(":memory:") as db, httpx.Client(
+            base_url="https://unit.invalid", transport=httpx.MockTransport(fake)
+        ) as source:
+            relay(source, dest, db, DAY, DAY)
+            relay(source, dest, db, DAY, DAY)
+        self.assertEqual(dest.uploads, [b"original FIT"])
 
     def test_failed_upload_is_not_replayed(self):
         blob = io.BytesIO()
