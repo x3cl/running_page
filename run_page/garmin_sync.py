@@ -3,7 +3,6 @@ Python 3 API wrapper for Garmin Connect to get your statistics.
 Copy most code from https://github.com/cyberjunky/python-garminconnect
 """
 
-import argparse
 import asyncio
 import datetime as dt
 import logging
@@ -18,9 +17,8 @@ from lxml import etree
 import aiofiles
 import garth
 import httpx
-from config import FOLDER_DICT, JSON_FILE, SQL_FILE
+from config import FOLDER_DICT
 from garmin_device_adaptor import process_garmin_data
-from utils import make_activities_file
 
 # logging.basicConfig(level=logging.DEBUG)
 logger = logging.getLogger(__name__)
@@ -394,82 +392,5 @@ async def download_new_activities(
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "secret_string", nargs="?", help="secret_string fro get_garmin_secret.py"
-    )
-    parser.add_argument(
-        "--is-cn",
-        dest="is_cn",
-        action="store_true",
-        help="if garmin account is cn",
-    )
-    parser.add_argument(
-        "--only-run",
-        dest="only_run",
-        action="store_true",
-        help="if is only for running",
-    )
-    parser.add_argument(
-        "--tcx",
-        dest="download_file_type",
-        action="store_const",
-        const="tcx",
-        default="gpx",
-        help="to download personal documents or ebook",
-    )
-    parser.add_argument(
-        "--fit",
-        dest="download_file_type",
-        action="store_const",
-        const="fit",
-        default="gpx",
-        help="to download personal documents or ebook",
-    )
-    options = parser.parse_args()
-    secret_string = options.secret_string
-    auth_domain = "CN" if options.is_cn else "COM"  # Default to COM if not specified
-    file_type = options.download_file_type
-    is_only_running = options.only_run
-    if secret_string is None:
-        print("Missing argument nor valid configuration file")
-        sys.exit(1)
-    folder = FOLDER_DICT.get(file_type, "gpx")
-    # make gpx or tcx dir
-    if not os.path.exists(folder):
-        os.mkdir(folder)
-    downloaded_ids = get_downloaded_ids(folder)
-
-    if file_type == "fit":
-        gpx_folder = FOLDER_DICT["gpx"]
-        if not os.path.exists(gpx_folder):
-            os.mkdir(gpx_folder)
-        downloaded_gpx_ids = get_downloaded_ids(gpx_folder)
-        # merge downloaded_ids:list
-        downloaded_ids = list(set(downloaded_ids + downloaded_gpx_ids))
-
-    loop = asyncio.get_event_loop()
-    future = asyncio.ensure_future(
-        download_new_activities(
-            secret_string,
-            auth_domain,
-            downloaded_ids,
-            is_only_running,
-            folder,
-            file_type,
-        )
-    )
-    loop.run_until_complete(future)
-    new_ids, id2title = future.result()
-    # fit may contain gpx(maybe upload by user)
-    if file_type == "fit":
-        make_activities_file(
-            SQL_FILE,
-            FOLDER_DICT["gpx"],
-            JSON_FILE,
-            file_suffix="gpx",
-            activity_title_dict=id2title,
-        )
-    make_activities_file(
-        SQL_FILE, folder, JSON_FILE, file_suffix=file_type, activity_title_dict=id2title
-    )
+    # Legacy callers may supply passwords on argv. Never echo those arguments.
+    sys.exit("Use garmin_personal_sync.py --region cn or --region global for activity imports.")

@@ -23,7 +23,6 @@ RUN npm config set registry https://registry.npmmirror.com \
 FROM develop-py AS data
 ARG app
 ARG nike_refresh_token
-ARG secret_string
 ARG client_id
 ARG client_secret
 ARG refresh_token
@@ -38,10 +37,8 @@ RUN DUMMY=${DUMMY}; \
   echo $app ; \
   if [ "$app" = "NRC" ] ; then \
   python3 run_page/nike_sync.py ${nike_refresh_token}; \
-  elif [ "$app" = "Garmin" ] ; then \
-  python3 run_page/garmin_sync.py ${secret_string} ; \
-  elif [ "$app" = "Garmin-CN" ] ; then \
-  python3 run_page/garmin_sync.py ${secret_string} --is-cn ; \
+  elif [ "$app" = "Garmin" ] || [ "$app" = "Garmin-CN" ] ; then \
+  echo "Building the site from existing Garmin activity data"; \
   elif [ "$app" = "Strava" ] ; then \
   python3 run_page/strava_sync.py ${client_id} ${client_secret} ${refresh_token};\
   elif [ "$app" = "Nike_to_Strava" ] ; then \

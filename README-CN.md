@@ -3,13 +3,10 @@
 1. clone or Fork before vercel 404 need to pull the latest code
 2. python in README means python3 python
 3. use v2.0 need change vercel setting from gatsby to vite
-4. 2023.09.26 garmin need secret_string(and in Actions) get
-
-   ```bash
-     python run_page/get_garmin_secret.py ${email} ${password}
-     # if cn
-     python run_page/get_garmin_secret.py ${email} ${password} --is-cn
-   ```
+4. 本分支通过 Garmin Connect Personal API 手动导入自己的活动。准备好同步时，在项目目录运行
+   `python3 run_page/garmin_personal_sync.py --region cn`（国际区选 `global`），再在隐藏提示输入该区的个人 API 密钥。
+   GitHub 手动工作流从 Actions secret `GARMIN_PERSONAL_API_KEY` 读取，运行时选择地区。工作流会将新增运动文件提交到仓库并更新网页。
+   暂停期间无需运行。网页构建使用仓库已有数据。下文旧教程中的账户密码和跨区上传步骤不适用于这个导入入口。
 
 5. 2024.09.29: Added `Elevation Gain` field, If you forked the project before this update, please run the following command:
    - To resolve errors: `sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: activities.elevation_gain`
