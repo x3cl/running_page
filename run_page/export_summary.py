@@ -55,7 +55,9 @@ def build_summary(activities: list[dict], days: int = 30) -> str:
     recent_7d = [(dt, it) for dt, it in parsed if dt >= cutoff_7d]
 
     def summarize_bucket(bucket: list[tuple[datetime, dict]]):
-        by_type = defaultdict(lambda: {"count": 0, "sec": 0.0, "dist": 0.0, "hr_sum": 0.0, "hr_cnt": 0})
+        by_type = defaultdict(
+            lambda: {"count": 0, "sec": 0.0, "dist": 0.0, "hr_sum": 0.0, "hr_cnt": 0}
+        )
         total_sec = 0.0
         total_dist = 0.0
         for _, it in bucket:
@@ -94,22 +96,34 @@ def build_summary(activities: list[dict], days: int = 30) -> str:
         f"- 总计: {len(recent_7d)} 次 | {sec_7 / 3600:.1f} 小时 | {dist_7 / 1000:.1f} km",
     ]
     for t, st in sorted(by_type_7.items(), key=lambda x: x[1]["sec"], reverse=True):
-        hr_str = f" | 均心率 {st['hr_sum'] / st['hr_cnt']:.0f} bpm" if st["hr_cnt"] else ""
-        lines.append(f"  - {t}: {st['count']} 次 | {st['sec'] / 3600:.1f}h | {st['dist'] / 1000:.1f} km{hr_str}")
+        hr_str = (
+            f" | 均心率 {st['hr_sum'] / st['hr_cnt']:.0f} bpm" if st["hr_cnt"] else ""
+        )
+        lines.append(
+            f"  - {t}: {st['count']} 次 | {st['sec'] / 3600:.1f}h | {st['dist'] / 1000:.1f} km{hr_str}"
+        )
 
-    lines.extend([
-        "",
-        f"## 近 {days} 天汇总（{cutoff_30d.strftime('%Y-%m-%d')} ~ {latest_dt.strftime('%Y-%m-%d')}）",
-        f"- 总计: {len(recent_30d)} 次 | {sec_30 / 3600:.1f} 小时 | {dist_30 / 1000:.1f} km",
-    ])
+    lines.extend(
+        [
+            "",
+            f"## 近 {days} 天汇总（{cutoff_30d.strftime('%Y-%m-%d')} ~ {latest_dt.strftime('%Y-%m-%d')}）",
+            f"- 总计: {len(recent_30d)} 次 | {sec_30 / 3600:.1f} 小时 | {dist_30 / 1000:.1f} km",
+        ]
+    )
     for t, st in sorted(by_type_30.items(), key=lambda x: x[1]["sec"], reverse=True):
-        hr_str = f" | 均心率 {st['hr_sum'] / st['hr_cnt']:.0f} bpm" if st["hr_cnt"] else ""
-        lines.append(f"  - {t}: {st['count']} 次 | {st['sec'] / 3600:.1f}h | {st['dist'] / 1000:.1f} km{hr_str}")
+        hr_str = (
+            f" | 均心率 {st['hr_sum'] / st['hr_cnt']:.0f} bpm" if st["hr_cnt"] else ""
+        )
+        lines.append(
+            f"  - {t}: {st['count']} 次 | {st['sec'] / 3600:.1f}h | {st['dist'] / 1000:.1f} km{hr_str}"
+        )
 
     lines.extend(["", "## 近 6 个月月度负荷"])
     for ym in recent_months:
         st = monthly[ym]
-        lines.append(f"- {ym}: {st['count']} 次 | {st['sec'] / 3600:.1f} 小时 | {st['dist'] / 1000:.1f} km")
+        lines.append(
+            f"- {ym}: {st['count']} 次 | {st['sec'] / 3600:.1f} 小时 | {st['dist'] / 1000:.1f} km"
+        )
 
     lines.extend(["", f"## 近 {days} 天活动明细"])
     for dt, it in recent_30d:
@@ -130,10 +144,20 @@ def build_summary(activities: list[dict], days: int = 30) -> str:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Export recent Garmin activities summary.")
-    parser.add_argument("--input", default="src/static/activities.json", help="Input activities.json path")
-    parser.add_argument("--output", default="public/garmin_summary.txt", help="Output summary file path")
-    parser.add_argument("--days", type=int, default=30, help="Number of recent days to include")
+    parser = argparse.ArgumentParser(
+        description="Export recent Garmin activities summary."
+    )
+    parser.add_argument(
+        "--input",
+        default="src/static/activities.json",
+        help="Input activities.json path",
+    )
+    parser.add_argument(
+        "--output", default="public/garmin_summary.txt", help="Output summary file path"
+    )
+    parser.add_argument(
+        "--days", type=int, default=30, help="Number of recent days to include"
+    )
     args = parser.parse_args()
 
     input_path = Path(args.input)

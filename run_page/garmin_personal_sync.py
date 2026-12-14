@@ -39,9 +39,10 @@ def save_original(activity_id, data, folders):
         suffix = Path(member.filename).suffix.lower()
         dest = Path(folders[suffix[1:]]) / (activity_id + suffix)
         dest.parent.mkdir(exist_ok=True, parents=True)
-        with archive.open(member) as src, NamedTemporaryFile(
-            dir=dest.parent, delete=False
-        ) as tmp:
+        with (
+            archive.open(member) as src,
+            NamedTemporaryFile(dir=dest.parent, delete=False) as tmp,
+        ):
             try:
                 shutil.copyfileobj(src, tmp)
                 tmp.flush()

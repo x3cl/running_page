@@ -46,9 +46,12 @@ class Contracts(unittest.TestCase):
                 },
             )
 
-        with tempfile.TemporaryDirectory() as tmp, httpx.Client(
-            base_url="https://unit.invalid", transport=httpx.MockTransport(fake)
-        ) as client:
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            httpx.Client(
+                base_url="https://unit.invalid", transport=httpx.MockTransport(fake)
+            ) as client,
+        ):
             output = Path(tmp) / "daily.json"
             refresh(output, client, DAY)
             doc = json.loads(output.read_text())
@@ -84,9 +87,12 @@ class Contracts(unittest.TestCase):
                 return {"detailedImportResult": {"successes": [{"internalId": 72}]}}
 
         dest = Global()
-        with sqlite3.connect(":memory:") as db, httpx.Client(
-            base_url="https://unit.invalid", transport=httpx.MockTransport(fake)
-        ) as source:
+        with (
+            sqlite3.connect(":memory:") as db,
+            httpx.Client(
+                base_url="https://unit.invalid", transport=httpx.MockTransport(fake)
+            ) as source,
+        ):
             relay(source, dest, db, DAY, DAY)
             relay(source, dest, db, DAY, DAY)
         self.assertEqual(dest.uploads, [b"original FIT"])
@@ -113,9 +119,12 @@ class Contracts(unittest.TestCase):
                 raise TimeoutError
 
         dest = Destination()
-        with sqlite3.connect(":memory:") as db, httpx.Client(
-            base_url="https://unit.invalid", transport=httpx.MockTransport(fake)
-        ) as src:
+        with (
+            sqlite3.connect(":memory:") as db,
+            httpx.Client(
+                base_url="https://unit.invalid", transport=httpx.MockTransport(fake)
+            ) as src,
+        ):
             with self.assertRaises(TimeoutError):
                 relay(src, dest, db, DAY, DAY)
             with self.assertRaisesRegex(RuntimeError, "uncertain upload"):

@@ -94,7 +94,8 @@ class TrackLoader:
         tracks = self._filter_tracks(tracks)
         # filter out tracks with length < min_length, but keep climbing activities
         return [
-            t for t in tracks
+            t
+            for t in tracks
             if t.length >= self.min_length or self._is_climbing_track(t)
         ]
 

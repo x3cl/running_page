@@ -393,4 +393,6 @@ async def download_new_activities(
 
 if __name__ == "__main__":
     # Legacy callers may supply passwords on argv. Never echo those arguments.
-    sys.exit("Use garmin_personal_sync.py --region cn or --region global for activity imports.")
+    sys.exit(
+        "Use garmin_personal_sync.py --region cn or --region global for activity imports."
+    )
