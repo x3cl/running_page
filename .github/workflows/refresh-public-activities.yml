@@ -1,0 +1,50 @@
+name: Refresh published Garmin activities
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/refresh-public-activities.yml']
+    branches: [master]
+concurrency:
+  group: refresh-published-activities
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.publish.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - name: Fetch public activity fields and update the archive
+        run: |
+          curl --fail --silent --show-error --retry 3 --connect-timeout 15 --max-time 60 \
+            https://x3cl.net:5001/garmin/garmin_recent.json -o "$RUNNER_TEMP/garmin_recent.json"
+          python3 run_page/public_activity_feed.py src/static/activities.json "$RUNNER_TEMP/garmin_recent.json"
+          python3 run_page/export_summary.py --input src/static/activities.json --output public/garmin_summary.txt
+      - name: Commit changes
+        id: publish
+        run: |
+          if git diff --quiet -- src/static/activities.json public/garmin_summary.txt; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          else
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- src/static/activities.json public/garmin_summary.txt
+            git commit -m 'Refresh public Garmin activities'
+            git push origin HEAD:master
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+  pages:
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'true'
+    permissions:
+      contents: read
+      actions: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/gh-pages.yml

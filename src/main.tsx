@@ -76,10 +76,19 @@ const routes = createBrowserRouter(
   { basename: import.meta.env.BASE_URL }
 );
 
-ReactDOM.createRoot(document.getElementById('root')!).render(
+const mount = () => ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <HelmetProvider>
       <RouterProvider router={routes} />
     </HelmetProvider>
   </React.StrictMode>
 );
+
+// On Synology the timer publishes an activity delta between frontend builds.
+if (import.meta.env.VITE_GARMIN_LIVE === '1') {
+  import('./utils/loadGarminActivities').then(({ loadGarminActivities }) =>
+    loadGarminActivities()
+  ).catch(() => {}).finally(mount);
+} else {
+  mount();
+}
