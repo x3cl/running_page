@@ -50,3 +50,7 @@ build-backend = "pdm.backend"
 
 [tool.pdm]
 distribution = true
+
+[tool.ruff.lint]
+# Keep the checks used by CI before Ruff 0.16 expanded its default rule set.
+select = ["E4", "E7", "E9", "F"]
