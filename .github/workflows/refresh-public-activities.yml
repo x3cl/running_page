@@ -48,3 +48,6 @@ jobs:
       pages: write
       id-token: write
     uses: ./.github/workflows/gh-pages.yml
+    with:
+      save_data_in_github_cache: false
+      data_cache_prefix: track_data
