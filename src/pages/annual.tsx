@@ -5,22 +5,23 @@ import { useSearchParams, useNavigate } from 'react-router-dom';
 import Layout from '@/components/Layout';
 import RunTable from '@/components/RunTable';
 import { TrackWall } from '@/components/TrackWall';
+import { ARCHERY_COLOR, ArcheryIcon } from '@/components/ArcheryIcon';
 import { MonthlyStatsHeader } from '@/components/MonthlyStatsHeader';
 import { ViewSwitcher } from '@/components/ViewSwitcher';
 import useActivities from '@/hooks/useActivities';
 import useSiteMetadata from '@/hooks/useSiteMetadata';
 import {
-  Activity,
   filterAndSortRuns,
   sortDateFunc,
   titleForShow,
   RunIds,
   getClimbCategory,
+  isArcheryActivity,
   isFitnessActivity,
 } from '@/utils/utils';
 import { useTheme } from '@/hooks/useTheme';
 
-type SportFilter = 'all' | 'run' | 'trail' | 'climb' | 'hike' | 'ride' | 'fitness' | 'other';
+type SportFilter = 'all' | 'run' | 'trail' | 'climb' | 'hike' | 'ride' | 'fitness' | 'archery' | 'other';
 
 const parseActivitySecs = (duration: any): number => {
   if (!duration) return 0;
@@ -50,7 +51,7 @@ const formatDuration = (totalSecs: number): string => {
 };
 
 const AnnualPage = () => {
-  const { siteTitle, siteUrl } = useSiteMetadata();
+  const { siteTitle } = useSiteMetadata();
   const { activities, years } = useActivities();
   const { theme } = useTheme();
   const [searchParams, setSearchParams] = useSearchParams();
@@ -144,6 +145,7 @@ const AnnualPage = () => {
       let hikes = 0;
       let rides = 0;
       let fitness = 0;
+      let archery = 0;
       let others = 0;
 
       acts.forEach((act) => {
@@ -157,6 +159,8 @@ const AnnualPage = () => {
 
         if (climbCat) {
           climbs++;
+        } else if (isArcheryActivity(act)) {
+          archery++;
         } else if (isFitnessActivity(act)) {
           fitness++;
         } else if (
@@ -192,7 +196,7 @@ const AnnualPage = () => {
         distanceKm: totalDist / 1000,
         elevationM: Math.round(totalElev),
         durationSecs: totalSecs,
-        sports: { runs, climbs, hikes, rides, fitness, others },
+        sports: { runs, climbs, hikes, rides, fitness, archery, others },
       });
     }
     return list;
@@ -206,6 +210,7 @@ const AnnualPage = () => {
     let hike = 0;
     let ride = 0;
     let fitness = 0;
+    let archery = 0;
     let other = 0;
 
     annualActivities.forEach((act) => {
@@ -216,6 +221,8 @@ const AnnualPage = () => {
 
       if (climbCat) {
         climb++;
+      } else if (isArcheryActivity(act)) {
+        archery++;
       } else if (isFitnessActivity(act)) {
         fitness++;
       } else if (
@@ -259,6 +266,7 @@ const AnnualPage = () => {
       hike,
       ride,
       fitness,
+      archery,
       other,
     };
   }, [annualActivities]);
@@ -272,6 +280,8 @@ const AnnualPage = () => {
       const climbCat = getClimbCategory(act);
 
       if (activeFilter === 'climb') return climbCat !== null;
+      if (activeFilter === 'archery') return !climbCat && isArcheryActivity(act);
+      if (isArcheryActivity(act)) return false;
       if (activeFilter === 'fitness') return isFitnessActivity(act);
       if (activeFilter === 'trail') {
         return (
@@ -455,6 +465,11 @@ const AnnualPage = () => {
                           {m.sports.runs > 0 && <span title={`跑步 ${m.sports.runs} 次`}>🏃</span>}
                           {m.sports.climbs > 0 && <span title={`攀岩 ${m.sports.climbs} 次`}>🧗</span>}
                           {m.sports.fitness > 0 && <span title={`健身 ${m.sports.fitness} 次`}>🏋️</span>}
+                          {m.sports.archery > 0 && (
+                            <span title={`射箭 ${m.sports.archery} 次`}>
+                              <ArcheryIcon width={13} height={13} color={ARCHERY_COLOR} />
+                            </span>
+                          )}
                           {m.sports.hikes > 0 && <span title={`徒步 ${m.sports.hikes} 次`}>🥾</span>}
                           {m.sports.rides > 0 && <span title={`骑行 ${m.sports.rides} 次`}>🚴</span>}
                         </div>
@@ -552,6 +567,18 @@ const AnnualPage = () => {
                   }`}
                 >
                   🏋️ 健身 ({filterCounts.fitness})
+                </button>
+              )}
+              {(filterCounts.archery > 0 || activeFilter === 'archery') && (
+                <button
+                  onClick={() => setActiveFilter('archery')}
+                  className={`px-3 py-1 rounded-full text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1 ${
+                    activeFilter === 'archery'
+                      ? 'bg-violet-500 text-white shadow-md'
+                      : 'bg-white/5 text-violet-300 hover:text-white border border-white/10'
+                  }`}
+                >
+                  <ArcheryIcon width={14} height={14} /> 射箭 ({filterCounts.archery})
                 </button>
               )}
               {filterCounts.hike > 0 && (

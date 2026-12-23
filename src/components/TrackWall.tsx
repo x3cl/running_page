@@ -1,6 +1,7 @@
 import React, { useMemo, useState, useEffect, useRef } from 'react';
 import polyline from '@mapbox/polyline';
-import { getClimbCategory, isManualClimbRecord, isFitnessActivity } from '@/utils/utils';
+import { getClimbCategory, isManualClimbRecord, isFitnessActivity, isArcheryActivity } from '@/utils/utils';
+import { ARCHERY_COLOR, ArcheryIcon } from './ArcheryIcon';
 
 interface TrackWallProps {
   activities: any[];
@@ -13,6 +14,13 @@ const ROCK_CLIMBING_ICON_PATH =
 // Gym & Fitness Barbell Figure (From FreeIconsPNG 275, scaled to match Rock Climbing icon)
 const FITNESS_ICON_PATH =
   'M -8.90 -8.60 l 0.00 0.65 -0.47 -0.00 -0.47 -0.00 0.00 1.47 0.00 1.47 0.47 -0.00 0.47 -0.00 0.00 0.58 0.00 0.58 0.89 -0.00 0.89 -0.00 0.00 -1.07 0.00 -1.07 0.12 -0.01 c 0.06 -0.01 3.27 -0.01 7.12 -0.02 l 7.00 -0.01 0.00 1.09 0.00 1.09 0.89 -0.00 0.89 -0.00 0.00 -0.58 0.00 -0.58 0.47 -0.00 0.47 -0.00 0.00 -1.47 0.00 -1.47 -0.47 -0.00 -0.47 -0.00 0.00 -0.65 0.00 -0.65 -0.89 -0.00 -0.89 -0.00 0.00 1.10 0.00 1.10 -7.12 -0.00 -7.12 -0.00 0.00 -1.10 0.00 -1.10 -0.89 -0.00 -0.89 -0.00 0.00 0.65 z M -4.66 -5.47 c -0.25 0.16 -0.38 0.44 -0.33 0.70 0.03 0.14 0.50 0.90 1.52 2.42 l 1.48 2.22 0.00 2.02 0.00 2.02 -0.20 0.68 c -0.12 0.38 -0.40 1.31 -0.63 2.09 -0.46 1.52 -0.47 1.61 -0.26 2.02 0.13 0.25 0.49 0.48 0.80 0.51 0.28 0.03 0.63 -0.14 0.82 -0.40 0.09 -0.12 0.37 -0.86 0.79 -2.08 0.36 -1.04 0.66 -1.90 0.68 -1.90 0.02 -0.00 0.31 0.76 0.65 1.69 0.74 2.00 0.87 2.30 1.09 2.47 0.26 0.19 0.54 0.26 0.81 0.19 0.25 -0.07 0.55 -0.31 0.68 -0.55 0.18 -0.35 0.13 -0.61 -0.58 -2.73 l -0.66 -1.99 0.00 -2.02 0.00 -2.02 1.48 -2.22 c 1.01 -1.51 1.50 -2.28 1.52 -2.41 0.11 -0.58 -0.60 -1.03 -1.10 -0.72 -0.12 0.07 -0.56 0.69 -1.48 2.07 -1.25 1.86 -1.32 1.96 -1.47 1.96 -0.17 -0.00 -0.41 -0.20 -0.41 -0.34 0.00 -0.04 0.10 -0.13 0.24 -0.19 0.31 -0.15 0.66 -0.51 0.82 -0.82 0.10 -0.21 0.12 -0.34 0.12 -0.75 0.00 -0.43 -0.02 -0.53 -0.13 -0.75 -0.17 -0.34 -0.46 -0.62 -0.80 -0.80 -0.25 -0.13 -0.33 -0.15 -0.77 -0.15 -0.59 -0.00 -0.86 0.10 -1.23 0.48 -0.37 0.37 -0.47 0.64 -0.47 1.22 0.00 0.42 0.02 0.54 0.13 0.76 0.16 0.33 0.49 0.65 0.81 0.81 0.14 0.06 0.25 0.15 0.25 0.19 0.00 0.14 -0.25 0.34 -0.41 0.34 -0.15 -0.00 -0.23 -0.10 -1.47 -1.96 -0.92 -1.38 -1.36 -1.99 -1.48 -2.07 -0.23 -0.14 -0.55 -0.14 -0.77 0.02 z';
+
+const WorkoutIcon = ({ isArchery, color }: { isArchery: boolean; color: string }) =>
+  isArchery ? (
+    <ArcheryIcon x={-12} y={-12} color={color} />
+  ) : (
+    <path d={FITNESS_ICON_PATH} fill={color} />
+  );
 
 export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
   const [zoom, setZoom] = useState(1);
@@ -73,6 +81,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
       const isSki = type.includes('ski') || type.includes('snowboard') || name.includes('滑雪');
       const isSwim = type.includes('swim') || type.includes('paddle') || type.includes('rowing') || name.includes('游泳');
       const isFitness = isFitnessActivity(activity);
+      const isArchery = isArcheryActivity(activity);
 
       // 核心需求：“如果有轨迹就加进去” —— 无论室外野攀、越野跑、路跑、徒步还是骑行，只要有轨迹即加入真实轨迹！
       if (activity.summary_polyline) {
@@ -80,7 +89,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
         if (pts.length >= 2) {
           items.push({
             id: activity.run_id || idx,
-            name: activity.name || (climbCat === 'outdoor_climbing' ? '室外攀岩轨迹' : isFitness ? '健身轨迹' : '运动轨迹'),
+            name: activity.name || (climbCat === 'outdoor_climbing' ? '室外攀岩轨迹' : isArchery ? '射箭' : isFitness ? '健身轨迹' : '运动轨迹'),
             date: activity.start_date_local,
             distance: activity.distance,
             duration: activity.moving_time,
@@ -97,29 +106,32 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
             isSki,
             isSwim,
             isFitness,
+            isArchery,
             rawPoints: pts,
-            color: getActivityColor(activity.type, activity.name, activity.subtype),
+            color: isArchery ? ARCHERY_COLOR : getActivityColor(activity.type, activity.name, activity.subtype),
           });
           return;
         }
       }
 
-      // 室内健身打卡记录
-      if (isFitness) {
+      // 射箭和健身共用外环，保留射箭的实际训练时长和心率。
+      if (isArchery || isFitness) {
+        const category = isArchery ? 'archery' : 'fitness';
         items.push({
           id: activity.run_id || idx,
-          name: activity.name || (activity.subtype === 'indoor_running' ? '室内跑步训练' : '室内健身训练'),
+          name: activity.name || (isArchery ? '射箭' : activity.subtype === 'indoor_running' ? '室内跑步训练' : '室内健身训练'),
           date: activity.start_date_local,
           distance: activity.distance,
           duration: activity.moving_time,
           heartrate: activity.average_heartrate,
           elevation: activity.elevation_gain || activity.total_elevation_gain,
-          type: activity.type || 'fitness',
+          type: activity.type || category,
           subtype: activity.subtype,
-          category: 'fitness',
-          isFitness: true,
-          isManual: true,
-          color: '#ccff00',
+          category,
+          isFitness,
+          isArchery,
+          isManual: isFitness,
+          color: isArchery ? ARCHERY_COLOR : '#ccff00',
         });
         return;
       }
@@ -195,6 +207,16 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
     return items;
   }, [activities]);
 
+  const archeryLegend = processedItems.some((item) => item.isArchery) && (
+    <div className="flex items-center gap-1.5">
+      <span
+        className="w-2.5 h-2.5 rounded-full"
+        style={{ backgroundColor: ARCHERY_COLOR, boxShadow: `0 0 8px ${ARCHERY_COLOR}` }}
+      />
+      <span>射箭</span>
+    </div>
+  );
+
   // 3. 阿基米德螺旋星云不重叠首尾相接布局算法 (Archimedean Nebula Head-to-Tail Layout)
   const layout = useMemo(() => {
     const results: any[] = [];
@@ -203,7 +225,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
       y1: number;
       x2: number;
       y2: number;
-      color: string;
+      dotColor?: string;
     }[] = [];
     const occupiedPoints: { x: number; y: number }[] = [];
     const centerX = 5000;
@@ -219,7 +241,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
     let maxRadius = r0;
 
     processedItems.forEach((item) => {
-      // 场景 A: 攀岩活动（抱石、室内攀岩、室外攀岩）与健身精致小人节点
+      // 场景 A: 无轨迹的运动图标
       if (item.category !== 'gps_track') {
         const sBack = 10.0;
         const sFront = 10.0;
@@ -261,7 +283,8 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
             y1: prevExit.y,
             x2: tx,
             y2: ty,
-            color: item.color,
+            // 射箭图标中心是箭杆，连接线末端不再叠加圆点。
+            dotColor: item.isArchery ? undefined : item.color,
           });
         }
 
@@ -317,7 +340,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
       const tCos = Math.cos(estTangent);
       const tSin = Math.sin(estTangent);
 
-      // 计算本轨迹沿切线方向的跨度 [minProj, maxProj]
+      // 计算本轨迹沿切线方向的后端投影
       const relPts = item.rawPoints.map((p: number[]) => {
         const px = (p[1] - midLon) * scale;
         const py = (midLat - p[0]) * scale;
@@ -329,9 +352,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
 
       const projs = relPts.map((p: any) => p.rx * tCos + p.ry * tSin);
       const minP = Math.min(...projs);
-      const maxP = Math.max(...projs);
       const sBack = minP < 0 ? -minP : 0;
-      const sFront = maxP > 0 ? maxP : 0;
 
       // 沿螺旋弧长步进，确保本轨迹的后端与上一个活动的前端保持 GAP 呼吸距离
       if (prevSFront > 0) {
@@ -410,7 +431,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
           y1: prevExit.y,
           x2: entry.x,
           y2: entry.y,
-          color: item.color,
+          dotColor: item.color,
         });
       }
 
@@ -518,6 +539,9 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
     if (!time) return 'N/A';
     if (typeof time === 'string') {
       const parts = time.split(':');
+      if (parts.length === 3 && Number(parts[0]) === 0 && Number(parts[1]) === 0) {
+        return `${Number(parts[2])}s`;
+      }
       if (parts.length >= 2) {
         return `${parseInt(parts[0], 10)}h ${parseInt(parts[1], 10)}m`;
       }
@@ -653,13 +677,15 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
                     strokeWidth={1.2}
                     strokeDasharray="2 4"
                   />
-                  <circle
-                    cx={c.x2}
-                    cy={c.y2}
-                    r={2.2}
-                    fill={c.color}
-                    opacity={0.85}
-                  />
+                  {c.dotColor && (
+                    <circle
+                      cx={c.x2}
+                      cy={c.y2}
+                      r={2.2}
+                      fill={c.dotColor}
+                      opacity={0.85}
+                    />
+                  )}
                 </g>
               ))}
             </g>
@@ -697,18 +723,15 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
                         </g>
                       </g>
                     )}
-                    {/* 如果是健身轨迹，在起点位置叠加力量举小人图标 */}
-                    {item.isFitness && item.startPt && (
+                    {/* 有轨迹时只在起点叠加运动图标 */}
+                    {(item.isFitness || item.isArchery) && item.startPt && (
                       <g
                         transform={`translate(${item.startPt.x}, ${item.startPt.y}) scale(0.85)`}
                         className="pointer-events-auto climb-pebble-node"
                         onMouseEnter={() => setHoveredItem(item)}
                       >
                         <g filter="url(#glow)">
-                          <path
-                            d={FITNESS_ICON_PATH}
-                            fill="#ccff00"
-                          />
+                          <WorkoutIcon isArchery={item.isArchery} color={item.color} />
                         </g>
                       </g>
                     )}
@@ -752,11 +775,13 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
                 );
               }
 
-              // 3. 室内健身专属小人节点（力量举/健身小人矢量图标）
-              if (item.category === 'fitness' || item.isFitness) {
+              // 3. 射箭、健身及其他室内运动
+              if (item.category === 'archery' || item.category === 'fitness' || item.category === 'indoor_workout') {
                 return (
                   <g
-                    key={`fitness-figure-${item.id}-${i}`}
+                    key={`${item.category}-figure-${item.id}-${i}`}
+                    data-sport={item.category}
+                    aria-label={item.isArchery ? '射箭' : item.name}
                     transform={`translate(${item.x}, ${item.y}) rotate(${item.rotation || 0})`}
                     className="pointer-events-auto climb-pebble-node group cursor-pointer transition-transform duration-300"
                     onMouseEnter={() => setHoveredItem(item)}
@@ -773,39 +798,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
                       opacity={0.7}
                     />
                     <g className="pebble-body" filter="url(#glow)">
-                      <path
-                        d={FITNESS_ICON_PATH}
-                        fill={item.color}
-                      />
-                    </g>
-                  </g>
-                );
-              }
-
-              // 4. 其他室内无 GPS 活动节点（统一使用专属矢量小人图标，绝无红点）
-              if (item.category === 'indoor_workout') {
-                return (
-                  <g
-                    key={`workout-figure-${item.id}-${i}`}
-                    transform={`translate(${item.x}, ${item.y}) rotate(${item.rotation || 0})`}
-                    className="pointer-events-auto climb-pebble-node group cursor-pointer transition-transform duration-300"
-                    onMouseEnter={() => setHoveredItem(item)}
-                  >
-                    <circle
-                      cx="0"
-                      cy="0"
-                      r={13.5}
-                      fill="none"
-                      stroke={item.color}
-                      strokeWidth={1}
-                      strokeDasharray="2.5 3"
-                      opacity={0.7}
-                    />
-                    <g className="pebble-body" filter="url(#glow)">
-                      <path
-                        d={FITNESS_ICON_PATH}
-                        fill={item.color}
-                      />
+                      <WorkoutIcon isArchery={item.isArchery} color={item.color} />
                     </g>
                   </g>
                 );
@@ -841,6 +834,8 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
                     ? (hoveredItem.isManual ? '🧗‍♂️ 室内抱石 · 手动打卡' : '🧗‍♂️ 室内抱石')
                     : hoveredItem.category === 'indoor_climbing'
                     ? (hoveredItem.isManual ? '🧗 室内高壁 · 手动打卡' : '🧗 室内高壁攀岩')
+                    : hoveredItem.isArchery
+                    ? (hoveredItem.rawPoints ? '🏹 射箭 · GPS 轨迹' : '🏹 射箭训练')
                     : hoveredItem.category === 'fitness' || hoveredItem.isFitness
                     ? (hoveredItem.rawPoints ? '🏋️ 健身训练 · GPS 轨迹' : '🏋️ 室内健身 · 训练打卡')
                     : hoveredItem.isTrail
@@ -950,6 +945,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
               <span className="w-2.5 h-2.5 rounded-full bg-[#ccff00]" />
               <span>室内健身</span>
             </div>
+            {archeryLegend}
             <div className="flex items-center gap-1.5">
               <span className="w-2.5 h-2.5 rounded-full bg-[#00e5ff]" />
               <span>室外野攀</span>
@@ -966,7 +962,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
         )}
 
         {/* 桌面端左下角图例 HUD (Legend) */}
-        <div className="absolute bottom-8 left-8 z-40 hidden sm:flex flex-wrap items-center gap-3.5 px-4 py-2.5 rounded-2xl bg-black/60 backdrop-blur-md border border-white/10 shadow-2xl pointer-events-none select-none text-[11px] font-mono text-gray-300">
+        <div className="absolute bottom-8 left-5 max-w-[calc(100%-8.5rem)] z-40 hidden sm:flex flex-wrap items-center gap-x-2 gap-y-1 px-3 py-2.5 rounded-2xl bg-black/60 backdrop-blur-md border border-white/10 shadow-2xl pointer-events-none select-none text-[11px] font-mono text-gray-300">
           <div className="flex items-center gap-1.5">
             <span className="w-3.5 h-1 rounded-full bg-[#ff3131] inline-block shadow-[0_0_8px_#ff3131]" />
             <span>路跑</span>
@@ -987,6 +983,7 @@ export const TrackWall: React.FC<TrackWallProps> = ({ activities }) => {
             <span className="w-2.5 h-2.5 rounded-full bg-[#ccff00] inline-block shadow-[0_0_8px_#ccff00]" />
             <span>室内健身</span>
           </div>
+          {archeryLegend}
           <div className="flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-full bg-[#00e5ff] inline-block shadow-[0_0_8px_#00e5ff]" />
             <span>室外野攀</span>

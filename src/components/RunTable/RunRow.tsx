@@ -6,11 +6,13 @@ import {
   RunIds,
   getClimbCategory,
   isManualClimbRecord,
+  isArcheryActivity,
   isFitnessActivity,
   M_TO_DIST,
   M_TO_ELEV,
 } from '@/utils/utils';
 import { SHOW_ELEVATION_GAIN } from '@/utils/const';
+import { ARCHERY_COLOR, ArcheryIcon } from '../ArcheryIcon';
 import styles from './style.module.css';
 
 interface IRunRowProperties {
@@ -29,17 +31,18 @@ const RunRow = ({
   setRunIndex,
 }: IRunRowProperties) => {
   const climbCat = getClimbCategory(run);
+  const isArchery = isArcheryActivity(run);
   const isFitness = isFitnessActivity(run);
   const isManual = climbCat ? isManualClimbRecord(run) : false;
 
   const distance = isManual
     ? '-'
-    : isFitness
+    : isFitness || isArchery
     ? run.distance > 0
       ? (run.distance / M_TO_DIST).toFixed(2)
       : '-'
     : (run.distance / M_TO_DIST).toFixed(2);
-  const paceParts = (climbCat || isFitness) ? null : (run.average_speed ? formatPace(run.average_speed) : null);
+  const paceParts = (climbCat || isFitness || isArchery) ? null : (run.average_speed ? formatPace(run.average_speed) : null);
   const heartRate = run.average_heartrate;
   const runTime = isManual ? '手动打卡' : formatRunTime(run.moving_time);
   const handleClick = () => {
@@ -60,6 +63,22 @@ const RunRow = ({
     >
       <td>
         {titleForRun(run)}
+        {isArchery && (
+          <span
+            className="inline-flex items-center gap-1 align-middle whitespace-nowrap rounded-full"
+            style={{
+              marginLeft: '6px',
+              padding: '1px 6px',
+              fontSize: '10px',
+              backgroundColor: `${ARCHERY_COLOR}26`,
+              color: ARCHERY_COLOR,
+              border: `1px solid ${ARCHERY_COLOR}59`,
+            }}
+          >
+            <ArcheryIcon width={12} height={12} />
+            射箭
+          </span>
+        )}
         {isFitness && (
           <span
             style={{
@@ -129,7 +148,7 @@ const RunRow = ({
       {SHOW_ELEVATION_GAIN && (
         <td>{((run.elevation_gain ?? 0) * M_TO_ELEV).toFixed(1)}</td>
       )}
-      {paceParts && <td>{paceParts}</td>}
+      <td>{paceParts || '-'}</td>
       <td>{heartRate && heartRate.toFixed(0)}</td>
       <td>{runTime}</td>
       <td className={styles.runDate}>{run.start_date_local}</td>

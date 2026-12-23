@@ -1,5 +1,6 @@
 import React, { useMemo } from 'react';
-import { getClimbCategory, isManualClimbRecord, isFitnessActivity } from '@/utils/utils';
+import { getClimbCategory, isManualClimbRecord, isFitnessActivity, isArcheryActivity } from '@/utils/utils';
+import { ARCHERY_COLOR, ArcheryIcon } from './ArcheryIcon';
 
 interface MonthlyStatsHeaderProps {
   year: number;
@@ -101,7 +102,11 @@ export const MonthlyStatsHeader: React.FC<MonthlyStatsHeaderProps> = ({
     let fitnessDistMeters = 0;
     let fitnessSecs = 0;
 
-    // 11. 其他运动 (Other)
+    // 11. 射箭
+    let archeryCount = 0;
+    let archerySecs = 0;
+
+    // 12. 其他运动 (Other)
     let otherCount = 0;
     let otherDistMeters = 0;
     let otherSecs = 0;
@@ -135,6 +140,9 @@ export const MonthlyStatsHeader: React.FC<MonthlyStatsHeaderProps> = ({
         outdoorClimbElevation += elev;
         outdoorClimbDistMeters += dist;
         outdoorClimbSecs += secs;
+      } else if (isArcheryActivity(act)) {
+        archeryCount++;
+        archerySecs += secs;
       } else if (isFitnessActivity(act)) {
         // 室内健身 / 力量训练 / 室内运动 (Fitness / Strength / Indoor Workout)
         fitnessCount++;
@@ -266,7 +274,10 @@ export const MonthlyStatsHeader: React.FC<MonthlyStatsHeaderProps> = ({
       fitnessCount,
       fitnessDistanceKm: (fitnessDistMeters / 1000).toFixed(1),
       fitnessTimeStr: formatHours(fitnessSecs),
-      // 11. 其他
+      // 11. 射箭
+      archeryCount,
+      archeryTimeStr: formatHours(archerySecs),
+      // 12. 其他
       otherCount,
       otherDistanceKm: (otherDistMeters / 1000).toFixed(1),
       otherTimeStr: formatHours(otherSecs),
@@ -281,7 +292,7 @@ export const MonthlyStatsHeader: React.FC<MonthlyStatsHeaderProps> = ({
   return (
     <div className="w-full mb-5">
       {/* 顶部标题与核心数据汇总 */}
-      <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-4 border-b border-white/10 pb-4 gap-4 relative z-10">
+      <div className="flex flex-col lg:flex-row lg:flex-wrap justify-between items-start lg:items-end mb-4 border-b border-white/10 pb-4 gap-4 relative z-10">
         <div className="space-y-1.5">
           <div className="flex items-center space-x-2.5">
             <span className="px-2.5 py-0.5 bg-red-600/20 border border-red-500/40 text-red-400 font-mono text-[11px] uppercase tracking-widest rounded-full font-bold">
@@ -297,7 +308,7 @@ export const MonthlyStatsHeader: React.FC<MonthlyStatsHeaderProps> = ({
         </div>
 
         {/* 四项总核心指标卡 */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6 w-full lg:w-auto">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 md:gap-6 w-full lg:w-auto lg:grow">
           <div className="text-left lg:text-center group">
             <div className="text-white text-3xl sm:text-4xl font-black font-mono leading-none tracking-tight">
               {stats.totalActivities}
@@ -478,7 +489,17 @@ export const MonthlyStatsHeader: React.FC<MonthlyStatsHeaderProps> = ({
           </div>
         )}
 
-        {/* 11. ⚡ 其他小项目 */}
+        {stats.archeryCount > 0 && (
+          <div className="px-3 py-1 rounded-lg bg-violet-500/10 border border-violet-400/30 text-xs font-mono flex items-center space-x-2">
+            <span className="font-bold flex items-center gap-1" style={{ color: ARCHERY_COLOR }}>
+              <ArcheryIcon width={14} height={14} /> 射箭
+            </span>
+            <span className="text-white font-bold">{stats.archeryCount} 次</span>
+            <span className="text-violet-300/80 text-[10px]">({stats.archeryTimeStr})</span>
+          </div>
+        )}
+
+        {/* 12. ⚡ 其他小项目 */}
         {stats.otherCount > 0 && (
           <div className="px-3 py-1 rounded-lg bg-gray-500/10 border border-gray-500/30 text-xs font-mono text-gray-200 flex items-center space-x-2">
             <span className="text-gray-400 font-bold flex items-center gap-1">

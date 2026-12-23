@@ -121,12 +121,20 @@ export const isManualClimbRecord = (activity: {
   return isZeroDist && isZeroTime;
 };
 
-export const isFitnessActivity = (activity: {
+type ActivityLabel = {
   name?: string;
   type?: string;
   subtype?: string;
-}): boolean => {
-  if (!activity) return false;
+};
+
+// Garmin can report Archery and ArcheryX sessions under "other".
+export const isArcheryActivity = (activity: ActivityLabel): boolean =>
+  /archery/i.test(activity?.type || '') ||
+  /archery/i.test(activity?.subtype || '') ||
+  /射箭|\barcheryx?\b/i.test(activity?.name || '');
+
+export const isFitnessActivity = (activity: ActivityLabel): boolean => {
+  if (!activity || isArcheryActivity(activity)) return false;
   const name = (activity.name || '').toLowerCase();
   const type = (activity.type || '').toLowerCase();
   const subtype = (activity.subtype || '').toLowerCase();
@@ -426,6 +434,7 @@ const getActivitySport = (act: Activity): string => {
 };
 
 const titleForRun = (run: Activity): string => {
+  if (isArcheryActivity(run)) return run.name || '射箭';
   if (isFitnessActivity(run)) {
     return run.name || '室内健身训练';
   }
