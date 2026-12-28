@@ -1,3 +1,5 @@
+import { CLIMBS } from '@/utils/climbing';
+import { ClimbingIcon } from '@/components/ClimbingIcon';
 import React, { useMemo } from 'react';
 import { getClimbCategory, isManualClimbRecord, isFitnessActivity, isArcheryActivity } from '@/utils/utils';
 import { ARCHERY_COLOR, ArcheryIcon } from './ArcheryIcon';
@@ -379,36 +381,36 @@ export const MonthlyStatsHeader: React.FC<MonthlyStatsHeaderProps> = ({
           </div>
         )}
 
-        {/* 3. 🧗‍♂️ 室内抱石专属标签 */}
+        {/* 3. 室内抱石专属标签 */}
         {stats.boulderingCount > 0 && (
           <div className="px-3 py-1 rounded-lg bg-yellow-500/15 border border-yellow-400/50 text-xs font-mono text-yellow-200 flex items-center space-x-2 shadow-lg shadow-yellow-500/10">
             <span className="text-yellow-400 font-black flex items-center gap-1">
-              <span className="w-2 h-2 rounded-full bg-yellow-400 animate-pulse" />
-              🧗‍♂️ 室内抱石
+              <ClimbingIcon color={CLIMBS.indoor_bouldering.color} />
+              {CLIMBS.indoor_bouldering.label}
             </span>
             <span className="text-white font-black">{stats.boulderingCount} 次</span>
             <span className="text-yellow-300/80 text-[10px]">({stats.boulderingTimeStr})</span>
           </div>
         )}
 
-        {/* 4. 🧗 室内高壁攀岩专属标签 */}
+        {/* 4. 室内高壁攀岩专属标签 */}
         {stats.indoorClimbCount > 0 && (
           <div className="px-3 py-1 rounded-lg bg-orange-500/15 border border-orange-400/50 text-xs font-mono text-orange-200 flex items-center space-x-2 shadow-lg shadow-orange-500/10">
             <span className="text-orange-400 font-black flex items-center gap-1">
-              <span className="w-2 h-2 rounded-full bg-orange-400 animate-pulse" />
-              🧗 室内攀岩
+              <ClimbingIcon color={CLIMBS.indoor_climbing.color} />
+              {CLIMBS.indoor_climbing.label}
             </span>
             <span className="text-white font-black">{stats.indoorClimbCount} 次</span>
             <span className="text-orange-300/80 text-[10px]">({stats.indoorClimbTimeStr})</span>
           </div>
         )}
 
-        {/* 5. 🧗‍♀️ 室外野攀 Topo 专属标签 */}
+        {/* 5. 室外野攀 Topo 专属标签 */}
         {stats.outdoorClimbCount > 0 && (
           <div className="px-3 py-1 rounded-lg bg-cyan-500/15 border border-cyan-400/50 text-xs font-mono text-cyan-200 flex items-center space-x-2 shadow-lg shadow-cyan-500/10">
             <span className="text-cyan-400 font-black flex items-center gap-1">
-              <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
-              🧗‍♀️ 室外野攀
+              <ClimbingIcon color={CLIMBS.outdoor_climbing.color} />
+              {CLIMBS.outdoor_climbing.label}
             </span>
             <span className="text-white font-black">{stats.outdoorClimbCount} 次</span>
             <span className="text-cyan-300/80 text-[10px]">

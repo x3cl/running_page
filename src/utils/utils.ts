@@ -26,6 +26,9 @@ import {
   GeoJsonProperties,
 } from 'geojson';
 import { getMapThemeFromCurrentTheme } from '@/hooks/useTheme';
+import { CLIMBS, getClimbCategory } from './climbing';
+
+export { getClimbCategory, type ClimbCategory } from './climbing';
 
 export type Coordinate = [number, number];
 
@@ -55,58 +58,9 @@ export interface Activity {
   streak: number;
 }
 
-export type ClimbCategory =
-  | 'indoor_bouldering'
-  | 'indoor_climbing'
-  | 'outdoor_climbing'
-  | null;
-
-export const getClimbCategory = (activity: {
-  name?: string;
-  type?: string;
-  start_date_local?: string;
-}): ClimbCategory => {
-  const name = (activity.name || '').toLowerCase();
-  const type = (activity.type || '').toLowerCase();
-  const date = activity.start_date_local || '';
-
-  // 1. 室内抱石 (Indoor Bouldering)
-  const isIndoorBouldering =
-    name.includes('抱石') || type.includes('boulder');
-  if (isIndoorBouldering) return 'indoor_bouldering';
-
-  // 2. 室外攀岩 (Outdoor Climbing)
-  // 用户特别指明：9月4号的 climbing (如密云区 Climbing/海淀区/青岛市等)、9月11号的攀岩 (如2020-09-11等)、
-  // 以及所有包含攀岩/野攀/climb/climbing/rock_climbing/mountaineering 且非纯室内场馆的记录，全都是室外攀岩！
-  const isSpecificOutdoorDate =
-    date.startsWith('2020-09-11') && name.includes('攀岩');
-
-  const isExplicitOutdoor =
-    isSpecificOutdoorDate ||
-    type.includes('rock_climbing') ||
-    type.includes('mountaineering') ||
-    name.includes('climboutdoor') ||
-    name.includes('pitches') ||
-    name.includes('野攀') ||
-    (name.includes('climbing') && !name.includes('indoor') && !name.includes('室内')) ||
-    (name.includes('climb') && !name.includes('indoor') && !name.includes('室内')) ||
-    (name.includes('攀岩') && !name.includes('室内'));
-
-  if (isExplicitOutdoor) return 'outdoor_climbing';
-
-  // 3. 室内攀岩 (Indoor Climbing)
-  const isIndoorClimb =
-    name.includes('室内攀岩') ||
-    type.includes('indoor_climbing') ||
-    (name.includes('indoor') && name.includes('climb'));
-  if (isIndoorClimb) return 'indoor_climbing';
-
-  return null;
-};
-
 export const isManualClimbRecord = (activity: {
   distance?: number;
-  moving_time?: string;
+  moving_time?: string | number;
 }): boolean => {
   const dist = activity.distance || 0;
   const time = activity.moving_time || '';
@@ -134,7 +88,7 @@ export const isArcheryActivity = (activity: ActivityLabel): boolean =>
   /射箭|\barcheryx?\b/i.test(activity?.name || '');
 
 export const isFitnessActivity = (activity: ActivityLabel): boolean => {
-  if (!activity || isArcheryActivity(activity)) return false;
+  if (!activity || isArcheryActivity(activity) || getClimbCategory(activity)) return false;
   const name = (activity.name || '').toLowerCase();
   const type = (activity.type || '').toLowerCase();
   const subtype = (activity.subtype || '').toLowerCase();
@@ -342,6 +296,8 @@ const pathForRun = (run: Activity): Coordinate[] => {
 };
 
 const colorForRun = (run: Activity): string => {
+  const climbCat = getClimbCategory(run);
+  if (climbCat) return CLIMBS[climbCat].color;
   const dynamicRunColor = getRuntimeRunColor();
 
   switch (run.type) {
@@ -404,6 +360,8 @@ const geoJsonForMap = async (): Promise<FeatureCollection<RPGeometry>> => {
 };
 
 const getActivitySport = (act: Activity): string => {
+  const climbCat = getClimbCategory(act);
+  if (climbCat) return CLIMBS[climbCat].label;
   if (act.type === 'Run') {
     if (act.subtype === 'generic') {
       const runDistance = act.distance / 1000;
@@ -434,14 +392,12 @@ const getActivitySport = (act: Activity): string => {
 };
 
 const titleForRun = (run: Activity): string => {
+  const climbCat = getClimbCategory(run);
+  if (climbCat) return run.name || CLIMBS[climbCat].label;
   if (isArcheryActivity(run)) return run.name || '射箭';
   if (isFitnessActivity(run)) {
     return run.name || '室内健身训练';
   }
-  const climbCat = getClimbCategory(run);
-  if (climbCat === 'indoor_bouldering') return run.name || '室内抱石';
-  if (climbCat === 'indoor_climbing') return run.name || '室内高壁攀岩';
-  if (climbCat === 'outdoor_climbing') return run.name || '室外野攀';
   if (run.type && run.type.includes('ski')) return run.name || '高山滑雪';
   if (run.type && (run.type.includes('cycling') || run.type.includes('ride'))) return run.name || '骑行训练';
   if (run.type && run.type.includes('hike')) return run.name || '徒步登山';

@@ -4,6 +4,8 @@ import { Helmet } from 'react-helmet-async';
 import { useSearchParams, useNavigate } from 'react-router-dom';
 import Layout from '@/components/Layout';
 import RunTable from '@/components/RunTable';
+import { CLIMBS, CLIMB_KINDS, type ClimbKind } from '@/utils/climbing';
+import { ClimbingIcon } from '@/components/ClimbingIcon';
 import { TrackWall } from '@/components/TrackWall';
 import { ARCHERY_COLOR, ArcheryIcon } from '@/components/ArcheryIcon';
 import { MonthlyStatsHeader } from '@/components/MonthlyStatsHeader';
@@ -21,7 +23,13 @@ import {
 } from '@/utils/utils';
 import { useTheme } from '@/hooks/useTheme';
 
-type SportFilter = 'all' | 'run' | 'trail' | 'climb' | 'hike' | 'ride' | 'fitness' | 'archery' | 'other';
+const emptyClimbCounts = (): Record<ClimbKind, number> => ({
+  outdoor_climbing: 0,
+  indoor_climbing: 0,
+  indoor_bouldering: 0,
+});
+
+type SportFilter = ClimbKind | 'all' | 'run' | 'trail' | 'climb' | 'hike' | 'ride' | 'fitness' | 'archery' | 'other';
 
 const parseActivitySecs = (duration: any): number => {
   if (!duration) return 0;
@@ -141,7 +149,7 @@ const AnnualPage = () => {
       let totalElev = 0;
       let totalSecs = 0;
       let runs = 0;
-      let climbs = 0;
+      const climbs = emptyClimbCounts();
       let hikes = 0;
       let rides = 0;
       let fitness = 0;
@@ -158,7 +166,7 @@ const AnnualPage = () => {
         const climbCat = getClimbCategory(act);
 
         if (climbCat) {
-          climbs++;
+          climbs[climbCat]++;
         } else if (isArcheryActivity(act)) {
           archery++;
         } else if (isFitnessActivity(act)) {
@@ -207,6 +215,7 @@ const AnnualPage = () => {
     let run = 0;
     let trail = 0;
     let climb = 0;
+    const climbCounts = emptyClimbCounts();
     let hike = 0;
     let ride = 0;
     let fitness = 0;
@@ -221,6 +230,7 @@ const AnnualPage = () => {
 
       if (climbCat) {
         climb++;
+        climbCounts[climbCat]++;
       } else if (isArcheryActivity(act)) {
         archery++;
       } else if (isFitnessActivity(act)) {
@@ -263,6 +273,7 @@ const AnnualPage = () => {
       run,
       trail,
       climb,
+      ...climbCounts,
       hike,
       ride,
       fitness,
@@ -280,19 +291,18 @@ const AnnualPage = () => {
       const climbCat = getClimbCategory(act);
 
       if (activeFilter === 'climb') return climbCat !== null;
-      if (activeFilter === 'archery') return !climbCat && isArcheryActivity(act);
+      if (climbCat) return activeFilter === climbCat;
+      if (activeFilter === 'archery') return isArcheryActivity(act);
       if (isArcheryActivity(act)) return false;
       if (activeFilter === 'fitness') return isFitnessActivity(act);
       if (activeFilter === 'trail') {
         return (
-          !climbCat &&
           !isFitnessActivity(act) &&
           (type.includes('trail') || subtype.includes('trail') || name.includes('越野'))
         );
       }
       if (activeFilter === 'hike') {
         return (
-          !climbCat &&
           !isFitnessActivity(act) &&
           (type.includes('hike') ||
             type.includes('hiking') ||
@@ -303,7 +313,6 @@ const AnnualPage = () => {
       }
       if (activeFilter === 'ride') {
         return (
-          !climbCat &&
           !isFitnessActivity(act) &&
           (type.includes('ride') ||
             type.includes('cycling') ||
@@ -313,7 +322,6 @@ const AnnualPage = () => {
       }
       if (activeFilter === 'run') {
         return (
-          !climbCat &&
           !isFitnessActivity(act) &&
           !type.includes('trail') &&
           !name.includes('越野') &&
@@ -322,7 +330,6 @@ const AnnualPage = () => {
       }
       if (activeFilter === 'other') {
         return (
-          !climbCat &&
           !isFitnessActivity(act) &&
           !type.includes('run') &&
           !name.includes('跑') &&
@@ -332,7 +339,7 @@ const AnnualPage = () => {
           !name.includes('骑行')
         );
       }
-      return true;
+      return false;
     });
   }, [annualActivities, activeFilter]);
 
@@ -461,9 +468,15 @@ const AnnualPage = () => {
 
                     {hasData && (
                       <div className="pt-2 border-t border-white/5 flex items-center justify-between text-[11px] text-gray-400">
-                        <div className="flex items-center space-x-1">
+                        <div className="flex flex-wrap items-center gap-1">
                           {m.sports.runs > 0 && <span title={`跑步 ${m.sports.runs} 次`}>🏃</span>}
-                          {m.sports.climbs > 0 && <span title={`攀岩 ${m.sports.climbs} 次`}>🧗</span>}
+                          {CLIMB_KINDS.map((kind) =>
+                            m.sports.climbs[kind] > 0 && (
+                              <span key={kind} title={CLIMBS[kind].label + ' ' + m.sports.climbs[kind] + ' 次'}>
+                                <ClimbingIcon color={CLIMBS[kind].color} size={14} />
+                              </span>
+                            )
+                          )}
                           {m.sports.fitness > 0 && <span title={`健身 ${m.sports.fitness} 次`}>🏋️</span>}
                           {m.sports.archery > 0 && (
                             <span title={`射箭 ${m.sports.archery} 次`}>
@@ -473,7 +486,7 @@ const AnnualPage = () => {
                           {m.sports.hikes > 0 && <span title={`徒步 ${m.sports.hikes} 次`}>🥾</span>}
                           {m.sports.rides > 0 && <span title={`骑行 ${m.sports.rides} 次`}>🚴</span>}
                         </div>
-                        <span className="text-[10px] font-mono text-amber-400 group-hover:underline">
+                        <span className="whitespace-nowrap text-[10px] font-mono text-amber-400 group-hover:underline">
                           进入 →
                         </span>
                       </div>
@@ -503,7 +516,7 @@ const AnnualPage = () => {
 
         {/* 全年活动列表与分类过滤器 */}
         <div className="mt-8">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 px-2">
+          <div className="flex flex-col gap-3 mb-4 px-2">
             <h3 className="text-xl font-bold font-mono text-white tracking-wider flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block animate-pulse" />
               {selectedYear}年 全年运动记录 ({filteredActivities.length} 项)
@@ -524,15 +537,36 @@ const AnnualPage = () => {
               {filterCounts.climb > 0 && (
                 <button
                   onClick={() => setActiveFilter('climb')}
+                  aria-pressed={activeFilter === 'climb'}
                   className={`px-3 py-1 rounded-full text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1 ${
                     activeFilter === 'climb'
                       ? 'bg-amber-500 text-black shadow-md'
                       : 'bg-white/5 text-amber-400/80 hover:text-amber-300 border border-white/10'
                   }`}
                 >
-                  🧗 攀岩 ({filterCounts.climb})
+                  <ClimbingIcon /> 全部攀岩 ({filterCounts.climb})
                 </button>
               )}
+              {CLIMB_KINDS.map((kind) => {
+                const { color, label } = CLIMBS[kind];
+                const active = activeFilter === kind;
+                if (!filterCounts[kind] && !active) return null;
+                return (
+                  <button
+                    key={kind}
+                    onClick={() => setActiveFilter(kind)}
+                    aria-pressed={active}
+                    className="px-3 py-1 rounded-full text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1 border hover:brightness-125"
+                    style={{
+                      color: active ? '#0a0a0a' : color,
+                      backgroundColor: active ? color : color + '15',
+                      borderColor: active ? color : color + '55',
+                    }}
+                  >
+                    <ClimbingIcon /> {label} ({filterCounts[kind]})
+                  </button>
+                );
+              })}
               {filterCounts.run > 0 && (
                 <button
                   onClick={() => setActiveFilter('run')}

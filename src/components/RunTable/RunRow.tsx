@@ -1,3 +1,5 @@
+import { CLIMBS } from '@/utils/climbing';
+import { ClimbingIcon } from '@/components/ClimbingIcon';
 import {
   formatPace,
   titleForRun,
@@ -31,7 +33,8 @@ const RunRow = ({
   setRunIndex,
 }: IRunRowProperties) => {
   const climbCat = getClimbCategory(run);
-  const isArchery = isArcheryActivity(run);
+  const climb = climbCat ? CLIMBS[climbCat] : null;
+  const isArchery = !climb && isArcheryActivity(run);
   const isFitness = isFitnessActivity(run);
   const isManual = climbCat ? isManualClimbRecord(run) : false;
 
@@ -95,52 +98,20 @@ const RunRow = ({
             🏋️ 室内健身
           </span>
         )}
-        {climbCat === 'indoor_bouldering' && (
+        {climb && (
           <span
+            className="inline-flex items-center gap-1 whitespace-nowrap rounded-full align-middle"
             style={{
               marginLeft: '6px',
               padding: '1px 6px',
               fontSize: '10px',
-              borderRadius: '9999px',
-              backgroundColor: 'rgba(255, 204, 0, 0.15)',
-              color: '#ffcc00',
-              border: '1px solid rgba(255, 204, 0, 0.35)',
-              whiteSpace: 'nowrap',
+              backgroundColor: climb.color + '26',
+              color: climb.color,
+              border: '1px solid ' + climb.color + '59',
             }}
           >
-            {isManual ? '🧗‍♂️ 抱石·打卡' : '🧗‍♂️ 抱石'}
-          </span>
-        )}
-        {climbCat === 'indoor_climbing' && (
-          <span
-            style={{
-              marginLeft: '6px',
-              padding: '1px 6px',
-              fontSize: '10px',
-              borderRadius: '9999px',
-              backgroundColor: 'rgba(255, 106, 0, 0.15)',
-              color: '#ff6a00',
-              border: '1px solid rgba(255, 106, 0, 0.35)',
-              whiteSpace: 'nowrap',
-            }}
-          >
-            {isManual ? '🧗 室内高壁·打卡' : '🧗 室内攀岩'}
-          </span>
-        )}
-        {climbCat === 'outdoor_climbing' && (
-          <span
-            style={{
-              marginLeft: '6px',
-              padding: '1px 6px',
-              fontSize: '10px',
-              borderRadius: '9999px',
-              backgroundColor: 'rgba(0, 229, 255, 0.15)',
-              color: '#00e5ff',
-              border: '1px solid rgba(0, 229, 255, 0.35)',
-              whiteSpace: 'nowrap',
-            }}
-          >
-            {isManual ? '🧗‍♀️ 室外野攀·手动打卡' : '🧗‍♀️ 室外野攀'}
+            <ClimbingIcon size={13} />
+            {climb.label}{isManual ? '·打卡' : ''}
           </span>
         )}
       </td>
