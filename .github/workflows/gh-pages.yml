@@ -96,7 +96,9 @@ jobs:
       - name: Build
         env:
           REPO_NAME: ${{ github.event.repository.name || 'running_page' }}
-        run: PATH_PREFIX=/$REPO_NAME pnpm build
+        run: |
+          PATH_PREFIX=/$REPO_NAME pnpm build
+          PATH_PREFIX=/$REPO_NAME/coros pnpm run build:coros
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

@@ -38,6 +38,8 @@
     "data:analysis": "python3 run_page/gen_svg.py --from-db --type github --output assets/github.svg",
     "build": "vite build",
     "build:nas": "VITE_GARMIN_LIVE=1 PATH_PREFIX=/garmin/ vite build",
+    "build:coros": "VITE_DASHBOARD=coros vite build --outDir dist/coros",
+    "build:coros:nas": "VITE_COROS_LIVE=1 PATH_PREFIX=/coros/ pnpm run build:coros",
     "deploy:nas": "VITE_GARMIN_LIVE=1 PATH_PREFIX=/garmin/ vite build && tar -C dist --exclude=garmin_summary.txt --exclude=garmin_recent.json -cf - . | ssh x3cl@192.168.0.120 'tar -C /volume2/web/garmin -xf -'",
     "develop": "vite dev",
     "dev": "vite dev",

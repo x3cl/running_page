@@ -1,4 +1,4 @@
-name: Refresh published Garmin activities
+name: Refresh published Garmin and COROS activities
 on:
   schedule:
     - cron: '17 * * * *'
@@ -20,22 +20,41 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: master
-      - name: Fetch public activity fields and update the archive
+      - name: Update the public Garmin archive
+        id: garmin
+        continue-on-error: true
         run: |
           curl --fail --silent --show-error --retry 3 --connect-timeout 15 --max-time 60 \
             https://x3cl.net:5001/garmin/garmin_recent.json -o "$RUNNER_TEMP/garmin_recent.json"
-          python3 run_page/public_activity_feed.py src/static/activities.json "$RUNNER_TEMP/garmin_recent.json"
-          python3 run_page/export_summary.py --input src/static/activities.json --output public/garmin_summary.txt
+          cp src/static/activities.json "$RUNNER_TEMP/activities.json"
+          python3 run_page/public_activity_feed.py "$RUNNER_TEMP/activities.json" "$RUNNER_TEMP/garmin_recent.json"
+          python3 run_page/export_summary.py --input "$RUNNER_TEMP/activities.json" --output "$RUNNER_TEMP/garmin_summary.txt"
+          mv "$RUNNER_TEMP/activities.json" src/static/activities.json
+          mv "$RUNNER_TEMP/garmin_summary.txt" public/garmin_summary.txt
+      - name: Update the public COROS archive
+        id: coros
+        continue-on-error: true
+        run: |
+          curl --fail --silent --show-error --retry 3 --connect-timeout 15 --max-time 60 \
+            https://x3cl.net:5001/coros/coros_recent.json -o "$RUNNER_TEMP/coros_recent.json"
+          cp src/static/coros.json "$RUNNER_TEMP/coros.json"
+          python3 run_page/public_coros_feed.py "$RUNNER_TEMP/coros.json" "$RUNNER_TEMP/coros_recent.json"
+          mv "$RUNNER_TEMP/coros.json" src/static/coros.json
+      - name: Report unavailable feeds
+        if: steps.garmin.outcome == 'failure' || steps.coros.outcome == 'failure'
+        run: |
+          echo "::warning::Keeping the previous snapshot for each unavailable feed."
+          if [[ "${{ steps.garmin.outcome }}" == failure && "${{ steps.coros.outcome }}" == failure ]]; then exit 1; fi
       - name: Commit changes
         id: publish
         run: |
-          if git diff --quiet -- src/static/activities.json public/garmin_summary.txt; then
+          if git diff --quiet -- src/static/activities.json public/garmin_summary.txt src/static/coros.json; then
             echo 'changed=false' >> "$GITHUB_OUTPUT"
           else
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add -- src/static/activities.json public/garmin_summary.txt
-            git commit -m 'Refresh public Garmin activities'
+            git add -- src/static/activities.json public/garmin_summary.txt src/static/coros.json
+            git commit -m 'Refresh public sports activities'
             git push origin HEAD:master
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi

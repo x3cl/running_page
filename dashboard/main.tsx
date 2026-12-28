@@ -10,6 +10,8 @@ import { createRoot } from 'react-dom/client';
 import { X, ArrowUpRight, RefreshCw } from 'lucide-react';
 import {
   base,
+  coros,
+  brand,
   live,
   getArchive,
   normalize,
@@ -55,7 +57,9 @@ function fromUrl(rows: Activity[]): Screen {
       ? ''
       : p && rows.some((r) => r.month === p || r.year === p)
         ? p
-        : rows[0].month;
+        : coros
+          ? rows[0].year
+          : rows[0].month;
   return { view, period, filter };
 }
 function Modal({
@@ -145,7 +149,7 @@ function Dashboard({
   const rows = useMemo(() => where(all, period), [all, period]);
   const title = views.find((v) => v.value === view)!.name;
   useEffect(() => {
-    document.title = title + ' · Running Page';
+    document.title = title + ' · ' + brand;
   }, [title]);
   useEffect(() => {
     const restore = () => {
@@ -243,7 +247,7 @@ function Dashboard({
           />
         )}
         <footer>
-          <button onClick={() => setPop('about')}>Running Page · X3</button>
+          <button onClick={() => setPop('about')}>{brand} · X3</button>
           <a href={base + 'licenses/credits.txt'}>
             开源许可 <ArrowUpRight size={14} />
           </a>

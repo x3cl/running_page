@@ -10,3 +10,11 @@
 - NAS 通过 `pnpm build:nas` 构建。部署到 `/garmin/` 时增量复制资源，最后替换首页，保留实时数据、摘要、独立用户目录和旧书签跳转。首页打开和每小时刷新时按数据源的起始日期合并 `garmin_recent.json`。源站暂时不可用时显示已有快照。
 - 两端都由 `scripts/dashboardData.ts` 读取 `src/static/activities.json`，筛选页面所需字段，并按年份生成轨迹文件。生成文件只存在于构建目录。
 - 旧的年报入口和汇总入口分别转到年度视图和历史统计。可在站点入口后加 `#galaxy` 直达轨迹图。
+
+## 高驰 COROS
+
+高驰与佳明共用组件和构建流程，数据互相独立。高驰默认展示最新年度，月度没有 GPS 的活动用运动标记显示。路跑、越野跑和室内跑各自统计，跑步记录汇总三类。
+
+- GitHub Pages 先构建佳明首页，再运行 `PATH_PREFIX=/running_page/coros pnpm run build:coros`，将高驰放入 `dist/coros/`。两站随同一个 Pages 部署发布。
+- NAS 运行 `pnpm run build:coros:nas`，只将 `dist/coros/` 的内容增量复制到 `/volume2/web/coros/`，最后替换首页。保留 NAS 维护的 `coros_recent.json` 和 `coros_summary.txt`。
+- 高驰接口提供完整日历。NAS 页面首次打开及此后每小时读取最新日历，失败时使用已有快照。GitHub 每小时通过 `run_page/public_coros_feed.py` 更新 `src/static/coros.json`。仅按同一活动 ID 复用原高驰公开归档中的 GPS 与心率。未提供 GPS 的活动不生成路线。

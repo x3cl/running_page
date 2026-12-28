@@ -32,6 +32,7 @@ import {
   prior,
   where,
   base,
+  brand,
   live,
 } from './data';
 export const views = [
@@ -82,7 +83,7 @@ export function Header({
       <div className="wrap nav">
         <button className="brand" onClick={() => go('home')}>
           <img src={base + 'mark.svg'} alt="" />
-          <span>Running Page</span>
+          <span>{brand}</span>
         </button>
         <nav>
           {views.map(({ value, name, icon: Icon }) => (
@@ -378,7 +379,7 @@ export function About({ latest, status }: { latest: string; status: Status }) {
   return (
     <div className="about">
       <h3>
-        <img src={base + 'mark.svg'} alt="" /> Running Page
+        <img src={base + 'mark.svg'} alt="" /> {brand}
       </h3>
       <p>
         {status === 'ok' ? <Check size={16} /> : null}{' '}

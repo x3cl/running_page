@@ -1,9 +1,10 @@
 import { readFileSync, statSync } from 'node:fs';
 import type { Plugin } from 'vite';
 
-// Only read the archive that the existing public activity workflow maintains.
+// Select one of the two public archives at build time.
 // Keep the overview small and fetch route geometry one year at a time.
-const source = 'src/static/activities.json';
+const coros = process.env.VITE_DASHBOARD === 'coros';
+const source = coros ? 'src/static/coros.json' : 'src/static/activities.json';
 
 function archiveFiles() {
   const rows = JSON.parse(readFileSync(source, 'utf8'));
@@ -56,7 +57,30 @@ function archiveFiles() {
 export function dashboardData(): Plugin {
   return {
     name: 'dashboard-data',
+    transformIndexHtml(html) {
+      return coros
+        ? html.replace('运动总览 · Running Page', '运动总览 · COROS 高驰')
+        : html;
+    },
     generateBundle() {
+      // The nested site shares artwork, never the Garmin public data files.
+      if (coros) {
+        for (const fileName of [
+          'ama-dablam.jpg',
+          'annapurna-sunrise.jpg',
+          'himalaya.jpg',
+          'inter.woff2',
+          'mark.svg',
+          'licenses/credits.txt',
+          'licenses/inter.txt',
+        ]) {
+          this.emitFile({
+            type: 'asset',
+            fileName,
+            source: readFileSync('public/' + fileName),
+          });
+        }
+      }
       // Existing annual and summary bookmarks should open the equivalent view.
       for (const page of ['annual', 'summary']) {
         this.emitFile({

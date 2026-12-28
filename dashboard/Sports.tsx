@@ -18,7 +18,7 @@ export function SportMark({ kind, size = 20 }: { kind: Sport; size?: number }) {
   if (isClimb(kind)) return <ClimbingIcon size={size} color={color} />;
   if (kind === 'archery')
     return <ArcheryIcon color={color} width={size} height={size} />;
-  if (kind === 'run')
+  if (kind === 'run' || kind === 'indoor_run')
     return (
       <svg
         width={size}
@@ -39,6 +39,8 @@ export function SportMark({ kind, size = 20 }: { kind: Sport; size?: number }) {
     (
       {
         trail: Mountain,
+        walk: Footprints,
+        cardio: Pulse,
         hike: Footprints,
         bike: Bike,
         swim: Waves,

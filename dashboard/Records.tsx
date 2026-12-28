@@ -13,7 +13,6 @@ import {
 import {
   type Activity,
   type Filter,
-  type Sport,
   groups,
   shortDate,
   clock,
@@ -295,7 +294,7 @@ export function History({
                 'all',
                 'climbs',
                 'runs',
-                ...(Object.keys(sports) as Sport[]),
+                ...groups(all).map((group) => group.key),
               ] as Filter[]
             ).map((k) => (
               <option key={k} value={k}>

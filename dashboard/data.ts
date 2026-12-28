@@ -1,9 +1,16 @@
 import { CLIMBS, CLIMB_KINDS, getClimbCategory } from '../src/utils/climbing';
 export const base = import.meta.env.BASE_URL;
-export const live = import.meta.env.VITE_GARMIN_LIVE === '1';
+export const coros = import.meta.env.VITE_DASHBOARD === 'coros';
+export const brand = coros ? 'COROS 高驰' : 'Running Page';
+export const live = coros
+  ? import.meta.env.VITE_COROS_LIVE === '1'
+  : import.meta.env.VITE_GARMIN_LIVE === '1';
 export const sports = {
   run: { label: '路跑', color: '#3269fa' },
   trail: { label: '越野跑', color: '#12b89d' },
+  indoor_run: { label: '室内跑', color: '#7654e3' },
+  walk: { label: '步行', color: '#49a770' },
+  cardio: { label: '室内有氧', color: '#cd579b' },
   hike: { label: '徒步', color: '#88bc35' },
   ...CLIMBS,
   archery: { label: '射箭', color: '#9a71f7' },
@@ -20,7 +27,12 @@ export const climbs = CLIMB_KINDS as Sport[];
 export const isClimb = (key: Sport) => climbs.includes(key);
 export const sportGroups = {
   climbs: { label: '攀岩', kinds: climbs },
-  runs: { label: '跑步', kinds: ['run', 'trail'] as Sport[] },
+  runs: {
+    label: '跑步',
+    kinds: (coros
+      ? ['run', 'trail', 'indoor_run']
+      : ['run', 'trail']) as Sport[],
+  },
 };
 export type SportGroup = keyof typeof sportGroups;
 export type Filter = Sport | 'all' | SportGroup;
@@ -52,6 +64,14 @@ function sportOf(r: Raw): Sport {
   const kind = getClimbCategory(r);
   if (kind) return kind;
   const t = r.type.toLowerCase();
+  if (coros) {
+    const sub = (r.subtype || '').toLowerCase();
+    if (sub === 'trail' || sub === 'trail_running') return 'trail';
+    if (sub === 'indoor_running' || t === 'indoor_running') return 'indoor_run';
+    if (sub === 'strength' || /力量训练/.test(r.name)) return 'strength';
+    if (t === 'walking') return 'walk';
+    if (t === 'generic' && /有氧/.test(r.name)) return 'cardio';
+  }
   if (
     /archery/i.test(t + ' ' + (r.subtype || '')) ||
     /射箭|\barcheryx?\b/i.test(r.name)
@@ -162,15 +182,18 @@ export async function getArchive(): Promise<Raw[]> {
   return rows;
 }
 export async function refresh(archive: Raw[]) {
-  const res = await fetch(base + 'garmin_recent.json', {
-    cache: 'no-cache',
-    signal: AbortSignal.timeout(8000),
-  });
+  const res = await fetch(
+    base + (coros ? 'coros_recent.json' : 'garmin_recent.json'),
+    {
+      cache: 'no-cache',
+      signal: AbortSignal.timeout(8000),
+    }
+  );
   if (!res.ok) throw Error();
   const feed = await res.json();
   if (
     feed.schema_version !== 1 ||
-    !/^\d{4}-\d\d-\d\d$/.test(feed.since) ||
+    (!coros && !/^\d{4}-\d\d-\d\d$/.test(feed.since)) ||
     !Array.isArray(feed.activities)
   )
     throw Error();
@@ -179,7 +202,9 @@ export async function refresh(archive: Raw[]) {
     !rows.every(
       (r) =>
         typeof r.start_date_local === 'string' &&
-        r.start_date_local >= feed.since &&
+        (coros
+          ? /^\d{4}-\d\d-\d\d /.test(r.start_date_local)
+          : r.start_date_local >= feed.since) &&
         Number.isSafeInteger(r.run_id) &&
         typeof r.moving_time === 'string' &&
         typeof r.type === 'string' &&
@@ -187,6 +212,16 @@ export async function refresh(archive: Raw[]) {
     )
   )
     throw Error();
+  if (coros) {
+    // The NAS calendar is complete, but route geometry lives in the archive.
+    const saved = new Map(archive.map((row) => [row.run_id, row]));
+    if (
+      !rows.length ||
+      new Set(rows.map((row) => row.run_id)).size !== rows.length
+    )
+      throw Error();
+    return normalize(rows.map((row) => ({ ...saved.get(row.run_id), ...row })));
+  }
   return normalize([
     ...archive.filter((r) => r.start_date_local < feed.since),
     ...rows,

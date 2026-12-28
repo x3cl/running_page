@@ -92,6 +92,7 @@ export default defineConfig({
     'import.meta.env.VERCEL': JSON.stringify(process.env.VERCEL),
   },
   build: {
+    copyPublicDir: process.env.VITE_DASHBOARD !== 'coros',
     manifest: true,
     outDir: './dist', // for user easy to use, vercel use default dir -> dist
     rollupOptions: {
