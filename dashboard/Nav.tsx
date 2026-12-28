@@ -29,6 +29,7 @@ import {
   periodKeys,
   base,
   brand,
+  coros,
   live,
 } from './data';
 export const views = [
@@ -368,6 +369,10 @@ export function About({ latest, status }: { latest: string; status: Status }) {
             : '已同步运动归档'
           : '使用本地数据快照'}
         ，最近一次活动在 {latest}。
+      </p>
+      <p>
+        仅统计{coros ? '高驰' : '佳明'}账号内去重后的活动。野攀爬升为 0 时按 100
+        米计，时长为 0 时按 5 小时计。两项分别估算，原始记录保留。
       </p>
       <h4>封面摄影</h4>
       {scenes.map((pic) => (

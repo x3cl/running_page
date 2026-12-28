@@ -1,5 +1,6 @@
 import { readFileSync, statSync } from 'node:fs';
 import type { Plugin } from 'vite';
+import { garminPairs } from '../dashboard/activityRules';
 
 // Select one of the two public archives at build time.
 // Keep the overview small and fetch route geometry one year at a time.
@@ -10,6 +11,14 @@ function archiveFiles() {
   const rows = JSON.parse(readFileSync(source, 'utf8'));
   if (!Array.isArray(rows) || !rows.length)
     throw Error('Missing activity archive');
+  // Keep only the verified GPS links needed after paths are split into
+  // yearly files. No geometry downloads are required to calculate totals.
+  const matchingTracks = new Map<number, number>();
+  if (!coros) {
+    for (const { fit, summary, match } of garminPairs(rows)) {
+      if (match === 'track') matchingTracks.set(fit.run_id, summary.run_id);
+    }
+  }
   const years = new Map<string, Record<number, string>>();
   const activities = rows.map((row) => {
     const {
@@ -45,6 +54,7 @@ function archiveFiles() {
       elevation_gain,
       average_heartrate,
       hasRoute: !!summary_polyline,
+      matchingTrack: matchingTracks.get(run_id),
     };
   });
   const files = new Map([['activities.json', JSON.stringify(activities)]]);

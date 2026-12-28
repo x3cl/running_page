@@ -206,8 +206,18 @@ export function Detail({ row }: { row: Activity }) {
   const sport = sports[row.sport];
   const measures = [
     { icon: RouteIcon, title: '运动距离', value: num(row.km, 2), unit: 'km' },
-    { icon: Clock3, title: '运动时长', value: clock(row.sec), unit: '' },
-    { icon: Mountain, title: '累计爬升', value: num(row.gain), unit: 'm' },
+    {
+      icon: Clock3,
+      title: row.estimatedTime ? '运动时长（估算）' : '运动时长',
+      value: clock(row.sec),
+      unit: '',
+    },
+    {
+      icon: Mountain,
+      title: row.estimatedGain ? '累计爬升（估算）' : '累计爬升',
+      value: num(row.gain),
+      unit: 'm',
+    },
     {
       icon: HeartPulse,
       title: '平均心率',

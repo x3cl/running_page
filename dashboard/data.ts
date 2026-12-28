@@ -1,3 +1,4 @@
+import { deduplicate, metrics, type Raw } from './activityRules';
 import { CLIMBS, CLIMB_KINDS, getClimbCategory } from '../src/utils/climbing';
 export const base = import.meta.env.BASE_URL;
 export const coros = import.meta.env.VITE_DASHBOARD === 'coros';
@@ -47,19 +48,6 @@ export const labelFor = (k: Filter) =>
 export const fits = (r: Activity, k: Filter) =>
   k === 'all' ||
   (isGroup(k) ? sportGroups[k].kinds.includes(r.sport) : k === r.sport);
-interface Raw {
-  run_id: number;
-  name: string;
-  type: string;
-  subtype: string;
-  start_date_local: string;
-  moving_time: string;
-  distance: number;
-  elevation_gain: number;
-  average_heartrate?: number;
-  summary_polyline?: string;
-  hasRoute?: boolean;
-}
 function sportOf(r: Raw): Sport {
   const kind = getClimbCategory(r);
   if (kind) return kind;
@@ -88,32 +76,25 @@ function sportOf(r: Raw): Sport {
   if (t === 'multi_sport') return 'multi';
   return 'other';
 }
-function seconds(value: string) {
-  const m = /^(?:(\d+) days?, )?(\d+):(\d+):([\d.]+)$/.exec(value);
-  return m
-    ? Number(m[1] || 0) * 86400 +
-        Number(m[2]) * 3600 +
-        Number(m[3]) * 60 +
-        Number(m[4])
-    : 0;
-}
 export const normalize = (rows: Raw[]) =>
-  rows
+  deduplicate(rows, coros ? 'coros' : 'garmin')
     .map((r) => {
+      const sport = sportOf(r);
       const d = r.start_date_local;
       return {
         id: r.run_id,
         title: r.name,
-        sport: sportOf(r),
+        sport,
         date: d.slice(0, 10),
         time: d.slice(11, 16),
         raw: r.type,
         year: d.slice(0, 4),
         month: d.slice(0, 7),
         km: r.distance / 1000,
-        gain: r.elevation_gain || 0,
-        sec: seconds(r.moving_time),
-        hr: r.average_heartrate,
+        ...metrics(r, sport),
+        hr: r.average_heartrate ?? undefined,
+        routeId: r.routeId ?? r.run_id,
+        routeYear: r.routeYear ?? d.slice(0, 4),
         route: r.summary_polyline,
         hasRoute: r.hasRoute || !!r.summary_polyline,
       };
@@ -209,11 +190,7 @@ export async function refresh(archive: Raw[]) {
   if (coros) {
     // New shapes arrive with the calendar. Older routes use the local archive.
     const saved = new Map(archive.map((row) => [row.run_id, row]));
-    if (
-      !rows.length ||
-      new Set(rows.map((row) => row.run_id)).size !== rows.length
-    )
-      throw Error();
+    if (!rows.length) throw Error();
     return normalize(rows.map((row) => ({ ...saved.get(row.run_id), ...row })));
   }
   return normalize([
@@ -224,18 +201,18 @@ export async function refresh(archive: Raw[]) {
 const tracks = new Map<string, Promise<Record<string, string>>>();
 export async function routeOf(r: Activity) {
   if (r.route || !r.hasRoute) return r.route;
-  if (!tracks.has(r.year))
+  if (!tracks.has(r.routeYear))
     tracks.set(
-      r.year,
-      fetch(base + 'tracks/' + r.year + '.json', { cache: 'no-cache' })
+      r.routeYear,
+      fetch(base + 'tracks/' + r.routeYear + '.json', { cache: 'no-cache' })
         .then((res) => {
           if (!res.ok) throw Error();
           return res.json();
         })
         .catch((e) => {
-          tracks.delete(r.year);
+          tracks.delete(r.routeYear);
           throw e;
         })
     );
-  return (await tracks.get(r.year))?.[r.id];
+  return (await tracks.get(r.routeYear))?.[r.routeId];
 }
