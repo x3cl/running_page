@@ -5,8 +5,9 @@ import sys
 import arrow
 import stravalib
 from gpxtrackposter import track_loader
-from sqlalchemy import func, or_
+from sqlalchemy import func
 
+from climbing import is_climbing_activity
 from polyline_processor import filter_out
 
 from .db import Activity, init_db, update_or_create_activity
@@ -128,25 +129,7 @@ class Generator:
         self.session.commit()
 
     def load(self):
-        query = self.session.query(Activity).filter(
-            or_(
-                Activity.distance > 0.1,
-                Activity.type.in_(
-                    [
-                        "indoor_climbing",
-                        "bouldering",
-                        "rock_climbing",
-                        "mountaineering",
-                        "climbing",
-                        "other",
-                    ]
-                ),
-                Activity.name.like("%攀岩%"),
-                Activity.name.like("%抱石%"),
-                Activity.name.like("%Climb%"),
-                Activity.name.like("%climb%"),
-            )
-        )
+        query = self.session.query(Activity)
         if self.only_run:
             query = query.filter(Activity.type == "Run")
 
@@ -156,6 +139,12 @@ class Generator:
         streak = 0
         last_date = None
         for activity in activities:
+            if not (
+                (activity.distance or 0) > 0.1
+                or activity.type == "other"
+                or is_climbing_activity(activity.type, activity.subtype, activity.name)
+            ):
+                continue
             # Determine running streak.
             date = datetime.datetime.strptime(
                 activity.start_date_local, "%Y-%m-%d %H:%M:%S"  # type: ignore

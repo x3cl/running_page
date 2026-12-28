@@ -13,6 +13,7 @@ import sys
 sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 import concurrent.futures
 
+from climbing import is_climbing_activity
 from generator.db import Activity, init_db
 
 from .exceptions import ParameterError, TrackLoadError
@@ -101,19 +102,11 @@ class TrackLoader:
 
     @staticmethod
     def _is_climbing_track(t):
-        ttype = (getattr(t, "type", "") or "").lower()
-        tname = (getattr(t, "track_name", "") or "").lower()
-        if ttype in [
-            "indoor_climbing",
-            "bouldering",
-            "rock_climbing",
-            "climbing",
-            "mountaineering",
-        ]:
-            return True
-        if any(k in tname for k in ["攀岩", "抱石", "climb"]):
-            return True
-        return False
+        return is_climbing_activity(
+            getattr(t, "type", None),
+            getattr(t, "subtype", None),
+            getattr(t, "track_name", None),
+        )
 
     def load_tracks_from_db(self, sql_file, is_grid=False):
         session = init_db(sql_file)

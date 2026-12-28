@@ -27,6 +27,23 @@ import { SHOW_ELEVATION_GAIN, HOME_PAGE_TITLE } from '@/utils/const';
 import { DIST_UNIT, M_TO_DIST } from '@/utils/utils';
 import RoutePreview from '@/components/RoutePreview';
 import { Activity } from '@/utils/utils';
+import { ClimbingIcon } from '@/components/ClimbingIcon';
+import { CLIMBS, CLIMB_KINDS, getClimbCategory } from '@/utils/climbing';
+
+const sportForFilter = (activity: Activity) => {
+  const climb = getClimbCategory(activity);
+  if (climb) return climb;
+  if (activity.type === 'Run') return 'running';
+  if (activity.type === 'Walk') return 'walking';
+  if (activity.type === 'Ride') return 'cycling';
+  return activity.type;
+};
+
+const climbForFilter = (value: string) => {
+  const kind = CLIMB_KINDS.find((key) => key === value);
+  return kind ? CLIMBS[kind] : undefined;
+};
+
 // Layout constants (avoid magic numbers)
 const ITEM_WIDTH = 280;
 const ITEM_GAP = 20;
@@ -330,7 +347,11 @@ const ActivityCard = React.memo(ActivityCardInner, activityCardAreEqual);
 const ActivityList: React.FC = () => {
   const [interval, setInterval] = useState<IntervalType>('month');
   const [sportType, setSportType] = useState<string>('all');
-  const [sportTypeOptions, setSportTypeOptions] = useState<string[]>([]);
+  const sportTypeOptions = useMemo(
+    () => ['all', ...new Set((activities as Activity[]).map(sportForFilter))],
+    []
+  );
+  const selectedClimb = climbForFilter(sportType);
   const [selectedYear, setSelectedYear] = useState<string | null>(null);
 
   // Get available years from activities
@@ -389,25 +410,6 @@ const ActivityList: React.FC = () => {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [interval, selectedYear, availableYears]);
 
-  useEffect(() => {
-    const sportTypeSet = new Set(activities.map((activity) => activity.type));
-    if (sportTypeSet.has('Run')) {
-      sportTypeSet.delete('Run');
-      sportTypeSet.add('running');
-    }
-    if (sportTypeSet.has('Walk')) {
-      sportTypeSet.delete('Walk');
-      sportTypeSet.add('walking');
-    }
-    if (sportTypeSet.has('Ride')) {
-      sportTypeSet.delete('Ride');
-      sportTypeSet.add('cycling');
-    }
-    const uniqueSportTypes = [...sportTypeSet];
-    uniqueSportTypes.unshift('all');
-    setSportTypeOptions(uniqueSportTypes);
-  }, []);
-
   // 添加useEffect监听interval变化
   useEffect(() => {
     if (interval === 'life' && sportType !== 'all') {
@@ -435,16 +437,10 @@ const ActivityList: React.FC = () => {
     sportTypeArg: string
   ): ActivityGroups {
     return (activities as Activity[])
-      .filter((activity) => {
-        if (sportTypeArg === 'all') return true;
-        if (sportTypeArg === 'running')
-          return activity.type === 'running' || activity.type === 'Run';
-        if (sportTypeArg === 'walking')
-          return activity.type === 'walking' || activity.type === 'Walk';
-        if (sportTypeArg === 'cycling')
-          return activity.type === 'cycling' || activity.type === 'Ride';
-        return activity.type === sportTypeArg;
-      })
+      .filter(
+        (activity) =>
+          sportTypeArg === 'all' || sportForFilter(activity) === sportTypeArg
+      )
       .reduce((acc: ActivityGroups, activity) => {
         const date = new Date(activity.start_date_local);
         let key: string;
@@ -699,7 +695,13 @@ const ActivityList: React.FC = () => {
         <button className={styles.smallHomeButton} onClick={handleHomeClick}>
           {HOME_PAGE_TITLE}
         </button>
+        {selectedClimb && (
+          <span className="self-center">
+            <ClimbingIcon color={selectedClimb.color} size={20} />
+          </span>
+        )}
         <select
+          aria-label="运动类型"
           onChange={(e) => setSportType(e.target.value)}
           value={sportType}
         >
@@ -709,7 +711,7 @@ const ActivityList: React.FC = () => {
               value={type}
               disabled={interval === 'life' && type !== 'all'}
             >
-              {type}
+              {climbForFilter(type)?.label ?? type}
             </option>
           ))}
         </select>
