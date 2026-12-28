@@ -1,32 +1,25 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#f5f7fa" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%mark.svg" />
+    <title>运动总览 · Running Page</title>
     <script>
-      (function () {
-        const basePath = '%BASE_URL%';
-        const redirect = sessionStorage.getItem('redirect');
-        if (redirect) {
-          sessionStorage.removeItem('redirect');
-          if (
-            redirect !== basePath + '/' &&
-            redirect !== basePath + '/index.html'
-          ) {
-            window.history.pushState(null, '', redirect);
-          }
-        }
-      })();
+      try {
+        if (localStorage.getItem('rp-summit-theme') === 'dark')
+          document.documentElement.dataset.theme = 'dark'
+      } catch {}
     </script>
-    <link rel="icon" type="image/png" href="%BASE_URL%images/favicon.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="theme-color" content="#0a0a0f" />
-    <meta name="format-detection" content="telephone=no" />
-    <title>Running Page</title>
   </head>
-  <body>
+  <body style="margin: 0">
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <script type="module" src="/dashboard/main.tsx"></script>
   </body>
 </html>

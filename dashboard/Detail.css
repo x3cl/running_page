@@ -1,0 +1,210 @@
+.detail-body {
+  color: var(--text);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 19px;
+  padding-top: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.detail-head {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+.detail-icon {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  border-radius: 14px;
+}
+.detail-head h3 {
+  font-size: 18px;
+  line-height: 1.35;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  margin: 0 0 5px;
+  overflow-wrap: anywhere;
+}
+.detail-info {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--sub);
+  display: flex;
+  gap: 3px 11px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.detail-info span {
+  font-weight: 550;
+}
+.detail-info time::before {
+  content: '';
+  display: inline-block;
+  border-radius: 50%;
+  width: 3px;
+  height: 3px;
+  vertical-align: middle;
+  margin-right: 11px;
+  background: currentColor;
+  opacity: 0.55;
+}
+.detail-map {
+  --detail-dots: color-mix(in srgb, var(--blue) 13%, transparent);
+  height: clamp(175px, 27vh, 240px);
+  background:
+    radial-gradient(circle, var(--detail-dots) 0.85px, transparent 1px) center /
+      15px 15px,
+    var(--soft);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  border-radius: 17px;
+}
+html[data-theme='dark'] .detail-map {
+  --detail-dots: color-mix(in srgb, var(--blue) 21%, transparent);
+}
+.detail-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  box-sizing: border-box;
+}
+.detail-map .detail-art {
+  padding: 12px 14px 27px;
+}
+.detail-route {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.detail-key {
+  position: absolute;
+  bottom: 10px;
+  left: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  color: var(--sub);
+}
+.detail-key span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.detail-key span::before {
+  content: '';
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #0eb78c;
+  box-shadow: 0 0 0 2px var(--card);
+}
+.detail-key span:last-child::before {
+  background: #fc6459;
+}
+.detail-nogps {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--sub);
+  font-size: 12px;
+}
+.detail-loading {
+  display: block;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  border-top-color: var(--blue);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .detail-loading {
+    animation: detail-turn 0.85s linear infinite;
+  }
+}
+@keyframes detail-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.detail-metrics {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  overflow: hidden;
+  background: var(--card);
+}
+.detail-metrics > div {
+  padding: 17px 21px;
+}
+.detail-metrics > div:nth-child(even) {
+  border-left: 1px solid var(--line);
+}
+.detail-metrics > div:nth-child(n + 3) {
+  border-top: 1px solid var(--line);
+}
+.detail-metrics dt {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--sub);
+  font-size: 12px;
+  line-height: 1.45;
+}
+.detail-metrics dd {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  font-size: clamp(17px, 5.4vw, 24px);
+  line-height: 1.15;
+  font-weight: 620;
+  color: var(--text);
+  letter-spacing: -0.035em;
+  margin: 8px 0 0;
+}
+.detail-metrics small {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--sub);
+}
+@media (max-width: 480px) {
+  .detail-body {
+    gap: 14px;
+  }
+  .detail-head {
+    gap: 10px;
+    grid-template-columns: 39px minmax(0, 1fr);
+  }
+  .detail-icon {
+    height: 39px;
+    border-radius: 12px;
+  }
+  .detail-head h3 {
+    font-size: 16px;
+  }
+  .detail-info {
+    font-size: 11px;
+    gap: 3px 6px;
+  }
+  .detail-info time::before {
+    margin-right: 6px;
+  }
+  .detail-metrics > div {
+    padding: 14px clamp(9px, 3.5vw, 16px);
+  }
+  .detail-metrics dt {
+    font-size: 11.5px;
+    gap: 5px;
+  }
+}

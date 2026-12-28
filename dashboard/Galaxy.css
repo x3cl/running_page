@@ -1,0 +1,272 @@
+#galaxy {
+  scroll-margin-top: 78px;
+  overflow: hidden;
+}
+.galaxy-title {
+  display: flex;
+  gap: 14px;
+  align-items: baseline;
+}
+.galaxy-title p,
+.galaxy-help {
+  color: var(--sub);
+  font-size: 12.5px;
+}
+.galaxy-controls.sm button {
+  padding: 0;
+  width: 34px;
+}
+.galaxy-controls button:first-child {
+  background: var(--card);
+  color: var(--blue);
+  box-shadow: 0 1px 5px #10214b18;
+}
+.galaxy-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: 14px;
+}
+.galaxy-stage {
+  height: var(--plot);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  color: var(--sub);
+}
+/* Leave the card, legend and climbing badges on the shared dashboard palette. */
+:root:not([data-theme='dark']) .galaxy-stage {
+  background: radial-gradient(ellipse at 50% 42%, #e8effa, #f2f6fb 82%);
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1px #e6edf7;
+  --guide: #c6d5e9;
+}
+:root:not([data-theme='dark']) .galaxy-ink {
+  color: color-mix(in srgb, currentColor 68%, #0c213c);
+  color: oklch(from currentColor min(l, 0.55) c h);
+}
+/* Percentage widths follow the SVG viewport. Keep individual routes distinct
+   at both ends of the range, from one month to the full history. */
+.galaxy-track {
+  stroke-width: clamp(2.7px, 0.26%, 12px);
+}
+.galaxy-stage:before,
+.galaxy-stage:after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  height: 91%;
+  aspect-ratio: 1;
+  border: 1px dashed var(--guide, var(--line));
+  border-radius: 50%;
+  z-index: -1;
+}
+.galaxy-stage:after {
+  height: 57%;
+}
+.galaxy-stage[data-zoomed='true']:before,
+.galaxy-stage[data-zoomed='true']:after {
+  display: none;
+}
+.galaxy-stage[data-ready='true'] {
+  cursor: grab;
+  touch-action: pan-y;
+}
+.galaxy-stage[data-zoomed='true'] {
+  touch-action: none;
+}
+.galaxy-stage [data-index] {
+  cursor: pointer;
+}
+.galaxy-stage [data-index]:hover {
+  filter: drop-shadow(0 1px 2px #14386847);
+}
+.galaxy-stage[data-drag='true'],
+.galaxy-stage[data-drag='true'] [data-index] {
+  cursor: grabbing;
+}
+.galaxy-camera {
+  position: absolute;
+  height: 100%;
+  aspect-ratio: 1;
+  transform-origin: center;
+  transition: transform 0.24s ease-out;
+}
+.galaxy-stage[data-drag='true'] .galaxy-camera {
+  transition: none;
+}
+.galaxy-spin {
+  width: 100%;
+  height: 100%;
+  transform-origin: center;
+  animation: galaxy-rotate 180s linear infinite;
+  will-change: transform;
+}
+.galaxy-spin > svg {
+  display: block;
+  overflow: visible;
+}
+@keyframes galaxy-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.galaxy-stage [role='status'] button {
+  color: var(--blue);
+}
+.galaxy-help,
+.galaxy-key {
+  grid-area: 2 / 1;
+  margin-top: 8px;
+}
+.galaxy-help {
+  justify-self: start;
+  font-size: 12px;
+  line-height: 28px;
+  pointer-events: none;
+}
+.galaxy-key summary {
+  width: fit-content;
+  margin-left: auto;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--sub);
+  line-height: 28px;
+  list-style: none;
+}
+.galaxy-key summary::-webkit-details-marker {
+  display: none;
+}
+.galaxy-key summary:hover,
+.galaxy-key[open] summary {
+  color: var(--blue);
+}
+.galaxy-key[open] summary svg {
+  transform: rotate(180deg);
+}
+.legend.galaxy-legend {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(14px, 2.3vw, 36px);
+  border-top: 1px solid var(--line);
+  padding-top: 9px;
+  margin-top: 7px;
+}
+.galaxy-help span:nth-child(2) {
+  display: none;
+}
+.galaxy-tip {
+  position: absolute;
+  pointer-events: none;
+  width: 214px;
+  min-height: 65px;
+  padding: 10px 12px;
+  background: #1b2b47;
+  color: #ccdaee;
+  border-radius: 9px;
+  box-shadow: 0 4px 10px #101f3920;
+  font-size: 11px;
+  white-space: pre;
+}
+.galaxy-tip i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  vertical-align: 1px;
+  border-radius: 2px;
+  margin-right: 5px;
+}
+.galaxy-tip strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 580;
+  color: #fff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 4px 0;
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  .legend.galaxy-legend {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 1010px) {
+  .galaxy-help {
+    font-size: 11px;
+  }
+  .galaxy-title {
+    display: block;
+  }
+  .galaxy-title p {
+    margin-top: 4px;
+    font-size: 11px;
+  }
+}
+@media (max-width: 760px) {
+  .galaxy-body {
+    max-width: 460px;
+    margin-inline: auto;
+  }
+  .galaxy-stage {
+    height: auto;
+    aspect-ratio: 1;
+    width: 100%;
+  }
+  .legend.galaxy-legend {
+    column-gap: 16px;
+  }
+}
+@media (max-width: 540px) {
+  .galaxy-controls.sm button {
+    width: 31px;
+    height: 32px;
+  }
+  .legend.galaxy-legend {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(18px, 7vw, 38px);
+  }
+  .galaxy-track {
+    stroke-width: clamp(3px, 0.37%, 14px);
+  }
+  .legend.galaxy-legend button {
+    gap: 7px;
+  }
+}
+@media (max-width: 360px) {
+  .galaxy-controls.sm button {
+    width: 27px;
+  }
+  .galaxy-top.panel-head {
+    gap: 4px;
+  }
+  .galaxy-title p {
+    font-size: 10px;
+  }
+  .legend.galaxy-legend button {
+    gap: 4px;
+  }
+  .legend.galaxy-legend button b {
+    font-size: 12px;
+  }
+}
+@media (pointer: coarse) {
+  .galaxy-help span:first-child {
+    display: none;
+  }
+  .galaxy-help span:nth-child(2) {
+    display: inline;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .galaxy-camera {
+    transition: none;
+  }
+}

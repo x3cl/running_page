@@ -1,4 +1,5 @@
 import process from 'node:process';
+import { dashboardData } from './scripts/dashboardData';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import viteTsconfigPaths from 'vite-tsconfig-paths';
@@ -27,6 +28,7 @@ const colorClassMapping: { [key: string]: string } = {
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [
+    dashboardData(),
     react(),
     tailwindcss(),
     viteTsconfigPaths(),
@@ -85,7 +87,7 @@ export default defineConfig({
       },
     }),
   ],
-  base: process.env.PATH_PREFIX || '/',
+  base: (process.env.PATH_PREFIX || '/').replace(/\/?$/, '/'),
   define: {
     'import.meta.env.VERCEL': JSON.stringify(process.env.VERCEL),
   },
