@@ -213,7 +213,7 @@ export async function refresh(archive: Raw[]) {
   )
     throw Error();
   if (coros) {
-    // The NAS calendar is complete, but route geometry lives in the archive.
+    // New shapes arrive with the calendar. Older routes use the local archive.
     const saved = new Map(archive.map((row) => [row.run_id, row]));
     if (
       !rows.length ||

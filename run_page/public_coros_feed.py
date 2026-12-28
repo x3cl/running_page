@@ -19,9 +19,45 @@ FIELDS = (
 )
 
 
+def valid_relative_route(line):
+    """Check a canonical polyline in integer units of 10^-5 degrees."""
+    if not isinstance(line, str):
+        return False
+    limits = (9_000_000, 18_000_000)
+    position = [0, 0]
+    low = list(limits)
+    high = [-limit for limit in limits]
+    value = shift = count = 0
+    for char in line:
+        part = ord(char) - 63
+        if not 0 <= part <= 63:
+            return False
+        value |= (part & 31) << shift
+        if part & 32:
+            shift += 5
+            if shift > 25:  # Even a 360-degree delta fits in six groups.
+                return False
+            continue
+        if shift and not part:  # Redundant leading zero group.
+            return False
+        axis = count % 2
+        position[axis] += (value >> 1) ^ -(value & 1)
+        if abs(position[axis]) > limits[axis]:
+            return False
+        low[axis] = min(low[axis], position[axis])
+        high[axis] = max(high[axis], position[axis])
+        count += 1
+        value = shift = 0
+
+    if shift or count < 4 or count % 2 or low == high:
+        return False
+    # The bounding box must be centered within one encoded unit on both axes.
+    return all(abs(lo + hi) <= 2 for lo, hi in zip(low, high))
+
+
 def merge(archive, feed):
-    # COROS publishes a complete calendar. Preserve only already published
-    # GPS and heart rate for matching IDs, never private fields from the feed.
+    # Keep published routes and heart rates for matching IDs. New routes must
+    # be explicitly marked by the NAS and independently checked for centering.
     previous = {row["run_id"]: row for row in archive}
     rows = feed["activities"]
     if feed["schema_version"] != 1 or not isinstance(rows, list) or not rows:
@@ -46,6 +82,12 @@ def merge(archive, feed):
         for field in ("average_heartrate", "summary_polyline"):
             if old.get(field):
                 item[field] = old[field]
+        if (
+            "summary_polyline" not in item
+            and row.get("route_format") == "relative-v1"
+            and valid_relative_route(row.get("summary_polyline"))
+        ):
+            item["summary_polyline"] = row["summary_polyline"]
         result[key] = item
     return [result[key] for key in sorted(result)]
 

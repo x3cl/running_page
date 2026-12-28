@@ -17,4 +17,5 @@
 
 - GitHub Pages 先构建佳明首页，再运行 `PATH_PREFIX=/running_page/coros pnpm run build:coros`，将高驰放入 `dist/coros/`。两站随同一个 Pages 部署发布。
 - NAS 运行 `pnpm run build:coros:nas`，只将 `dist/coros/` 的内容增量复制到 `/volume2/web/coros/`，最后替换首页。保留 NAS 维护的 `coros_recent.json` 和 `coros_summary.txt`。
-- 高驰接口提供完整日历。NAS 页面首次打开及此后每小时读取最新日历，失败时使用已有快照。GitHub 每小时通过 `run_page/public_coros_feed.py` 更新 `src/static/coros.json`。仅按同一活动 ID 复用原高驰公开归档中的 GPS 与心率。未提供 GPS 的活动不生成路线。
+- 高驰接口提供完整日历。NAS 每小时同步活动和轨迹，页面首次打开及此后每小时读取最新日历，失败时使用已有快照。GitHub 每小时通过 `run_page/public_coros_feed.py` 更新 `src/static/coros.json`，按活动 ID 保留已发布的轨迹与心率。
+- 新轨迹由 NAS 按佳明的隐私设置裁去起终点附近及隐私区域内的坐标，再将轨迹包围盒中心移到原点。每条有轨迹的活动用 `route_format: "relative-v1"` 标记，用 `summary_polyline` 保存精度为 5 位小数的标准 polyline。GitHub 合并时校验编码、坐标范围和包围盒中心，纬度与经度均允许偏差一个编码单位。标记缺失、校验失败或没有 GPS 时仍保留活动，不新增轨迹。
