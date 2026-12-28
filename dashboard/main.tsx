@@ -206,7 +206,7 @@ function Dashboard({
         )}
         {view === 'home' && (
           <>
-            <Hero rows={rows} all={all} period={period} />
+            <Hero rows={rows} />
             <div className="dash-grid">
               <OverviewCharts
                 key={period}

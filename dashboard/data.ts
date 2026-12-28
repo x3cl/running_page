@@ -164,12 +164,6 @@ export const periodLabel = (p: string) =>
   !p
     ? '全部时间'
     : p.slice(0, 4) + '年' + (p.length > 4 ? Number(p.slice(5)) + '月' : '');
-export function prior(p: string) {
-  const y = Number(p.slice(0, 4)),
-    m = Number(p.slice(5));
-  if (!p) return '-';
-  return m ? (m === 1 ? y - 1 + '-12' : y + '-' + pad(m - 1)) : String(y - 1);
-}
 export const periodKeys = (rows: Activity[], monthly: boolean) => [
   ...new Set(rows.map((r) => (monthly ? r.month : r.year))),
 ];

@@ -854,21 +854,6 @@ dialog::backdrop {
   .km em {
     font-size: 18px;
   }
-  .compare {
-    position: absolute;
-    top: 18px;
-    bottom: auto;
-    left: 87px;
-    margin: 0;
-    font-size: 10px;
-    gap: 3px;
-    padding: 4px 6px;
-    background: #ffffff24;
-  }
-  .compare svg {
-    width: 12px;
-    height: 12px;
-  }
   .measures > div {
     gap: 6px;
   }
@@ -1074,11 +1059,6 @@ dialog::backdrop {
   }
   .period-switch button {
     padding: 0 6px;
-  }
-  .compare {
-    left: 78px;
-    font-size: 9px;
-    top: 18px;
   }
   .scene-btn {
     right: 9px;

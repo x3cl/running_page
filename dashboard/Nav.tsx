@@ -15,8 +15,6 @@ import {
   Mountain,
   Clock3,
   Route,
-  TrendingUp,
-  TrendingDown,
   Camera,
   Check,
   RotateCcw,
@@ -29,8 +27,6 @@ import {
   pad,
   periodLabel,
   periodKeys,
-  prior,
-  where,
   base,
   brand,
   live,
@@ -277,20 +273,10 @@ export const scenes = [
     id: 'EyfaU0DgZEE',
   },
 ];
-export function Hero({
-  rows,
-  all,
-  period,
-}: {
-  rows: Activity[];
-  all: Activity[];
-  period: string;
-}) {
+export function Hero({ rows }: { rows: Activity[] }) {
   const [scene, setScene] = useState(() => Number(read('photo')) % 3 || 0);
   const pic = scenes[scene];
   const stats = total(rows);
-  const prev = total(where(all, prior(period)));
-  const diff = prev.km ? (stats.km / prev.km - 1) * 100 : 0;
   const minutes = Math.floor(Math.round(stats.sec) / 60);
   return (
     <section
@@ -307,13 +293,6 @@ export function Hero({
       <div className="km">
         <strong>{num(stats.km, 2)}</strong>
         <em>km</em>
-        {prev.km > 0 && (
-          <div className="compare">
-            {diff >= 0 ? <TrendingUp size={16} /> : <TrendingDown size={16} />}
-            较上{period.length === 7 ? '月' : '年'} {diff >= 0 ? '+' : ''}
-            {num(diff, 1)}%
-          </div>
-        )}
       </div>
       <div className="measures">
         <div>

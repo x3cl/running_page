@@ -422,25 +422,6 @@ h1 {
   font-weight: 500;
   font-style: normal;
 }
-.compare {
-  font-size: 12px;
-  color: #fff;
-  font-weight: 500;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  border-radius: 9px;
-  background: #ffffff1c;
-  padding: 6px 10px;
-  margin-left: 8px;
-  position: relative;
-  bottom: 5px;
-  white-space: nowrap;
-}
-.compare svg {
-  color: #71f1ca;
-  stroke-width: 2.3;
-}
 .measures {
   display: flex;
   align-items: center;
